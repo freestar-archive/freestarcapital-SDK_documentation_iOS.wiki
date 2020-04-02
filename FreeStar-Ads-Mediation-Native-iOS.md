@@ -199,15 +199,9 @@ When the banner ad is ready, the <strong>freestarBannerLoaded:</strong> callback
 }
 ```
 
-If you insert the banner ad into the view hierarchy at this point, the ad will display automatically. If you already inserted the ad into the view hierarchy, you should call the `show` method to display it:
+If you insert the banner ad into the view hierarchy at this point, the ad will display automatically. 
 
-```
--(void)freestarBannerLoaded:(FreestarBannerAd *)ad {
-  [ad show];
-}
-```
-
-Banner ads can also be specified in Interface Builder layout and will be automatically loaded. If you do this, however, you will need to set the `size` and `delegate` properties on the ad object, and call the `show` method after receiving the `freestarBannerLoaded:` callback.
+Banner ads can also be specified in Interface Builder layout and will be automatically loaded. If you do this, however, you will need to set the `size` and `delegate` properties on the ad object before calling `loadPlacement:`
 
 <h2>Rewarded Ad</h2>
 

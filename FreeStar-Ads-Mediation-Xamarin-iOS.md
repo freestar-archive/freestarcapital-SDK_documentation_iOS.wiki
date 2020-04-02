@@ -29,7 +29,7 @@ In Visual Studio, INSTALL the following NuGet packages:
 <table>
 <tr><td>NuGet Package Name</td><td>Version</td></tr>
 <tr><td>Xamarin.Essentials</td><td>1.3.1</td></tr>
-<tr><td>xam.ios.freestar_ads</td><td>3.2.4</td></tr>
+<tr><td>xam.ios.freestar_ads</td><td>3.2.5</td></tr>
 </table>
 
 <h2>Info.plist</h2>
@@ -157,14 +157,6 @@ public void IFreestarBannerAdDelegate.FreestarBannerLoaded(FreestarBannerAd ad)
           YOUR_AdContainer.Frame.Height / 2);
     YOUR_AdContainer.AddSubview(ad);
 }
-```
-
-<blockquote>
-<i>Note: If you have *already* added the <code>FreestarBannerAd</code> object to your app's view hierarchy before receiving the <code>FreestarBannerLoaded</code> callback, you will need to call the <code>Show</code> method to display the ad:</i>
-</blockquote>
-
-```
-bannerAd.Show();
 ```
 
 <h2>Sample Reference App</h2>
