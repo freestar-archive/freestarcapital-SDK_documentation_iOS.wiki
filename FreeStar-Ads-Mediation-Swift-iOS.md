@@ -30,14 +30,14 @@ This document describes how to integrate the FreeStar SDK into your Swift iOS ap
 
 <h2>Project Setup</h2>
 
-Your <a href="https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/FreestarOBJCSample/Podfile">Podfile</a> should have the following:
+Your <a href="https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/FreestarSwiftSample/Podfile">Podfile</a> should have the following:
 
 
 ```
 # Uncomment the next line to define a global platform for your project
 platform :ios, '9.0' # minimum ios version
 
-target 'FreestarOBJCSample' do # app name
+target 'FreestarSwiftSample' do # app name
   # Uncomment the next line if you're using Swift or would like to use dynamic frameworks
   # use_frameworks!
   pod 'FreestarAds', '~> 3.2' # required
