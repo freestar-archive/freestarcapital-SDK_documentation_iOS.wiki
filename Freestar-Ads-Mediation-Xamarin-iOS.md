@@ -1,4 +1,4 @@
-FreeStar Ads Mediation provides support for Xamarin iOS in C# by providing the necessary NuGet package.
+Freestar Ads Mediation provides support for Xamarin iOS in C# by providing the necessary NuGet package.
 
 <h2>Supported Ad Partners</h2>
 <i>Note: The supported list for Xamarin may differ from our Native iOS</i>
@@ -16,11 +16,11 @@ FreeStar Ads Mediation provides support for Xamarin iOS in C# by providing the n
 </table>
 
 <h2>Getting Started</h2>
-Start displaying FreeStar Ads in your Xamarin app today by following the simple steps below.
+Start displaying Freestar Ads in your Xamarin app today by following the simple steps below.
 
 <h2>Requirements</h2>
 
-• Before we begin, you must have a working Xamarin app running on an iOS device.  This document will not show how to create a Xamarin app for iOS as that would be beyond the scope of FreeStar Ads Mediation.
+• Before we begin, you must have a working Xamarin app running on an iOS device.  This document will not show how to create a Xamarin app for iOS as that would be beyond the scope of Freestar Ads Mediation.
 
 • Your Xamarin app must target <code>Xamarin.iOS 9.0 or higher</code>.
 
