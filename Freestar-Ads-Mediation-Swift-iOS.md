@@ -1,7 +1,7 @@
 ## Overview
 
-FreeStar provides an effective ad mediation solution.  The FreeStar mediation method is universal auction, not the traditional waterfall.  Universal auction is more sophisticated than waterfall and provides, by far, the best eCPM.
-This document describes how to integrate the FreeStar SDK into your Swift iOS app quickly and easily.  This repo is a fully integrated Swift iOS sample app.  Feel free to clone it, install the appropriate Cocoapods, open with Xcode and run it on a device.
+Freestar provides an effective ad mediation solution.  The Freestar mediation method is universal auction, not the traditional waterfall.  Universal auction is more sophisticated than waterfall and provides, by far, the best eCPM.
+This document describes how to integrate the Freestar SDK into your Swift iOS app quickly and easily.  This repo is a fully integrated Swift iOS sample app.  Feel free to clone it, install the appropriate Cocoapods, open with Xcode and run it on a device.
 
 <blockquote>
   Note: You can remotely toggle on/off any of the following ad providers as you see fit using our web dashboard.  
@@ -95,7 +95,7 @@ To interface with the Freestar ad mediation, have the following at the top of th
 
 <h3>GDPR Support</h3>
 
-FreeStar is GDPR-ready and supports the IAB Standards for GDPR compliance.
+Freestar is GDPR-ready and supports the IAB Standards for GDPR compliance.
 
 Use the following simple api in conjunction with your existing Consent Management Provider.  If you do not have a CMP solution, that’s ok, too!  Our mediation sdk will detect if the user is in the EU and automatically apply GDPR actions to the ad request.  So, by default, you do not have to do any extra work to use our sdk in a GDPR-compliant fashion.
 
@@ -108,7 +108,7 @@ Freestar.privacySettings().subject(
 
 <h2>Initialize FreeStar</h2>
 
-FreeStar must be initialized in the `application(_:didFinishLaunchingWithOptions:)` of your `AppDelegate` (or at another time as close as possible to the app launch). This gives the prefetch mechanism time work and thus, makes ad fill more likely when a request is made.
+Freestar must be initialized in the `application(_:didFinishLaunchingWithOptions:)` of your `AppDelegate` (or at another time as close as possible to the app launch). This gives the prefetch mechanism time work and thus, makes ad fill more likely when a request is made.
 
 ```
 class AppDelegate: UIResponder, UIApplicationDelegate {
