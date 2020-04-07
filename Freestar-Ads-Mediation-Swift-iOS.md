@@ -63,20 +63,30 @@ Once the podfile is setup, enter the Xcode project's base directory in the termi
 
 <h3>Info.plist</h3>
 
-If you have included the Google Ad Manager as one of your desired ad partners, you will need to place the following into the app's `Info.plist` file:
+Some ad networks require adding special parameters in the app's `Info.plist` file. Below are the partner-specific `Info.plist` requirements.
+
+##### Google Ad Manager
 
 ```
-<key>GADApplicationIdentifier</key>
-<string>ca-app-pub-3940256099942544~1458002511</string>
 <key>GADIsAdManagerApp</key>
 <true/>
 ```
 
-The `GADApplicationIdentifier` key is also required for Admob ads.
+##### Google Admob
 
-AppLovin also requires placing your AppLovin SDK key in the `Info.plist` file under the key `AppLovinSdkKey`.
+```
+<key>GADApplicationIdentifier</key>
+<string>{YOUR_ADMOB_KEY}</string>
+```
 
-If you have included AdColony as one of your desired ad partners, you will need to place the following into your app's `Info.plist` file (changing the reasons to be appropriate for your app):
+##### AppLovin
+
+```
+<key>AppLovinSdkKey</key>
+<string>{YOUR_APPLOVIN_KEY}</string>
+```
+
+##### AdColony
 
 ```
 <key>NSCalendarsUsageDescription</key>
@@ -88,6 +98,10 @@ If you have included AdColony as one of your desired ad partners, you will need 
 <key>NSMotionUsageDescription </key>
 <string>Interactive ad controls</string>
 ```
+
+In the above entry, you should change the reasons to be appropriate for your app.
+
+<h3> Using the Freestar SDK</h3>
 
 To interface with the Freestar ad mediation, have the following at the top of the code file where you want to make use of the SDK:
 

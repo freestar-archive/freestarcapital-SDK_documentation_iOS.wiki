@@ -63,65 +63,45 @@ Once the podfile is setup, enter the Xcode project's base directory in the termi
 
 <h3>Info.plist</h3>
 
-Some ad networks require adding special parameters in the app's `Info.plist` file.
+Some ad networks require adding special parameters in the app's `Info.plist` file. Below are the partner-specific `Info.plist` requirements.
 
+##### Google Ad Manager
 
-<table>
-  <tr>
-    <td><strong>Partner</strong></td>
-    <td>
-      <strong><code>Info.plist</code> requirement</strong>
-    </td>
-    <td><strong>Notes</strong></td>
-  </tr>
-  <tr>
-    <td>Google Ad Manger</td>
-    <td>
-      <pre>
-      <key>GADIsAdManagerApp</key>
-      <true/>
-      </pre>
-    </td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Google Admob</td>
-    <td>
-      <pre>
-      <key>GADApplicationIdentifier</key>
-      <string>{YOUR_ADMOB_KEY}</string>
-      </pre>
-    </td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>AppLovin</td>
-    <td>
-      <pre>
-      <key>AppLovinSdkKey</key>
-      <string>{YOUR_APPLOVIN_KEY}</string>
-      </pre>
-    </td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>AdColony</td>
-    <td>
-      <pre>
-      <key>NSCalendarsUsageDescription</key>
-      <string>Adding events</string>
-      <key>NSPhotoLibraryUsageDescription</key>
-      <string>Taking selfies</string>
-      <key>NSCameraUsageDescription</key>
-      <string>Taking selfies</string>
-      <key>NSMotionUsageDescription </key>
-      <string>Interactive ad controls</string>
-      </pre>
-    </td>
-    <td>Change the reasons to be appropriate for your app</td>
-  </tr>
-</table>
+```
+<key>GADIsAdManagerApp</key>
+<true/>
+```
 
+##### Google Admob
+
+```
+<key>GADApplicationIdentifier</key>
+<string>{YOUR_ADMOB_KEY}</string>
+```
+
+##### AppLovin
+
+```
+<key>AppLovinSdkKey</key>
+<string>{YOUR_APPLOVIN_KEY}</string>
+```
+
+##### AdColony
+
+```
+<key>NSCalendarsUsageDescription</key>
+<string>Adding events</string>
+<key>NSPhotoLibraryUsageDescription</key>
+<string>Taking selfies</string>
+<key>NSCameraUsageDescription</key>
+<string>Taking selfies</string>
+<key>NSMotionUsageDescription </key>
+<string>Interactive ad controls</string>
+```
+
+In the above entry, you should change the reasons to be appropriate for your app.
+
+<h3> Using the Freestar SDK</h3>
 
 To interface with the Freestar ad mediation, have the following at the top of the code file where you want to make use of the SDK:
 
