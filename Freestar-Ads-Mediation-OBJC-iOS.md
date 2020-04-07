@@ -63,31 +63,65 @@ Once the podfile is setup, enter the Xcode project's base directory in the termi
 
 <h3>Info.plist</h3>
 
-If you have included the Google Ad Manager as one of your desired ad partners, you will need to place the following into the app's `Info.plist` file:
+Some ad networks require adding special parameters in the app's `Info.plist` file.
 
-```
-<key>GADApplicationIdentifier</key>
-<string>ca-app-pub-3940256099942544~1458002511</string>
-<key>GADIsAdManagerApp</key>
-<true/>
-```
 
-The `GADApplicationIdentifier` key is also required for Admob ads.
+<table>
+  <tr>
+    <td><strong>Partner</strong></td>
+    <td>
+      <strong><code>Info.plist</code> requirement</strong>
+    </td>
+    <td><strong>Notes</strong></td>
+  </tr>
+  <tr>
+    <td>Google Ad Manger</td>
+    <td>
+      <pre>
+      <key>GADIsAdManagerApp</key>
+      <true/>
+      </pre>
+    </td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Google Admob</td>
+    <td>
+      <pre>
+      <key>GADApplicationIdentifier</key>
+      <string>{YOUR_ADMOB_KEY}</string>
+      </pre>
+    </td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>AppLovin</td>
+    <td>
+      <pre>
+      <key>AppLovinSdkKey</key>
+      <string>{YOUR_APPLOVIN_KEY}</string>
+      </pre>
+    </td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>AdColony</td>
+    <td>
+      <pre>
+      <key>NSCalendarsUsageDescription</key>
+      <string>Adding events</string>
+      <key>NSPhotoLibraryUsageDescription</key>
+      <string>Taking selfies</string>
+      <key>NSCameraUsageDescription</key>
+      <string>Taking selfies</string>
+      <key>NSMotionUsageDescription </key>
+      <string>Interactive ad controls</string>
+      </pre>
+    </td>
+    <td>Change the reasons to be appropriate for your app</td>
+  </tr>
+</table>
 
-AppLovin also requires placing your AppLovin SDK key in the `Info.plist` file under the key `AppLovinSdkKey`.
-
-If you have included AdColony as one of your desired ad partners, you will need to place the following into your app's `Info.plist` file (changing the reasons to be appropriate for your app):
-
-```
-<key>NSCalendarsUsageDescription</key>
-<string>Adding events</string>
-<key>NSPhotoLibraryUsageDescription</key>
-<string>Taking selfies</string>
-<key>NSCameraUsageDescription</key>
-<string>Taking selfies</string>
-<key>NSMotionUsageDescription </key>
-<string>Interactive ad controls</string>
-```
 
 To interface with the Freestar ad mediation, have the following at the top of the code file where you want to make use of the SDK:
 
@@ -199,7 +233,7 @@ When the banner ad is ready, the <strong>freestarBannerLoaded:</strong> callback
 }
 ```
 
-If you insert the banner ad into the view hierarchy at this point, the ad will display automatically. 
+If you insert the banner ad into the view hierarchy at this point, the ad will display automatically.
 
 Banner ads can also be specified in Interface Builder layout and will be automatically loaded. If you do this, however, you will need to set the `size` and `delegate` properties on the ad object before calling `loadPlacement:`
 
