@@ -1,5 +1,7 @@
 Freestar Ads Mediation provides support for Xamarin iOS in C# by providing the necessary NuGet package.
 
+<a href="https://github.com/freestarcapital/SDK_documentation_iOS/wiki/Change-Log">Change Log</a>
+
 <h2>Supported Ad Partners</h2>
 <i>Note: The supported list for Xamarin may differ from our Native iOS</i>
 <table>
