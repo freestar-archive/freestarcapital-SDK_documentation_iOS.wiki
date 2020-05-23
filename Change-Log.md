@@ -1,5 +1,9 @@
 ## Changelog
 
+##### 2020-05-22
+
+Version 3.3.0: custom targeting parameters added to the API, to be passed on to GAM through the new build of the GAM adapter.
+
 ##### 2020-03-26
 Version 3.2.4: bug fixes for banner ads, app archiving.
 
