@@ -193,6 +193,19 @@ does not result in a fill.  Please see the <a href="https://github.com/freestarc
 ❗⚠Warning: Attempting to load a new ad from the <code>freestarInterstitialFailed:because:</code> method is <strong>strongly</strong> discouraged. If you must load an ad from <code>freestarInterstitialFailed:because:</code>, limit ad load retries to avoid continuous failed ad requests in situations such as limited network connectivity.
 </blockquote>
 
+<h3>Custom Targeting</h3>
+
+Freestar Ads allows for custom targeting parameters that will be sent on to our Google Ads Manager adapter.
+
+```
+[interstitial addCustomTargeting:@"key1" as:@"value1"]; //optional
+[interstitial addCustomTargeting:@"key2" as:@"value2"]; //optional
+```
+
+<blockquote>
+  Note: the <code>addCustomTargeting:as:</code> method works in the same manner on rewarded, banner and preroll ads.
+</blockquote>
+
 
 <h2>Banner Ad</h2>
 
