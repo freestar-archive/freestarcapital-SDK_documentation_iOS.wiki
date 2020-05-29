@@ -18,7 +18,7 @@ This document describes how to integrate the Freestar SDK into your native iOS a
   <tr>  <td>AppLovin</td> <td>6.11.5</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td>  </tr>
   <tr>  <td>Criteo</td> <td>3.4.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
 
-  <tr>  <td>Facebook</td> <td>5.7.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250</td> </tr>
+  <tr>  <td>Facebook</td> <td>5.9.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250</td> </tr>
   <tr>  <td>Admob</td> <td>7.53.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Google Ads Manager</td> <td>7.53.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
 
@@ -42,7 +42,7 @@ platform :ios, '9.0' # minimum ios version
 target 'FreestarOBJCSample' do # app name
   # Uncomment the next line if you're using Swift or would like to use dynamic frameworks
   # use_frameworks!
-  pod 'FreestarAds', '~> 3.2' # required
+  pod 'FreestarAds', '~> 3.4' # required
 
   # Only specify the partners for which you want to run ads
   pod 'FreestarAds-AdColony', '~> 3.1'
@@ -52,7 +52,7 @@ target 'FreestarOBJCSample' do # app name
   pod 'FreestarAds-Unity', '~> 4.1'
   pod 'FreestarAds-Vungle', '~> 3.1'
   pod 'FreestarAds-Amazon', '~> 2.1'
-  pod 'FreestarAds-Google', '~> 3.0'
+  pod 'FreestarAds-Google', '~> 3.1'
   pod 'FreestarAds-Criteo', '~> 1.0'
   pod 'FreestarAds-GAM', '~> 1.0'
   pod 'FreestarAds-Facebook', '~> 3.1'

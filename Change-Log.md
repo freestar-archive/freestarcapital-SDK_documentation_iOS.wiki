@@ -1,5 +1,9 @@
 ## Changelog
 
+##### 2020-05-29
+
+Version 3.4.0: API for preroll updated to have a `loadPlacement:` method inline with other ad units; update to the Google IMA adapter to enable custom targeting parameters.
+
 ##### 2020-05-22
 
 Version 3.3.0: custom targeting parameters added to the API, to be passed on to GAM through the new build of the GAM adapter.
