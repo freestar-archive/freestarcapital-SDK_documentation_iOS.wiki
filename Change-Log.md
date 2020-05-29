@@ -1,5 +1,9 @@
 ## Changelog
 
+##### 2020-05-28
+
+Allow custom targeting parameters for Preroll ad unit using Google adapter backed by Google IMA SDK.
+
 ##### 2020-05-22
 
 Version 3.3.0: custom targeting parameters added to the API, to be passed on to GAM through the new build of the GAM adapter.
