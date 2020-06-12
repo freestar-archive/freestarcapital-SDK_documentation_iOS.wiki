@@ -1,5 +1,11 @@
 ## Changelog
 
+##### 2020-06-12
+
+Dependency update: ChocolatePlatform_SDK_Core version 3.3.2, and updates to AdColony, Google Admob, Google, GAM, Mopub, and Vungle adapters to use latest versions of the partner SDKs, removing all usage of the deprecated `UIWebView` APIs.
+
+The Google adapter now requires iOS 10 or higher.
+
 ##### 2020-05-29
 
 Version 3.4.0: API for preroll updated to have a `loadPlacement:` method inline with other ad units; update to the Google IMA adapter to enable custom targeting parameters.

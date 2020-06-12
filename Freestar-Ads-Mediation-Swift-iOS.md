@@ -13,20 +13,20 @@ This document describes how to integrate the Freestar SDK into your Swift iOS ap
 <table>
   <tr><td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
 
-  <tr>  <td>AdColony</td> <td>4.1.4</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
+  <tr>  <td>AdColony</td> <td>4.1.5</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
   <tr>  <td>Amazon</td> <td>3.0.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Preroll</td> </tr>
   <tr>  <td>AppLovin</td> <td>6.11.5</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td>  </tr>
   <tr>  <td>Criteo</td> <td>3.4.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
 
   <tr>  <td>Facebook</td> <td>5.9.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250</td> </tr>
-  <tr>  <td>Admob</td> <td>7.53.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>Google Ads Manager</td> <td>7.53.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Admob</td> <td>7.60.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Google Ads Manager</td> <td>7.60.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
 
-  <tr>  <td>MoPub</td> <td>5.10.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>MoPub</td> <td>5.12.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Tapjoy</td> <td>12.4.2</td>  <td>Fullscreen Rewarded</td> </tr>
   <tr>  <td>Unity Ads</td> <td>3.4.2</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
-  <tr>  <td>Vungle</td> <td>6.4.6</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
-  <tr>  <td>Google IMA</td> <td>3.11.3</td>  <td>Preroll</td> </tr>
+  <tr>  <td>Vungle</td> <td>6.5.3</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
+  <tr>  <td>Google IMA</td> <td>3.11.4</td>  <td>Preroll</td> </tr>
 
 </table>
 
@@ -37,7 +37,7 @@ Your <a href="https://github.com/freestarcapital/SDK_documentation_iOS/blob/mast
 
 ```
 # Uncomment the next line to define a global platform for your project
-platform :ios, '9.0' # minimum ios version
+platform :ios, '10.0' # minimum ios version
 
 target 'FreestarSwiftSample' do # app name
   # Uncomment the next line if you're using Swift or would like to use dynamic frameworks
@@ -60,6 +60,10 @@ target 'FreestarSwiftSample' do # app name
 
 end
 ```
+
+<blockquote>
+  Note: If you don't use the Google adapter, you may have 9.0 as the minimum deployment target.
+</blockquote>
 
 Once the podfile is setup, enter the Xcode project's base directory in the terminal and run `pod install`. Then open the generated `.xcworkspace` project with Xcode.
 
