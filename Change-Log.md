@@ -1,5 +1,12 @@
 ## Changelog
 
+##### 2020-06-18
+
+Dependency update: ChocolatePlatform_SDK_Core version 3.3.3, fixing a bug that sometimes caused a crash on load due to use of WKWebView on a background thread.
+
+Google adapter requires GoogleMobileAds SDK version 7.60 and iOS 10 or higher.
+Mopub adapter requires Mopub iOS SDK version 5.13 and iOS 10 or higher.
+
 ##### 2020-06-12
 
 Dependency update: ChocolatePlatform_SDK_Core version 3.3.2, and updates to AdColony, Google Admob, Google, GAM, Mopub, and Vungle adapters to use latest versions of the partner SDKs, removing all usage of the deprecated `UIWebView` APIs.
