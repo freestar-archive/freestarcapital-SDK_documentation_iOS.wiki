@@ -1,5 +1,9 @@
 ## Changelog
 
+##### 2020-06-24
+
+Dependency update: new adapter builds for GAM and Google Admob, requiring version 7.61 or higher of Google Mobile Ads SDK.
+
 ##### 2020-06-18
 
 Dependency update: ChocolatePlatform_SDK_Core version 3.3.3, fixing a bug that sometimes caused a crash on load due to use of WKWebView on a background thread.
