@@ -1,0 +1,331 @@
+## Overview
+
+<a href="https://github.com/freestarcapital/SDK_documentation_iOS/wiki/Change-Log">Change Log</a>
+
+Freestar provides an effective ad mediation solution.  The Freestar mediation method is universal auction, not the traditional waterfall.  Universal auction is more sophisticated than waterfall and provides, by far, the best eCPM.
+This document describes how to integrate the Freestar SDK into your ReactNative iOS app quickly and easily.  This repo is a fully integrated ReactNative iOS sample app.  Feel free to clone it, install the appropriate Cocoapods, launch ReactNative and run it on a device.
+
+<blockquote>
+  Note: You can remotely toggle on/off any of the following ad providers as you see fit using our web dashboard.  
+  <i>All</i> applicable providers are enabled by default.
+</blockquote>
+
+<table>
+  <tr><td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
+
+  <tr>  <td>AdColony</td> <td>4.1.5</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
+  <tr>  <td>Amazon</td> <td>3.0.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>AppLovin</td> <td>6.11.5</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td>  </tr>
+  <tr>  <td>Criteo</td> <td>3.4.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+
+  <tr>  <td>Facebook</td> <td>5.9.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250</td> </tr>
+  <tr>  <td>Admob</td> <td>7.61</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Google Ads Manager</td> <td>7.60.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+
+  <tr>  <td>MoPub</td> <td>5.13</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Tapjoy</td> <td>12.4.2</td>  <td>Fullscreen Rewarded</td> </tr>
+  <tr>  <td>Unity Ads</td> <td>3.4.2</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
+  <tr>  <td>Vungle</td> <td>6.5.3</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
+
+</table>
+
+<h2>Project Setup</h2>
+
+The ReactNative environment generates an Xcode project on creation, including a companion Pods project to install appropriate dependencies via Cocoapods. To integrate the Freestar SDK, install the ReactNative plugin from npm:
+
+```
+npm i freestar-plugin-react
+```
+
+Then edit the <a href="https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/FreestarReactNativeSample/ios/Podfile">Podfile</a>:
+
+1. ReactNative generates a project with the minimum iOS target version of 9.0. FreestarAds mimum requirement is 10.0, and the Podfile needs to reflect that:
+
+```platform :ios, '10.0' # minimum ios version```
+
+2. You need to specify the partners for which you want to run ads via Freestar mediation. Add them to the Podfile:
+
+```
+pod 'FreestarAds-AdColony', '~> 3.1'
+pod 'FreestarAds-AppLovin', '~> 3.2'
+pod 'FreestarAds-Googleadmob', '~> 2.2'
+pod 'FreestarAds-Tapjoy', '~> 3.1'
+pod 'FreestarAds-Unity', '~> 4.1'
+pod 'FreestarAds-Vungle', '~> 3.1'
+pod 'FreestarAds-Amazon', '~> 2.1'
+pod 'FreestarAds-Criteo', '~> 1.0'
+pod 'FreestarAds-GAM', '~> 1.0'
+pod 'FreestarAds-Facebook', '~> 3.1'
+pod 'FreestarAds-Mopub', '~> 3.2'
+```
+
+Rerun `pod install` in the `ios` directory of the ReactNative project. Then open the generated `.xcworkspace` project with Xcode.
+
+<h3>Info.plist</h3>
+
+Some ad networks require adding special parameters in the app's `Info.plist` file. Below are the partner-specific `Info.plist` requirements.
+
+##### Google Ad Manager
+
+```
+<key>GADIsAdManagerApp</key>
+<true/>
+```
+
+##### Google Admob
+
+```
+<key>GADApplicationIdentifier</key>
+<string>{YOUR_ADMOB_KEY}</string>
+```
+
+##### AppLovin
+
+```
+<key>AppLovinSdkKey</key>
+<string>{YOUR_APPLOVIN_KEY}</string>
+```
+
+##### AdColony
+
+```
+<key>NSCalendarsUsageDescription</key>
+<string>Adding events</string>
+<key>NSPhotoLibraryUsageDescription</key>
+<string>Taking selfies</string>
+<key>NSCameraUsageDescription</key>
+<string>Taking selfies</string>
+<key>NSMotionUsageDescription </key>
+<string>Interactive ad controls</string>
+```
+
+In the above entry, you should change the reasons to be appropriate for your app.
+
+<h3> Using the Freestar SDK</h3>
+
+To interface with the Freestar ad mediation, have the following at the top of the code file where you want to make use of the SDK:
+
+`import FreestarReactBridge from 'freestar-plugin-react';`
+
+<h3>GDPR Support</h3>
+
+Freestar is GDPR-ready and supports the IAB Standards for GDPR compliance.
+
+Use the following simple api in conjunction with your existing Consent Management Provider.  If you do not have a CMP solution, that’s ok, too!  Our mediation sdk will detect if the user is in the EU and automatically apply GDPR actions to the ad request.  So, by default, you do not have to do any extra work to use our sdk in a GDPR-compliant fashion.
+
+```
+// Save GDPR consent string
+FreestarReactBridge.subjectToGDPR( 
+    gdprApplies,      //boolean
+    gdprConsentString //string
+);
+```
+
+<h2>Initialize FreeStar</h2>
+
+Freestar must be initialized as close as possible to the app launch. This gives the prefetch mechanism time work and thus, makes ad fill more likely when a request is made.
+
+```
+export default function App(props) {
+    let FREESTAR_API_KEY = "P8RIA3";
+    FreestarReactBridge.initWithAppID(FREESTAR_API_KEY);
+
+    //more initialization code
+
+    return (
+        //overall react UI
+    );
+}
+```
+
+<h2>Interstitial Ad</h2>
+
+Provide the SDK with the callback function for events related to interstitial ads:
+
+```
+FreestarReactBridge.subscribeToInterstitialCallbacks((eventName) => {
+    if(eventName === "onInterstitialLoaded") {
+        // ad can now be shown
+    } else if (eventName === "onInterstitialClicked") {
+        // ad clicked
+    } else if (eventName === "onInterstitialShown") {
+        // ad shown
+    } else if (eventName === "onInterstitialFailed") {
+        // no ad available
+    } else if (eventName === "onInterstitialDismissed") {
+        //ad has closed, resume the app
+    } else {
+       console.log("unknown event");
+    }
+  });
+  ```
+
+This allows your app to listen to ad events and act appropriately. In the current sample app, this is implemented in the `FullscreenAds()` function of the <a href="https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/FreestarReactNativeSample/App.js">App.js</a> file.
+
+To receive any callbacks, you will need to load the ad:
+
+```
+//You can load associated to a placement as follows, or pass in
+// the empty string for the default placement
+FreestarReactBridge.loadInterstitialAd("interstitial_p1");
+```
+
+<blockquote>
+If you plan to use more than one placement in your app, please adhere to the placement naming convention
+as follows:  
+<br>
+
+  "my_placement_name_pN", where N is the number of your placement.  
+
+
+For example, let us
+assume you are using 2 interstitial ad placements in your game or app.  The first placement would be
+the default placement; simply do not specify a placement name by calling the <strong>loadInterstitialAd()</strong> method with `""` as the argument.  The second placement would be, for example,  "my_search_screen_p1".  The ending
+"p1" tells the SDK to use the second placement you created in our web dashboard for the interstitial ad unit.
+
+This placement format is the same for all the other ad units, such as rewarded ads and banner ads.
+</blockquote>
+
+When the interstitial ad is ready, the <strong>"onInterstitialLoaded</strong> callback event will arrive.
+
+```
+FreestarReactBridge.subscribeToInterstitialCallbacks((eventName) => {
+    if(eventName === "onInterstitialLoaded") {
+        // ad can now be shown
+        //You can display the ad now OR show it later; your choice.
+        FreestarReactBridge.showInterstitialAd();
+    }
+    //other events
+}
+```
+
+There are other callbacks that will occur in other events, such as in the rare event where a load ad request
+does not result in a fill.  Please see the <a href="https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/FreestarReactNativeSample/App.js">App.js</a> on this sample for those details.
+
+<blockquote>
+❗⚠Warning: Attempting to load a new ad from the <code>"onInterstitialFailed"</code> callback event is <strong>strongly</strong> discouraged. If you must load an ad from <code>"onInterstitialFailed"</code> callback, limit ad load retries to avoid continuous failed ad requests in situations such as limited network connectivity.
+</blockquote>
+
+<h2>Banner Ad</h2>
+
+FreeStar supports <strong>300x250</strong> (`MREC`) and <strong>320x50</strong> (`BANNER`) banner ad formats and allows you to
+control the refresh intervals remotely. You can use ReactNative to place the ads in appropriate locations in your app. To do so, first, import the BannerAd object from the plugin:
+
+`import BannerAd from 'freestar-plugin-react/BannerAd';
+`
+
+Then setup the ad:
+
+```
+    <BannerAd
+        style={{width: 320, height: 50}}
+        requestOptions={{ size:'BANNER' }}
+        onBannerAdLoaded={bannerLoaded}
+        onBannerAdFailedToLoad={bannerFailed}
+      />
+```
+
+The `bannerLoaded` and `bannerFailed` should be functions implemented by you to handle the corresponding events. The ad will load automatically after being inserted into the view hierarchy, and display when it is ready.
+
+<h3>Custom Targeting</h3>
+
+Freestar Ads allows for custom targeting parameters that will be sent on to our Google Ads Manager adapter.
+
+```
+<BannerAd
+         style={{width: 300, height: 250}}
+         requestOptions={
+            {
+               size:'MREC',
+               targetingParams: {
+                     'someparam1': 'somevalue1',
+                     'someparam2': 'somevalue2',
+                     'someparam3': 'somevalue3'
+               }
+            }
+         }
+         onBannerAdLoaded={bannerLoaded}
+        onBannerAdFailedToLoad={bannerFailed}
+        />
+```
+
+<h2>Rewarded Ad</h2>
+
+<blockquote>
+  A common myth regarding Rewarded Ads is publishers are required to <i>give something</i> to the user.
+  But, that's not true.  You can simply tell the user they must watch the ad in order to be able to
+  proceed to the next level or proceed to content.
+</blockquote>
+
+Provide the SDK with the callback function for events related to rewarded ads:
+
+```
+FreestarReactBridge.subscribeToRewardCallbacks((eventName, rewardName = '', rewardAmount = 0) => {
+    if (eventName === "onRewardedFailed") {
+      // no ad available
+    } else if (eventName === "onRewardedDismissed") {
+      // ad closed
+    } else if(eventName === "onRewardedLoaded") {
+      // ad ready
+    } else if (eventName === "onRewardedCompleted") {
+      // received reward
+      console.log("reward ad completed: awarded " + rewardAmount + ' ' + rewardName);
+    } else if (eventName === "onRewardedShown") {
+
+    } else if (eventName === "onRewardedShowFailed") {
+      // couldn't display ad
+    } else {
+       console.log("unknown event");
+    }
+  });
+  ```
+
+This allows your app to listen to ad events and act appropriately. In the current sample app, this is implemented in the `FullscreenAds()` function of the <a href="https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/FreestarReactNativeSample/App.js">App.js</a> file.
+
+To receive any callbacks, you will need to load the ad:
+
+```
+//You can load associated to a placement as follows, or pass in
+// the empty string for the default placement
+FreestarReactBridge.loadRewardAd("rewarded_p1");
+```
+
+When the rewarded ad is ready, the <strong>"onRewardedLoaded</strong> callback event will arrive.
+
+```
+FreestarReactBridge.subscribeToRewardCallbacks((eventName, rewardName = '', rewardAmount = 0) => {
+    if(eventName === "onRewardedLoaded") {
+      // ad can now be shown
+      //You can display the ad now OR show it later; your choice.
+      FreestarReactBridge.showRewardAd(
+          "Coins",   //reward name
+          50,        //reward amount
+          "myuserId",//user id 
+          "12345678" //secret key
+      );
+    }
+    //other callback events
+});
+```
+
+When the user has fully watched the rewarded ad (or when the given ad partner determines sufficient watch time for the reward), the `onRewardedCompleted` callback event will arrive.
+
+
+When the user has closed the rewarded ad, the `onRewardedDismissed` callback event will arrive.
+
+<blockquote>
+  If the user does not watch the rewarded ad thru to completion, <strong>onRewardedCompleted</strong> callback event will not arrive, but the <strong>onRewardedDismissed</strong> event always arrive when the rewarded ad is dismissed
+  regardless if the user watched the entire rewarded ad or not.
+</blockquote>
+
+<blockquote>
+❗⚠ Please assume that ads will expire in about 1 hour after the loaded callback.  Meaning, you may <i>cache</i> an ad
+  in your app or game, but must be displayed with the allotted hour.
+</blockquote>
+
+<h2>Sample Project</h2>
+<b>
+All of this and more, can be seen in the sample <a href="https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/FreestarReactNativeSample">FreestarReactNativeSample</a>:
+</b>
+
+https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/FreestarReactNativeSample
