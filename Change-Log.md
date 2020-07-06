@@ -1,5 +1,9 @@
 ## Changelog
 
+##### 2020-07-06
+
+Added a sample app and documentation for integrating the FreestarAds SDK into apps build for iOS via Facebook's ReactNative platform.
+
 ##### 2020-06-24
 
 Dependency update: new adapter builds for GAM and Google Admob, requiring version 7.61 or higher of Google Mobile Ads SDK.
