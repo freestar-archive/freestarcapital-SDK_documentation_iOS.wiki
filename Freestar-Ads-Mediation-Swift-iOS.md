@@ -224,7 +224,8 @@ control the refresh intervals remotely.
 
 ```
     smallBanner = FreestarBannerAd(delegate: self, andSize: .banner320x50)
-    smallBanner.loadPlacement(nil) //or pass in specific placement
+    smallBanner.loadPlacement(nil) //nil is the 'default' placement or pass in specific placement e.g. "inview_p1"
+                                  
 ```
 
 When the banner ad is ready, the <strong>freestarBannerLoaded()</strong> callback will occur.
