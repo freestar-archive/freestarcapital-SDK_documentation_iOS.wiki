@@ -1,5 +1,9 @@
 ## Changelog
 
+##### 2020-07-13
+
+Allow up to 10 concurrent banner ad requests in the FreestarAds SDK for iOS.
+
 ##### 2020-07-06
 
 Added a sample app and documentation for integrating the FreestarAds SDK into apps build for iOS via Facebook's ReactNative platform.
