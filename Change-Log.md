@@ -1,5 +1,9 @@
 ## Changelog
 
+##### 2020-07-23
+
+Dependency update: ChocolatePlatform_SDK_Core version 3.3.6, removing Chocolate as a built-in ad partner and fixing a bug that forced automatic reload of banner ads whenever the app resumes the active state. Banner ads are now reloaded only if explicitly called by the publisher or according to refresh timer set via the ad portal.
+
 ##### 2020-07-13
 
 Allow up to 10 concurrent banner ad requests in the FreestarAds SDK for iOS.
