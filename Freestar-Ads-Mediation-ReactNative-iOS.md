@@ -101,6 +101,21 @@ Some ad networks require adding special parameters in the app's `Info.plist` fil
 
 In the above entry, you should change the reasons to be appropriate for your app.
 
+##### Logging
+
+You can enable detailed logging from the SDK to inspect the ad mediation process in detail via an app's console. This is done by setting a flag in the `Info.plist` file:
+
+```
+<key>CHP_LOGGING_ENABLE</key>
+<string>true</string>
+```
+
+Once this change is made, rebuild the app to see the logs.
+
+<blockquote>
+❗⚠Warning: For both performance and security reasons, it is not advisable to have detailed logging in production apps. Remove the flag in the Info.plist before submitting to the App Store.
+</blockquote>
+
 <h3> Using the Freestar SDK</h3>
 
 To interface with the Freestar ad mediation, have the following at the top of the code file where you want to make use of the SDK:
