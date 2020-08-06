@@ -1,5 +1,9 @@
 ## Changelog
 
+##### 2020-08-06
+
+Facebook adapter version 3.2.0: utilizes built-in Facebook ad banner views, enables 320x50 banner ads.
+
 ##### 2020-07-31
 
 Added section about exposing detailed SDK logs in the debug console.
