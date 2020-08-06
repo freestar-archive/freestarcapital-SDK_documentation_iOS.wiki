@@ -8,6 +8,10 @@ Facebook adapter version 3.2.0: utilizes built-in Facebook ad banner views, enab
 
 Added section about exposing detailed SDK logs in the debug console.
 
+##### 2020-07-30
+
+Updated Criteo Adapter
+
 ##### 2020-07-23
 
 Dependency update: ChocolatePlatform_SDK_Core version 3.3.6: fixed a bug that forced automatic reload of banner ads whenever the app resumes the active state. Banner ads are now reloaded only if explicitly called by the publisher or according to refresh timer set via the ad portal.
