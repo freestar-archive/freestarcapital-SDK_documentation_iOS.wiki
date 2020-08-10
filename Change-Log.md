@@ -6,11 +6,11 @@ Facebook adapter version 3.2.0: utilizes built-in Facebook ad banner views, enab
 
 ##### 2020-07-31
 
-Added section about exposing detailed SDK logs in the debug console.
+Documentation update: Added section about exposing detailed SDK logs in the debug console.
 
 ##### 2020-07-30
 
-Updated Criteo Adapter
+Updated Criteo Adapter 1.0.1
 
 ##### 2020-07-23
 
