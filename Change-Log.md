@@ -1,5 +1,9 @@
 ## Changelog
 
+##### 2020-08-10
+
+Version 3.4.2: Added internal queue for banner ad to improve performance and fixed bugs.
+
 ##### 2020-08-06
 
 Facebook adapter version 3.2.0: utilizes built-in Facebook ad banner views, enables 320x50 banner ads.
