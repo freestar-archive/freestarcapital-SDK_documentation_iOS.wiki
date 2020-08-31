@@ -9,7 +9,7 @@ Version 3.4.3:
 
 ##### 2020-08-10
 
-Version 3.4.2: Added internal queue for banner ad to improve performance and fixed bugs.
+Version 3.4.2: Added internal queue for banner ad to improve performance and fixed bugs related to many concurrent ad requests.
 
 ##### 2020-08-06
 
