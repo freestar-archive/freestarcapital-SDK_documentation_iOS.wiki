@@ -6,6 +6,7 @@ Version 3.4.3:
 
 * Removed the dependency on `ChocolatePlatform-SDK-Core` pod in the `FreestarAds` pod
 * Removed the `CHPReachability` class from core
+* Updated the mediation server URL
 
 ##### 2020-08-10
 
