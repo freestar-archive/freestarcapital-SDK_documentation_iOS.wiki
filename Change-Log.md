@@ -1,5 +1,9 @@
 ## Changelog
 
+##### 2020-09-24
+
+Added documentation for Unity Support
+
 ##### 2020-08-31
 
 Version 3.4.3:
