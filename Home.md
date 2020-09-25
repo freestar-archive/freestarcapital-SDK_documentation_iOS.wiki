@@ -1,4 +1,4 @@
-Freestar Ads Mediation - iOS Documentation
+# Freestar Ads Mediation - iOS Documentation
 
 * <a href="https://github.com/freestarcapital/SDK_documentation_iOS/wiki/FreeStar-Ads-Mediation-OBJC-iOS/">Objective-C</a>
 * <a href="https://github.com/freestarcapital/SDK_documentation_iOS/wiki/FreeStar-Ads-Mediation-Xamarin-iOS/">Xamarin</a>
