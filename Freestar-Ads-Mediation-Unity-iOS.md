@@ -68,8 +68,6 @@ Next, we will import it into Unity as a Custom Package.
 
 <h2>Resolve iOS Dependencies</h2>
 
-Download the latest version of the <a href="https://github.com/googlesamples/unity-jar-resolver/tags">resolver package</a> and import the `external-dependency-manager` unity package file into the Unity project in the same manner as the Freestar package. This will enable Unity to generate an Xcode project with appropriate Cocoapods already integrated.
-
 One of the files imported in the `FreestarMediation` package is the dependencies spec: `Editor/FreestarMediationDependencies.xml`. This will be used to generate the Podfile for the Xcode project. The relevant section is the following:
 
 ```
@@ -94,17 +92,169 @@ One of the files imported in the `FreestarMediation` package is the dependencies
 
 ## Initialization
 
+Within your Unity app, you need to initialize the Freestar SDK. After you imported the `FreestarMediation` package, you can use the C# code within by importing the Freestar namespace:
+
+`import Freestar;`
+
+Now you will be able to call methods in Freestar classes, the most important of which is the `FreestarUnityBridge`. You will need a Freestar API Key, and pass it to the initializer. For efficiency, it is best to do this as soon as possible within your app's lifecycle.
+
+`FreestarUnityBridge.initWithAPIKey(YOUR_API_KEY);`
+
+This will initialize the SDK and enable it to run ads. The Freestar Unity plugin supports two types of fullscreen ads: interstitial and rewarded, and banner ads in two sizes: 320x50 display points, and 300x250 display points.
+
 ## Interstitial Ads
+
+Interstitial ads take over the app, running in fullscreen, and allow return to the app upon completion. You can opt in to receive callbacks when key events occur in an ad's lifecycle, allowing you to make any changes necessary (such as pausing your game while the ad is playing). To do this, your Unity code needs to implement the `FreestarInterstitialAdCallbackReceiver` interface:
+
+```
+void onInterstitialAdLoaded(string placement);
+void onInterstitialAdFailed(string placement);
+void onInterstitialAdShown(string placement);
+void onInterstitialAdClicked(string placement);
+void onInterstitialAdDismissed(string placement);
+```
+
+And then pass in the object that implements this interface to `FreestarUnityBridge`:
+
+`FreestarUnityBridge.setInterstitialAdListener(this);`
+
+Finally, you request to load an ad:
+
+`FreestarUnityBridge.loadInterstitialAd (AD_PLACEMENT);`
+
+Note: there are additional detailes of what placements are and the format they need to be in our <a href="https://github.com/freestarcapital/SDK_documentation_iOS/wiki/FreeStar-Ads-Mediation-OBJC-iOS/">guide for native app integration</a>. If you do not wish to use placements, simply pass in an empty string:
+
+`FreestarUnityBridge.loadInterstitialAd ("");`
+
+While implementing callbacks is optional, showing an ad before it's loaded will not work. The `onInterstitialAdLoaded` callback informs your unity code when the ad is ready. You can now make the following call:
+
+`FreestarUnityBridge.showInterstitialAd (AD_PLACEMENT);`
+
+Make sure the placement strings match, if you are using more than one placement. The ad will now take over the app, and make the appropriate callbacks; the `onInterstitialAdDismissed` is sent when the ad returns control back to the app.
 
 ## Rewarded Ads
 
+Rewarded ads behave like interstitial ads, but are augmented with an incentivization mechanism. Typically, the user is rewarded by in-app virtual currency upon completion of the ad. The currency and amount are under your control, and thus need to be passed to `FreestarUnityBridge`.
+
+To do this, your Unity code needs to implement the `FreestarRewardedAdCallbackReceiver` interface:
+
+```
+void onRewardedAdLoaded(string placement);
+void onRewardedAdFailed(string placement);
+void onRewardedAdShown(string placement);
+void onRewardedAdFinished(string placement);
+void onRewardedAdDismissed(string placement);
+```
+
+And then pass in the object that implements this interface to `FreestarUnityBridge`:
+
+`FreestarUnityBridge.setRewardedAdListener(this);`
+
+Finally, you request to load an ad:
+
+`FreestarUnityBridge.loadRewardedAd (AD_PLACEMENT);`
+
+While implementing callbacks is optional, showing an ad before it's loaded will not work. The `onRewardedAdLoaded` callback informs your unity code when the ad is ready. You can now make the following call:
+
+```
+FreestarUnityBridge.showRewardedAd (
+  AD_PLACEMENT, //use "" if you don't need multiple placements
+  50,           //reward amount
+  "Coins",      //reward name
+  "Freestar1"   //User ID, use "" if not utilized
+  "SECRET_KEY"  //An optional secret for greater security, use "" if not utilized
+);
+```
+
+Make sure the placement strings match, if you are using more than one placement. The ad will now take over the app, and make the appropriate callbacks; the `onRewardedAdDismissed` is sent when the ad returns control back to the app.
+
+The `onRewardedAdFinished` is called *before* the dismissed callback, and may be called when the ad is still playing. It is an indicator that the reward for the ad may now be given to the app user.
+
 ## Banner Ads
+
+Banner ads are displayed on top of the app, and only obscure it partially, rather than taking over the screen entirely. Freestar allows you to display either small (320x50) or medium (300x250) banners, and to choose to show them at the top, bottom, or middle of the device screen. You can also receive callbacks for key events in the ad's lifecycle.
+
+To do this, your Unity code needs to implement the `FreestarBannerAdCallbackReceiver` interface:
+
+```
+void onBannerAdShowing(string placement, int adSize);
+void onBannerAdClicked(string placement, int adSize);
+void onBannerAdFailed(string placement, int adSize);
+```
+
+And then pass in the object that implements this interface to `FreestarUnityBridge`:
+
+`FreestarUnityBridge.setBannerAdListener(this);`
+
+Finally, you request the ad. There are no separate load and show calls: 
+
+```
+FreestarUnityBridge.ShowBannerAd(
+  "", //the placement string -- empty if you don't use multiple placements
+  FreestarConstants.BANNER_AD_SIZE_320x50,  //banner size
+  FreestarConstants.BANNER_AD_POSITION_TOP  //position
+);
+```
+
+The ad will load and display automatically at the appropriate position. When you no longer need it, you can remove it:
+
+`FreestarUnityBridge.CloseBannerAd("",FreestarConstants.BANNER_AD_SIZE_320x50);`
+
+Make sure the placement string and size you pass in match.
+
+## Working sample
+
+Take a look at the <a href="https://github.com/freestarcapital/SDK_documentation_iOS/FreestarUnitySample/TestUnityApp2019">sample project</a> and specifically its `Main.cs` class.
+
+This working sample shows how to initialize, implement the ad listeners, and show fullscreen Interstitial, Rewarded, and banner ads.  
+**SampleScene.scene** is also included.  
+
+Some publishers like to create a singleton class based on this sample.  Utilize it as you see fit.
 
 <h1>The generated project</h1>
 
+After creating the app flow in Unity, you can have it generate an Xcode project: `File->Build Settings` will open the settings window, with a `Build` button. This will only work on a Mac that has Xcode and Cocoapods installed; you will be prompted for a save location, and Unity will create an Xcode project. Within the generated folder, make sure to open the `.xcworkspace` file. You will now have a generated Xcode project capable of building a working iOS app with Freestar Ads integrated.
 
+However, there are several things to keep in mind. If, in the `FreestarMediationDependencies.xml` file (see above), you've asked to include either `FreestarAds-Googleadmob` or `FreestarAds-GAM` pods, you will need to modify the generated app's `Info.plist` file to include the following:
 
+```
+<key>GADApplicationIdentifier</key>
+<string>{YOUR_ADMOB_KEY}</string>
+```
 
+The key is obtained from Google, without it, an app that integrates either of its Ad SDKs cannot run.
 
+There are also potential build errors due to Unity-iOS compatibility issues, that depend on the version of Unity and Xcode involved. Two known ones are resolved as follows:
 
+## A Metal compatibility problem
 
+Some version of Unity generate invalid Metal-related code; this produces a compilation error when attempting to build the app in the `MetalHelper.mm` file. The issue can be resolved by commenting out the following section:
+
+```
+#if PLATFORM_IOS || PLATFORM_TVOS
+    if (@available(iOS 10.3, tvOS 10.2, *))
+    {
+        const int targetFPS = UnityGetTargetFPS(); assert(targetFPS > 0);
+        [UnityCurrentMTLCommandBuffer() presentDrawable: surface->drawable afterMinimumDuration: 1.0 / targetFPS];
+        return;
+    }
+#endif
+```
+
+There is a fallback outside the macro, so the removal of the code does not break the rest of the architecture.
+
+## A module header problem
+
+Unity Xcode projects are generated with modules disabled, this means convenience headers in the style:
+
+`@import UIKit;`
+
+don't work. Some versions of the FreestarAds SDK include such a declaration in the `FreestarPrerollAd.h` header. Xcode will flag the compiler error, the solution is to open the header and replace the statement:
+
+`@import AVKit;`
+
+With the equivalent:
+
+`#import <AVKit/AVKit.h>`
+
+Now, the Xcode will build the app and you can run it on your device or simulator as if it was a native app.
