@@ -243,6 +243,10 @@ Some version of Unity generate invalid Metal-related code; this produces a compi
 
 There is a fallback outside the macro, so the removal of the code does not break the rest of the architecture.
 
+## An Unity 2018 problem
+
+iOS apps generated with Unity 2018 will not build for the simulator in recent versions of Xcode. Builds for device work correctly.
+
 ## A module header problem
 
 Unity Xcode projects are generated with modules disabled, this means convenience headers in the style:
@@ -258,3 +262,4 @@ With the equivalent:
 `#import <AVKit/AVKit.h>`
 
 Now, the Xcode will build the app and you can run it on your device or simulator as if it was a native app.
+
