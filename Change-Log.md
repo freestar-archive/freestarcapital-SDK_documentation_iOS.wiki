@@ -1,5 +1,9 @@
 ## Changelog
 
+##### 2020-10-12
+
+React native sample app updated with plugin version 1.1.4
+
 ##### 2020-10-06
 
 Unity support updated to note limits on Unity 2018
