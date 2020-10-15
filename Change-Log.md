@@ -1,5 +1,9 @@
 ## Changelog
 
+##### 2020-10-15
+
+Added Cordova integration instructions.
+
 ##### 2020-10-12
 
 React native sample app updated with plugin version 1.1.4
