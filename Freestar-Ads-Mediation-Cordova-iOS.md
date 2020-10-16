@@ -39,7 +39,7 @@ Please follow the instructions in order.
 
 Go to your cordova app directory in a terminal and add the Freestar Cordova plugin:
 
-`$ cordova plugin add cordova-plugin-freestar`
+`$ cordova plugin add @freestar/cordova-plugin-freestar`
 
 If you do not wish to integrate every advertising partner, edit the following section of the `node_modules/cordova-plugin-freestar/plugin.xml` file so that only the partners you wish to include are listed:
 
