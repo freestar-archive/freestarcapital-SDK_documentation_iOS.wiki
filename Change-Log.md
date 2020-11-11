@@ -1,5 +1,20 @@
 ## Changelog
 
+##### 2020-11-11
+
+1. Core SDK (`FreestarAds` pod) version 3.4.4 with improved banner refresh performance.
+
+2. Adapter updates to use ad source SDK versions with iOS 14 support:
+
+    * `FreestarAds-AdColony`    v. 3.1.3
+    * `FreestarAds-AppLovin`    v. 3.2.2
+    * `FreestarAds-Facebook`    v. 3.2.1
+    * `FreestarAds-GAM`         v. 1.1.4
+    * `FreestarAds-Google`      v. 3.1.3
+    * `FreestarAds-GoogleAdmob` v. 2.2.4
+    * `FreestarAds-Unity`       v. 4.1.2
+    * `FreestarAds-Vungle`      v. 3.1.2
+
 ##### 2020-10-15
 
 Added Cordova integration instructions.
