@@ -15,6 +15,8 @@
     * `FreestarAds-Unity`       v. 4.1.2
     * `FreestarAds-Vungle`      v. 3.1.2
 
+3. Added instructions for the use of SKAdNetwork. 
+
 ##### 2020-10-15
 
 Added Cordova integration instructions.
