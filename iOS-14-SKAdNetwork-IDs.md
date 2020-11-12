@@ -437,7 +437,6 @@
         </dict>
 
         <!-- Vungle -->
-        <!--  Vungle  -->
         <dict>
             <key>SKAdNetworkIdentifier</key>
             <string>GTA9LK7P23.skadnetwork</string>
