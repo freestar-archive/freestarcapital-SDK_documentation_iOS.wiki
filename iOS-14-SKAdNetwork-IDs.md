@@ -431,7 +431,7 @@
 </array>
  ```
 
- The keys listed above are for the following partner networks, in order:
+ The keys listed above are for the following partner networks:
 
  * Mopub
  * GoogleAdmob and GAM
