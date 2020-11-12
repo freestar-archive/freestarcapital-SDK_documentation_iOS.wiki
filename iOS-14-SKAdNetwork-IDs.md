@@ -1,4 +1,4 @@
- # SKAdNetwork IDs
+
 
  iOS 14 changed the way advertising works on iOS devices. Ad effectiveness tracking requires the usage of `SKAdNetwork` APIs. To enable this, `SKAdNetwork` keys should be included in the app's `Info.plist` file.
 
