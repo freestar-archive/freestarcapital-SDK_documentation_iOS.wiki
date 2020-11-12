@@ -35,6 +35,10 @@
          <key>SKAdNetworkIdentifier</key>
          <string>v9wttpbfk9.skadnetwork</string>
     </dict>
+    <dict>
+        <key>SKAdNetworkIdentifier</key>
+        <string>n38lu8286q.skadnetwork</string>
+    </dict>
     <dict>   
          <key>SKAdNetworkIdentifier</key>
          <string>4DZT52R2T5.skadnetwork</string>
