@@ -35,7 +35,10 @@
             <key>SKAdNetworkIdentifier</key>
             <string>ECPZ2SRF59.skadnetwork</string>
         </dict>
-
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>578prtvx9j.skadnetwork</string>
+        </dict>
         <!-- facebook -->
         <dict>
             <key>SKAdNetworkIdentifier</key>
