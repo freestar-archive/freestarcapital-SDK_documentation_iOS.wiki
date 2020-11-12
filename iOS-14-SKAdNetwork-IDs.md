@@ -2,7 +2,7 @@
 
  iOS 14 changed the way advertising works on iOS devices. Ad effectiveness tracking requires the usage of `SKAdNetwork` APIs. To enable this, `SKAdNetwork` keys should be included in the app's `Info.plist` file.
 
- Below is a portion of the plist with network keys of Freestar partner SDKs. You may add or remove other networks; all participatin in the `SKAdNetwork` system is opt-in.
+ Below is a portion of the plist with network keys of Freestar partner SDKs. You may add or remove other networks; all participation in the `SKAdNetwork` system is opt-in.
 
  ```
 <?xml version="1.0" encoding="UTF-8"?><!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
