@@ -17,15 +17,7 @@
         <!-- admob -->
         <dict>
             <key>SKAdNetworkIdentifier</key>
-            <string>cstr6suwn9.skadnetwork</string>
-        </dict>
-        <dict>
-            <key>SKAdNetworkIdentifier</key>
             <string>4PFYVQ9L8R.skadnetwork</string>
-        </dict>
-        <dict>
-            <key>SKAdNetworkIdentifier</key>
-            <string>GTA9LK7P23.skadnetwork</string>
         </dict>
         <dict>
             <key>SKAdNetworkIdentifier</key>
@@ -49,10 +41,6 @@
         <dict>
             <key>SKAdNetworkIdentifier</key>
             <string>n38lu8286q.skadnetwork</string>
-        </dict>
-        <dict>
-            <key>SKAdNetworkIdentifier</key>
-            <string>4DZT52R2T5.skadnetwork</string>
         </dict>
 
         <!-- UNITY ADS -->
@@ -80,10 +68,7 @@
             <key>SKAdNetworkIdentifier</key>
             <string>4DZT52R2T5.skadnetwork</string>
         </dict>
-        <dict><!-- AdColony, Inc. -->
-            <key>SKAdNetworkIdentifier</key>
-            <string>4PFYVQ9L8R.skadnetwork</string>
-        </dict>
+
         <dict><!-- Persona.ly LTD -->
             <key>SKAdNetworkIdentifier</key>
             <string>44jx6755aq.skadnetwork</string>
@@ -144,10 +129,7 @@
             <key>SKAdNetworkIdentifier</key>
             <string>M8DBW4SV7C.skadnetwork</string>
         </dict>
-        <dict><!-- Adikteev SA -->
-            <key>SKAdNetworkIdentifier</key>
-            <string>ydx93a7ass.skadnetwork</string>
-        </dict>
+
         <dict><!-- Apptimus LTD -->
             <key>SKAdNetworkIdentifier</key>
             <string>lr83yxwka7.skadnetwork</string>
@@ -226,10 +208,7 @@
         </dict>
 
         <!--MOPUB-->
-        <dict>
-            <key>SKAdNetworkIdentifier</key>
-            <string>22mmun2rn5.skadnetwork</string>
-        </dict>
+
         <dict>
             <key>SKAdNetworkIdentifier</key>
             <string>2u9pt9hc89.skadnetwork</string>
@@ -242,22 +221,7 @@
             <key>SKAdNetworkIdentifier</key>
             <string>3rd42ekr43.skadnetwork</string>
         </dict>
-        <dict>
-            <key>SKAdNetworkIdentifier</key>
-            <string>3sh42y64q3.skadnetwork</string>
-        </dict>
-        <dict>
-            <key>SKAdNetworkIdentifier</key>
-            <string>4468km3ulz.skadnetwork</string>
-        </dict>
-        <dict>
-            <key>SKAdNetworkIdentifier</key>
-            <string>44jx6755aq.skadnetwork</string>
-        </dict>
-        <dict>
-            <key>SKAdNetworkIdentifier</key>
-            <string>4fzdc2evr5.skadnetwork</string>
-        </dict>
+
         <dict>
             <key>SKAdNetworkIdentifier</key>
             <string>523jb4fst2.skadnetwork</string>
@@ -270,17 +234,10 @@
             <key>SKAdNetworkIdentifier</key>
             <string>5l3tpt7t6e.skadnetwork</string>
         </dict>
-        <dict>
-            <key>SKAdNetworkIdentifier</key>
-            <string>5lm9lj6jb7.skadnetwork</string>
-        </dict>
+
         <dict>
             <key>SKAdNetworkIdentifier</key>
             <string>737z793b9f.skadnetwork</string>
-        </dict>
-        <dict>
-            <key>SKAdNetworkIdentifier</key>
-            <string>7953jerfzd.skadnetwork</string>
         </dict>
         <dict>
             <key>SKAdNetworkIdentifier</key>
@@ -298,10 +255,7 @@
             <key>SKAdNetworkIdentifier</key>
             <string>97r2b46745.skadnetwork</string>
         </dict>
-        <dict>
-            <key>SKAdNetworkIdentifier</key>
-            <string>9rd848q2bz.skadnetwork</string>
-        </dict>
+
         <dict>
             <key>SKAdNetworkIdentifier</key>
             <string>9t245vhmpl.skadnetwork</string>
@@ -330,10 +284,7 @@
             <key>SKAdNetworkIdentifier</key>
             <string>cj5566h2ga.skadnetwork</string>
         </dict>
-        <dict>
-            <key>SKAdNetworkIdentifier</key>
-            <string>f38h382jlk.skadnetwork</string>
-        </dict>
+
         <dict>
             <key>SKAdNetworkIdentifier</key>
             <string>f73kdq92p3.skadnetwork</string>
@@ -346,10 +297,7 @@
             <key>SKAdNetworkIdentifier</key>
             <string>gvmwg8q7h5.skadnetwork</string>
         </dict>
-        <dict>
-            <key>SKAdNetworkIdentifier</key>
-            <string>hs6bdukanm.skadnetwork</string>
-        </dict>
+
         <dict>
             <key>SKAdNetworkIdentifier</key>
             <string>kbd757ywx3.skadnetwork</string>
@@ -402,10 +350,7 @@
             <key>SKAdNetworkIdentifier</key>
             <string>pu4na253f3.skadnetwork</string>
         </dict>
-        <dict>
-            <key>SKAdNetworkIdentifier</key>
-            <string>t38b2kh725.skadnetwork</string>
-        </dict>
+
         <dict>
             <key>SKAdNetworkIdentifier</key>
             <string>u679fj5vs4.skadnetwork</string>
@@ -422,18 +367,12 @@
             <key>SKAdNetworkIdentifier</key>
             <string>w9q455wk68.skadnetwork</string>
         </dict>
-        <dict>
-            <key>SKAdNetworkIdentifier</key>
-            <string>wzmmz9fp6w.skadnetwork</string>
-        </dict>
+
         <dict>
             <key>SKAdNetworkIdentifier</key>
             <string>xy9t38ct57.skadnetwork</string>
         </dict>
-        <dict>
-            <key>SKAdNetworkIdentifier</key>
-            <string>yclnxrl5pm.skadnetwork</string>
-        </dict>
+
         <dict>
             <key>SKAdNetworkIdentifier</key>
             <string>z4gj7hsk7h.skadnetwork</string>
@@ -444,21 +383,7 @@
             <key>SKAdNetworkIdentifier</key>
             <string>GTA9LK7P23.skadnetwork</string>
         </dict>
-        <!--  Adikteev  -->
-        <dict>
-            <key>SKAdNetworkIdentifier</key>
-            <string>ydx93a7ass.skadnetwork</string>
-        </dict>
-        <!--  Aarki  -->
-        <dict>
-            <key>SKAdNetworkIdentifier</key>
-            <string>4FZDC2EVR5.skadnetwork</string>
-        </dict>
-        <!--  AdColony  -->
-        <dict>
-            <key>SKAdNetworkIdentifier</key>
-            <string>4PFYVQ9L8R.skadnetwork</string>
-        </dict>
+
         <!--  Appier  -->
         <dict>
             <key>SKAdNetworkIdentifier</key>
@@ -474,16 +399,7 @@
             <key>SKAdNetworkIdentifier</key>
             <string>c6k4g5qg8m.skadnetwork</string>
         </dict>
-        <!--  Jampp  -->
-        <dict>
-            <key>SKAdNetworkIdentifier</key>
-            <string>YCLNXRL5PM.skadnetwork</string>
-        </dict>
-        <!--  LoopMe  -->
-        <dict>
-            <key>SKAdNetworkIdentifier</key>
-            <string>5lm9lj6jb7.skadnetwork</string>
-        </dict>
+
         <!--  MyTarget  -->
         <dict>
             <key>SKAdNetworkIdentifier</key>
@@ -509,11 +425,7 @@
             <key>SKAdNetworkIdentifier</key>
             <string>GLQZH8VGBY.skadnetwork</string>
         </dict>
-        <!--  Webeye  -->
-        <dict>
-            <key>SKAdNetworkIdentifier</key>
-            <string>22mmun2rn5.skadnetwork</string>
-        </dict>
+
         <!--  YouAppi  -->
         <dict>
             <key>SKAdNetworkIdentifier</key>
@@ -525,14 +437,8 @@
             <key>SKAdNetworkIdentifier</key>
             <string>2u9pt9hc89.skadnetwork</string>
         </dict>
-        <dict>
-            <key>SKAdNetworkIdentifier</key>
-            <string>4468km3ulz.skadnetwork</string>
-        </dict>
-        <dict>
-            <key>SKAdNetworkIdentifier</key>
-            <string>4fzdc2evr5.skadnetwork</string>
-        </dict>
+
+
         <dict>
             <key>SKAdNetworkIdentifier</key>
             <string>7ug5zh24hu.skadnetwork</string>
@@ -541,10 +447,7 @@
             <key>SKAdNetworkIdentifier</key>
             <string>8s468mfl3y.skadnetwork</string>
         </dict>
-        <dict>
-            <key>SKAdNetworkIdentifier</key>
-            <string>9rd848q2bz.skadnetwork</string>
-        </dict>
+
         <dict>
             <key>SKAdNetworkIdentifier</key>
             <string>9t245vhmpl.skadnetwork</string>
@@ -553,22 +456,12 @@
             <key>SKAdNetworkIdentifier</key>
             <string>av6w8kgt66.skadnetwork</string>
         </dict>
-        <dict>
-            <key>SKAdNetworkIdentifier</key>
-            <string>f38h382jlk.skadnetwork</string>
-        </dict>
-        <dict>
-            <key>SKAdNetworkIdentifier</key>
-            <string>hs6bdukanm.skadnetwork</string>
-        </dict>
+
         <dict>
             <key>SKAdNetworkIdentifier</key>
             <string>kbd757ywx3.skadnetwork</string>
         </dict>
-        <dict>
-            <key>SKAdNetworkIdentifier</key>
-            <string>ludvb6z3bs.skadnetwork</string>
-        </dict>
+
         <dict>
             <key>SKAdNetworkIdentifier</key>
             <string>m8dbw4sv7c.skadnetwork</string>
@@ -581,22 +474,13 @@
             <key>SKAdNetworkIdentifier</key>
             <string>prcb7njmu6.skadnetwork</string>
         </dict>
-        <dict>
-            <key>SKAdNetworkIdentifier</key>
-            <string>t38b2kh725.skadnetwork</string>
-        </dict>
+
         <dict>
             <key>SKAdNetworkIdentifier</key>
             <string>tl55sbb4fm.skadnetwork</string>
         </dict>
-        <dict>
-            <key>SKAdNetworkIdentifier</key>
-            <string>wzmmz9fp6w.skadnetwork</string>
-        </dict>
-        <dict>
-            <key>SKAdNetworkIdentifier</key>
-            <string>yclnxrl5pm.skadnetwork</string>
-        </dict>
+
+
         <dict>
             <key>SKAdNetworkIdentifier</key>
             <string>ydx93a7ass.skadnetwork</string>
