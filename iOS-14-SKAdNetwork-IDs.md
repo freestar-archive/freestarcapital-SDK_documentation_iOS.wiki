@@ -5,47 +5,54 @@
  Below is a portion of the plist with network keys of Freestar partner SDKs. You may add or remove other networks; all participatin in the `SKAdNetwork` system is opt-in.
 
  ```
-<key>SKAdNetworkItems</key>
-<array>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>7953JERFZD.skadnetwork</string>
-    </dict>
-    <dict>   
-         <key>SKAdNetworkIdentifier</key>
-         <string>cstr6suwn9.skadnetwork</string>
-    </dict>
-    <dict>   
-         <key>SKAdNetworkIdentifier</key>
-         <string>4PFYVQ9L8R.skadnetwork</string>
-    </dict>
-    <dict>   
-         <key>SKAdNetworkIdentifier</key>
-         <string>GTA9LK7P23.skadnetwork</string>
-    </dict>
-    <dict>   
-         <key>SKAdNetworkIdentifier</key>
-         <string>ludvb6z3bs.skadnetwork</string>
-    </dict>
-    <dict>   
-         <key>SKAdNetworkIdentifier</key>
-         <string>ECPZ2SRF59.skadnetwork</string>
-    </dict>
-    <dict>   
-         <key>SKAdNetworkIdentifier</key>
-         <string>v9wttpbfk9.skadnetwork</string>
-    </dict>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>n38lu8286q.skadnetwork</string>
-    </dict>
-    <dict>   
-         <key>SKAdNetworkIdentifier</key>
-         <string>4DZT52R2T5.skadnetwork</string>
-    </dict>
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+    "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+    <array>
 
-<!-- MOPUB AND UNITY ADS -->
-<!-- UNITY ADS -->
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>7953JERFZD.skadnetwork</string>
+        </dict>
+        <!-- admob -->
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>cstr6suwn9.skadnetwork</string>
+        </dict>
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>4PFYVQ9L8R.skadnetwork</string>
+        </dict>
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>GTA9LK7P23.skadnetwork</string>
+        </dict>
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>ludvb6z3bs.skadnetwork</string>
+        </dict>
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>ECPZ2SRF59.skadnetwork</string>
+        </dict>
+
+        <!-- facebook -->
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>v9wttpbfk9.skadnetwork</string>
+        </dict>
+
+        <!-- facebook -->
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>n38lu8286q.skadnetwork</string>
+        </dict>
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>4DZT52R2T5.skadnetwork</string>
+        </dict>
+
+        <!-- UNITY ADS -->
         <dict><!-- Criteo Corp -->
             <key>SKAdNetworkIdentifier</key>
             <string>hs6bdukanm.skadnetwork</string>
@@ -215,7 +222,7 @@
             <string>f73kdq92p3.skadnetwork</string>
         </dict>
 
-<!--MOPUB-->
+        <!--MOPUB-->
         <dict>
             <key>SKAdNetworkIdentifier</key>
             <string>22mmun2rn5.skadnetwork</string>
@@ -428,7 +435,172 @@
             <key>SKAdNetworkIdentifier</key>
             <string>z4gj7hsk7h.skadnetwork</string>
         </dict>
-</array>
+
+        <!-- Vungle -->
+        <!--  Vungle  -->
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>GTA9LK7P23.skadnetwork</string>
+        </dict>
+        <!--  Adikteev  -->
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>ydx93a7ass.skadnetwork</string>
+        </dict>
+        <!--  Aarki  -->
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>4FZDC2EVR5.skadnetwork</string>
+        </dict>
+        <!--  AdColony  -->
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>4PFYVQ9L8R.skadnetwork</string>
+        </dict>
+        <!--  Appier  -->
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>v72qych5uu.skadnetwork</string>
+        </dict>
+        <!--  Appreciate  -->
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>mlmmfzh3r3.skadnetwork</string>
+        </dict>
+        <!--  Beeswax  -->
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>c6k4g5qg8m.skadnetwork</string>
+        </dict>
+        <!--  Jampp  -->
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>YCLNXRL5PM.skadnetwork</string>
+        </dict>
+        <!--  LoopMe  -->
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>5lm9lj6jb7.skadnetwork</string>
+        </dict>
+        <!--  MyTarget  -->
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>n9x2a789qt.skadnetwork</string>
+        </dict>
+        <!--  Pubnative  -->
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>TL55SBB4FM.skadnetwork</string>
+        </dict>
+        <!--  Remerge  -->
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>2U9PT9HC89.skadnetwork</string>
+        </dict>
+        <!--  RTB House  -->
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>8s468mfl3y.skadnetwork</string>
+        </dict>
+        <!--  Sabio  -->
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>GLQZH8VGBY.skadnetwork</string>
+        </dict>
+        <!--  Webeye  -->
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>22mmun2rn5.skadnetwork</string>
+        </dict>
+        <!--  YouAppi  -->
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>3RD42EKR43.skadnetwork</string>
+        </dict>
+
+        <!-- applovin -->
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>2u9pt9hc89.skadnetwork</string>
+        </dict>
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>4468km3ulz.skadnetwork</string>
+        </dict>
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>4fzdc2evr5.skadnetwork</string>
+        </dict>
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>7ug5zh24hu.skadnetwork</string>
+        </dict>
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>8s468mfl3y.skadnetwork</string>
+        </dict>
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>9rd848q2bz.skadnetwork</string>
+        </dict>
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>9t245vhmpl.skadnetwork</string>
+        </dict>
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>av6w8kgt66.skadnetwork</string>
+        </dict>
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>f38h382jlk.skadnetwork</string>
+        </dict>
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>hs6bdukanm.skadnetwork</string>
+        </dict>
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>kbd757ywx3.skadnetwork</string>
+        </dict>
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>ludvb6z3bs.skadnetwork</string>
+        </dict>
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>m8dbw4sv7c.skadnetwork</string>
+        </dict>
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>mlmmfzh3r3.skadnetwork</string>
+        </dict>
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>prcb7njmu6.skadnetwork</string>
+        </dict>
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>t38b2kh725.skadnetwork</string>
+        </dict>
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>tl55sbb4fm.skadnetwork</string>
+        </dict>
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>wzmmz9fp6w.skadnetwork</string>
+        </dict>
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>yclnxrl5pm.skadnetwork</string>
+        </dict>
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>ydx93a7ass.skadnetwork</string>
+        </dict>
+    </array>
+</plist>
  ```
 
  The keys listed above are for the following partner networks:
