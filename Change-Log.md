@@ -1,5 +1,24 @@
 ## Changelog
 
+##### 20200-12-08
+
+New ad unit: native ads, allowing the publisher to control the ad layout.
+
+1. Core SDK (`FreestarAds` pod) version 3.5.0, including the `FreestarNativeAd` API
+
+2. Facebook, Google Admob, GAM, and Mopub adapters with native ad support:
+
+    * `FreestarAds-Facebook`    v. 3.3.0
+    * `FreestarAds-GAM`         v. 1.2.0
+    * `FreestarAds-Googleadmob` v. 2.3.0
+    * `FreestarAds-Mopub`       v. 3.3.0
+
+3. Added instructions for delivering native ads to the Objective-C and Swift pages
+
+4. Updated sample Objective-C and Swift apps to incorporate native ads.
+
+5. Added Small and Medium Native templates (.xib files) to the sample app repo as starting points for publisher ad customization.
+
 ##### 2020-11-11
 
 1. Core SDK (`FreestarAds` pod) version 3.4.4 with improved banner refresh performance.
