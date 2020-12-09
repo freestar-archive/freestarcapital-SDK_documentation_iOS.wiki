@@ -10,7 +10,7 @@ This document describes how to integrate the Freestar SDK into your Swift iOS ap
   <i>All</i> applicable providers are enabled by default.
 </blockquote>
 
-The current version of the Freestar SDK is 3.4.4.
+The current version of the Freestar SDK is 3.5.0.
 
 <table>
   <tr><td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
@@ -44,7 +44,7 @@ platform :ios, '10.0' # minimum ios version
 target 'FreestarSwiftSample' do # app name
   # Uncomment the next line if you're using Swift or would like to use dynamic frameworks
   # use_frameworks!
-  pod 'FreestarAds', '~> 3.2' # required
+  pod 'FreestarAds', '~> 3.5' # required
 
   # Only specify the partners for which you want to run ads
   pod 'FreestarAds-AdColony', '~> 3.1'
