@@ -12,12 +12,12 @@
 
         <dict>
             <key>SKAdNetworkIdentifier</key>
-            <string>7953JERFZD.skadnetwork</string>
+            <string>7953jerfzd.skadnetwork</string>
         </dict>
         <!-- admob -->
         <dict>
             <key>SKAdNetworkIdentifier</key>
-            <string>4PFYVQ9L8R.skadnetwork</string>
+            <string>4pfyvq9l8r.skadnetwork</string>
         </dict>
         <dict>
             <key>SKAdNetworkIdentifier</key>
@@ -25,7 +25,7 @@
         </dict>
         <dict>
             <key>SKAdNetworkIdentifier</key>
-            <string>ECPZ2SRF59.skadnetwork</string>
+            <string>ecpz2srf59.skadnetwork</string>
         </dict>
         <dict>
             <key>SKAdNetworkIdentifier</key>
@@ -50,7 +50,7 @@
         </dict>
         <dict><!-- Criteo SA (Manage.com) -->
             <key>SKAdNetworkIdentifier</key>
-            <string>9RD848Q2BZ.skadnetwork</string>
+            <string>9rd848q2bz.skadnetwork</string>
         </dict>
         <dict><!-- Maiden Marketing Pvt Ltd.  -->
             <key>SKAdNetworkIdentifier</key>
@@ -66,7 +66,7 @@
         </dict>
         <dict><!-- Unity Technologies -->
             <key>SKAdNetworkIdentifier</key>
-            <string>4DZT52R2T5.skadnetwork</string>
+            <string>4dzt52r2t5.skadnetwork</string>
         </dict>
 
         <dict><!-- Persona.ly LTD -->
@@ -83,15 +83,15 @@
         </dict>
         <dict><!-- Jampp LTD -->
             <key>SKAdNetworkIdentifier</key>
-            <string>YCLNXRL5PM.skadnetwork</string>
+            <string>yclnxrl5pm.skadnetwork</string>
         </dict>
         <dict><!-- Aarki, Inc. -->
             <key>SKAdNetworkIdentifier</key>
-            <string>4FZDC2EVR5.skadnetwork</string>
+            <string>4fzdc2evr5.skadnetwork</string>
         </dict>
         <dict><!-- Chartboost, Inc. -->
             <key>SKAdNetworkIdentifier</key>
-            <string>F38H382JLK.skadnetwork</string>
+            <string>f38h382jlk.skadnetwork</string>
         </dict>
         <dict><!-- LoopMe Ltd -->
             <key>SKAdNetworkIdentifier</key>
@@ -107,11 +107,11 @@
         </dict>
         <dict><!-- mkhoj Solutions Private Limited -->
             <key>SKAdNetworkIdentifier</key>
-            <string>WZMMZ9FP6W.skadnetwork</string>
+            <string>wzmmz9fp6w.skadnetwork</string>
         </dict>
         <dict><!-- Remerge GmbH -->
             <key>SKAdNetworkIdentifier</key>
-            <string>2U9PT9HC89.skadnetwork</string>
+            <string>2u9pt9hc89.skadnetwork</string>
         </dict>
         <dict><!-- Appier Inc.  -->
             <key>SKAdNetworkIdentifier</key>
@@ -123,11 +123,11 @@
         </dict>
         <dict><!-- Mintegral -->
             <key>SKAdNetworkIdentifier</key>
-            <string>KBD757YWX3.skadnetwork</string>
+            <string>kbd757ywx3.skadnetwork</string>
         </dict>
         <dict><!-- DATASEAT LTD -->
             <key>SKAdNetworkIdentifier</key>
-            <string>M8DBW4SV7C.skadnetwork</string>
+            <string>m8dbw4sv7c.skadnetwork</string>
         </dict>
 
         <dict><!-- Apptimus LTD -->
@@ -144,7 +144,7 @@
         </dict>
         <dict><!-- Moloco, Inc -->
             <key>SKAdNetworkIdentifier</key>
-            <string>9T245VHMPL.skadnetwork</string>
+            <string>9t245vhmpl.skadnetwork</string>
         </dict>
         <dict><!-- BYTEMOD PTE. LTD-CN -->
             <key>SKAdNetworkIdentifier</key>
@@ -164,15 +164,15 @@
         </dict>
         <dict><!-- Liftoff Mobile, Inc. -->
             <key>SKAdNetworkIdentifier</key>
-            <string>7UG5ZH24HU.skadnetwork</string>
+            <string>7ug5zh24hu.skadnetwork</string>
         </dict>
         <dict><!-- Sabio Mobile Inc. -->
             <key>SKAdNetworkIdentifier</key>
-            <string>GLQZH8VGBY.skadnetwork</string>
+            <string>glqzh8vgby.skadnetwork</string>
         </dict>
         <dict><!-- YouAppi Inc -->
             <key>SKAdNetworkIdentifier</key>
-            <string>3RD42EKR43.skadnetwork</string>
+            <string>3rd42ekr43.skadnetwork</string>
         </dict>
         <dict><!-- ADTIMING TECHNOLOGY PTE. LTD. -->
             <key>SKAdNetworkIdentifier</key>
@@ -184,7 +184,7 @@
         </dict>
         <dict><!-- Snap Inc. -->
             <key>SKAdNetworkIdentifier</key>
-            <string>424M5254LK.skadnetwork</string>
+            <string>424m5254lk.skadnetwork</string>
         </dict>
         <dict><!-- RTBHouse Pte LTD -->
             <key>SKAdNetworkIdentifier</key>
@@ -192,7 +192,7 @@
         </dict>
         <dict><!-- PubNative GMBH -->
             <key>SKAdNetworkIdentifier</key>
-            <string>TL55SBB4FM.skadnetwork</string>
+            <string>tl55sbb4fm.skadnetwork</string>
         </dict>
         <dict><!-- CrossInstall -->
             <key>SKAdNetworkIdentifier</key>
@@ -381,7 +381,7 @@
         <!-- Vungle -->
         <dict>
             <key>SKAdNetworkIdentifier</key>
-            <string>GTA9LK7P23.skadnetwork</string>
+            <string>gta9lk7p23.skadnetwork</string>
         </dict>
 
         <!--  Appier  -->
@@ -408,12 +408,12 @@
         <!--  Pubnative  -->
         <dict>
             <key>SKAdNetworkIdentifier</key>
-            <string>TL55SBB4FM.skadnetwork</string>
+            <string>tl55sbb4fm.skadnetwork</string>
         </dict>
         <!--  Remerge  -->
         <dict>
             <key>SKAdNetworkIdentifier</key>
-            <string>2U9PT9HC89.skadnetwork</string>
+            <string>2u9pt9hc89.skadnetwork</string>
         </dict>
         <!--  RTB House  -->
         <dict>
@@ -423,13 +423,13 @@
         <!--  Sabio  -->
         <dict>
             <key>SKAdNetworkIdentifier</key>
-            <string>GLQZH8VGBY.skadnetwork</string>
+            <string>glqzh8vgby.skadnetwork</string>
         </dict>
 
         <!--  YouAppi  -->
         <dict>
             <key>SKAdNetworkIdentifier</key>
-            <string>3RD42EKR43.skadnetwork</string>
+            <string>3rd42ekr43.skadnetwork</string>
         </dict>
 
         <!-- applovin -->
