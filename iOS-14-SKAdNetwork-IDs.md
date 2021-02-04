@@ -4,6 +4,7 @@
 
  Below is a portion of the plist with network keys of Freestar partner SDKs. You may add or remove other networks; all participation in the `SKAdNetwork` system is opt-in.
 
+
  ```
 <?xml version="1.0" encoding="UTF-8"?><!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
     "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
@@ -479,7 +480,10 @@
             <key>SKAdNetworkIdentifier</key>
             <string>tl55sbb4fm.skadnetwork</string>
         </dict>
-
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>g28c52eehv.skadnetwork</string>
+        </dict>
 
         <dict>
             <key>SKAdNetworkIdentifier</key>
@@ -491,12 +495,20 @@
 
  The keys listed above are for the following partner networks:
 
- * Mopub
- * GoogleAdmob and GAM
- * AdColony
- * Vungle
- * AppLovin
- * Tapjoy
- * Facebook
- * Unity
+<table>
+  <tr><td>Ad Provider</td>
+  <tr>  <td>AdColony</td> 
+  <tr>  <td>Amazon</td> 
+  <tr>  <td>AppLovin</td> 
+  <tr>  <td>Criteo</td> 
+
+  <tr>  <td>Facebook</td> 
+  <tr>  <td>Admob</td> 
+
+  <tr>  <td>MoPub</td> 
+  <tr>  <td>Tapjoy</td> 
+  <tr>  <td>Unity Ads</td> 
+  <tr>  <td>Vungle</td> 
+
+
 
