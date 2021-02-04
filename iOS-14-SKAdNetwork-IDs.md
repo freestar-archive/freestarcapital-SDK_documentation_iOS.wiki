@@ -152,10 +152,6 @@
         </dict>
         <dict>
             <key>SKAdNetworkIdentifier</key>
-            <string>cj5566h2ga.skadnetwork  </string>
-        </dict>
-        <dict>
-            <key>SKAdNetworkIdentifier</key>
             <string>cstr6suwn9.skadnetwork</string>
         </dict>
         <dict>
