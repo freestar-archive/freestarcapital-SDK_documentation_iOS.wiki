@@ -1,6 +1,6 @@
 # Testing
 
-For iOS, please use our iOS test key **X4mdFv** (we have a different key for Android, so don't use for both iOS and Android) for all your iOS testing runs and enable test mode.  
+For iOS, please use our iOS test key **P8RIA3** (we have a different key for Android, so don't use for both iOS and Android) for all your iOS testing runs and enable test mode.  
 
 Turn on test mode:
 <pre>
