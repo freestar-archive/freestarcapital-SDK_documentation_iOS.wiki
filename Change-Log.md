@@ -1,6 +1,11 @@
 ## Changelog
 
-##### 20200-12-08
+##### 2021-02-22
+
+Core SDK (`FreestarAds` pod) version 3.5.1.  GDPR Update - Allow all SDK partners to participate in all auctions regardless of geo.
+
+
+##### 2020-12-08
 
 New ad unit: native ads, allowing the publisher to control the ad layout.
 
