@@ -34,10 +34,12 @@ Recently, in Xcode 12.2, Apple made some breaking changes in Xcode related to bu
 
 then, it is suggested to use this cocoapods post install hook in your Podfile:
 
-post_install do |installer|
-  installer.pods_project.build_configurations.each do |config|
-    config.build_settings["EXCLUDED_ARCHS[sdk=iphonesimulator*]"] = "arm64"
-  end
-end
+`
+_    post_install do |installer|_
+      _installer.pods_project.build_configurations.each do |config|_
+        _config.build_settings["EXCLUDED_ARCHS[sdk=iphonesimulator*]"] = "arm64"_
+      _end_
+    _end_
+`
 
 This is a temporary fix and should address the issue of build failures resulting from Xcode attempting to build (arm64) simulator on Intel Macs.  As of our latest SDK release, we do this automatically in the podspec via xcconfigs, however not every SDK vendor has adopted this workaround.  This post install hook is only needed if you are running Xcode 12 on Intel hardware and wanting to run simulator, and you have a cocoapods dependency that is not Xcode 12 / arm64 compliant.
