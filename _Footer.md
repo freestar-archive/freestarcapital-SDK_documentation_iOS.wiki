@@ -26,7 +26,7 @@ Please see our list: https://github.com/freestarcapital/SDK_documentation_iOS/wi
 
 Currently, we do not support the building of our SDK on M1 macs.  This will be addressed in an upcoming release.
 
-# Xcode 12 related build errors
+# Xcode 12 related cocoapods build errors
 
 Recently, in Xcode 12.2, Apple made some breaking changes in Xcode related to build settings.  By default, arm64 architecture is now added to ARCHS_STANDARD.  In addition, they have removed support for VALID_ARCHS setting from Xcode.  Apple also added, in Xcode 12, a new build setting called **Excluded Architectures**.  The reason Apple added arm64 is to support simulator on M1 Mac hardware.  However this causes build issues running simulator on Intel Macs.  As a result, publishers running Xcode on Intel Macs will need to make usage of the EXCLUDED_ARCHS build setting, for simulator testing, to exclude the arm64 simulator.  So, if your Xcode build is failing with arm64 simulator errors in the log, such as:
 
