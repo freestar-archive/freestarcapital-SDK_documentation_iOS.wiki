@@ -33,7 +33,12 @@ Recently, in Xcode 12.2, Apple made some breaking changes in Xcode related to bu
 `building for iOS Simulator, but linking in object file built for iOS, file for architecture arm64`
 
 then, it is suggested to use this cocoapods post install hook in your Podfile:
-
+`
+post_install do |installer|
+  installer.pods_project.build_configurations.each do |config|
+    config.build_settings["EXCLUDED_ARCHS[sdk=iphonesimulator*]"] = "arm64"
+  end
+end`
 `
      post_install do |installer|
        installer.pods_project.build_configurations.each do |config|
