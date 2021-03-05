@@ -43,3 +43,8 @@ then, it is suggested to use this cocoapods post install hook in your Podfile:
 
 
 This is a temporary fix and should address the issue of build failures resulting from Xcode attempting to build (arm64) simulator on Intel Macs.  As of our latest SDK release, we do this automatically in the podspec via xcconfigs, however not every SDK vendor has adopted this workaround.  This post install hook is only needed if you are running Xcode 12 on Intel hardware and wanting to run simulator, and you have a cocoapods dependency that is not Xcode 12 / arm64 compliant.
+
+For further reference:
+[https://github.com/CocoaPods/CocoaPods/issues/10104](https://github.com/CocoaPods/CocoaPods/issues/10104)
+[https://stackoverflow.com/questions/63607158/xcode-12-building-for-ios-simulator-but-linking-in-object-file-built-for-ios/63955114#63955114](https://stackoverflow.com/questions/63607158/xcode-12-building-for-ios-simulator-but-linking-in-object-file-built-for-ios/63955114#63955114)
+
