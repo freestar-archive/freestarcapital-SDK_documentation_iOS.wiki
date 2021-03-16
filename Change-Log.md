@@ -1,5 +1,23 @@
 ## Changelog
 
+##### 2021-03-15
+
+1. Core SDK (`FreestarAds` pod) version 3.6.0. Support for Partner Failure Reason (PFR) tracking, new adapters
+2. Adapter updates for AdColony, AppLovin, Amazon, Criteo, Googleadmob, GAM, Tapjoy, Unity, Mopub, and Vungle:
+    
+    * `FreestarAds-AdColony`        v. 3.2.0
+    * `FreestarAds-AppLovin`        v. 3.3.0
+    * `FreestarAds-Amazon`          v. 2.2.0
+    * `FreestarAds-Criteo`          v. 1.1.0
+    * `FreestarAds-Googleadmob`     v. 2.4.0
+    * `FreestarAds-GAM`             v. 1.3.0
+    * `FreestarAds-Tapjoy`          v. 3.2.0
+    * `FreestarAds-Unity`           v. 4.2.0
+    * `FreestarAds-Mopub`           v. 3.4.0
+    * `FreestarAds-Vungle`          v. 3.2.0
+
+3. Nimbus adapter version 1.0.0 has been released, and can now be included by adding `pod 'FreestarAds-Nimbus', '~>1.0'` to the Podfile
+
 ##### 2021-02-22
 
 Core SDK (`FreestarAds` pod) version 3.5.1.  GDPR Update - Allow all SDK partners to participate in all auctions regardless of geo.

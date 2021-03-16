@@ -10,25 +10,26 @@ This document describes how to integrate the Freestar SDK into your Swift iOS ap
   <i>All</i> applicable providers are enabled by default.
 </blockquote>
 
-The current version of the Freestar SDK is 3.5.1.
+The current version of the Freestar SDK is 3.6.0.
 
 <table>
   <tr><td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
 
-  <tr>  <td>AdColony</td> <td>4.4.1.1</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
-  <tr>  <td>Amazon</td> <td>3.0.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Preroll</td> </tr>
-  <tr>  <td>AppLovin</td> <td>6.14.8</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td>  </tr>
-  <tr>  <td>Criteo</td> <td>3.4.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>AdColony</td> <td>4.5.0</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
+  <tr>  <td>Amazon</td> <td>3.1.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Preroll</td> </tr>
+  <tr>  <td>AppLovin</td> <td>6.15.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td>  </tr>
+  <tr>  <td>Criteo</td> <td>3.10.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
 
-  <tr>  <td>Facebook</td> <td>6.2.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
-  <tr>  <td>Admob</td> <td>7.68.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
-  <tr>  <td>Google Ads Manager</td> <td>7.68.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
+  <tr>  <td>Facebook</td> <td>6.3.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
+  <tr>  <td>Admob</td> <td>7.69.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
+  <tr>  <td>Google Ads Manager</td> <td>7.69.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
 
   <tr>  <td>MoPub</td> <td>5.14.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
-  <tr>  <td>Tapjoy</td> <td>12.4.2</td>  <td>Fullscreen Rewarded</td> </tr>
-  <tr>  <td>Unity Ads</td> <td>4.1.2</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
-  <tr>  <td>Vungle</td> <td>6.8.1</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
+  <tr>  <td>Tapjoy</td> <td>12.7.1</td>  <td>Fullscreen Rewarded</td> </tr>
+  <tr>  <td>Unity Ads</td> <td>3.6.0</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
+  <tr>  <td>Vungle</td> <td>6.9.1</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
   <tr>  <td>Google IMA</td> <td>3.13.0</td>  <td>Preroll</td> </tr>
+
 
 </table>
 
@@ -44,7 +45,7 @@ platform :ios, '10.0' # minimum ios version
 target 'FreestarSwiftSample' do # app name
   # Uncomment the next line if you're using Swift or would like to use dynamic frameworks
   # use_frameworks!
-  pod 'FreestarAds', '~> 3.5' # required
+  pod 'FreestarAds', '~> 3.6' # required
 
   # Only specify the partners for which you want to run ads
   pod 'FreestarAds-AdColony', '~> 3.1'
@@ -59,6 +60,7 @@ target 'FreestarSwiftSample' do # app name
   pod 'FreestarAds-GAM', '~> 1.0'
   pod 'FreestarAds-Facebook', '~> 3.1'
   pod 'FreestarAds-Mopub', '~> 3.2'
+  pod 'FreestarAds-Nimbus', '~> 1.0'
 
 end
 ```
