@@ -1,5 +1,5 @@
 # Important iOS 14 Changes
-  One thing that you must do as a publisher is set the Facebook <code>setAdvertiserTrackingEnabled</code> flag appropriately, since Facebook is one of our partners.  <a href="https://developers.facebook.com/docs/audience-network/guides/advertising-tracking-enabled">Here is the official document from Facebook.</a>  Generally speaking, one way you could approach this is if the user has granted the app permission to track them at the OS level, then you would set this flag to true.  By default, the flag will be set to false, meaning Facebook will not serve any ads.  We leave this implementation to you, the publisher, in order to give you more control.
+  One thing that you must do as a publisher is set the Facebook <code>setAdvertiserTrackingEnabled</code> flag appropriately, since Facebook is one of our partners.  <a href="https://developers.facebook.com/docs/audience-network/guides/advertising-tracking-enabled">Here is the official document from Facebook.</a>  Generally speaking, one way you could approach this is if the user has granted the app permission to track them at the OS level, then you would set this flag to true.  By default, the flag will be set to false, meaning Facebook will not serve any ads.  We leave this implementation detail to you, the publisher, in order to give you more control.
   
 # Testing
 
