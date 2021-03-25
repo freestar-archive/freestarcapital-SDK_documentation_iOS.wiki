@@ -342,6 +342,42 @@
             <key>SKAdNetworkIdentifier</key>
             <string>275upjj5gd.skadnetwork</string>
         </dict>
+        <dict>
+           <key>SKAdNetworkIdentifier</key>
+           <string>e5fvkxwrpn.skadnetwork</string>
+        </dict>
+        <dict>
+           <key>SKAdNetworkIdentifier</key>
+           <string>k674qkevps.skadnetwork</string>
+       </dict>
+       <dict>
+           <key>SKAdNetworkIdentifier</key>
+           <string>2fnua5tdw4.skadnetwork</string>
+       </dict>
+       <dict>
+           <key>SKAdNetworkIdentifier</key>
+           <string>hjevpa356n.skadnetwork</string>
+       </dict>
+       <dict>
+           <key>SKAdNetworkIdentifier</key>
+           <string>pwa73g5rt2.skadnetwork</string>
+       </dict>
+       <dict>
+           <key>SKAdNetworkIdentifier</key>
+           <string>6xzpu9s2p8.skadnetwork</string>
+       </dict>
+       <dict>
+           <key>SKAdNetworkIdentifier</key>
+           <string>feyaarzu9v.skadnetwork</string>
+       </dict>
+       <dict>
+           <key>SKAdNetworkIdentifier</key>
+           <string>54nzkqm89y.skadnetwork</string>
+       </dict>
+       <dict>
+           <key>SKAdNetworkIdentifier</key>
+           <string>9b89h5y424.skadnetwork</string>
+       </dict>
     </array>
 </plist>
  ```
