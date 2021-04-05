@@ -10,7 +10,7 @@ This document describes how to integrate the Freestar SDK into your native iOS a
   <i>All</i> applicable providers are enabled by default.
 </blockquote>
 
-The current version of the Freestar SDK is 3.6.0.
+The current version of the Freestar SDK is 3.6.1.
 
 <table>
   <tr><td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>

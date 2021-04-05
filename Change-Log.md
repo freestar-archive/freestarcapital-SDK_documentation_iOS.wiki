@@ -1,5 +1,9 @@
 ## Changelog
 
+##### 2021-04-05
+
+Core SDK (`FreestarAds` pod) version 3.6.1. Bug fixes.
+
 ##### 2021-03-15
 
 1. Core SDK (`FreestarAds` pod) version 3.6.0. Support for Partner Failure Reason (PFR) tracking, new adapters
