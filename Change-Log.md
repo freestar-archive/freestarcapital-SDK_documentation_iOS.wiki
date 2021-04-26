@@ -1,5 +1,10 @@
 ## Changelog
 
+##### 2021-04-26
+
+* Nimbus adapter (`FreestarAds-Nimbus` pod) v. 1.0.3 released (bug fixes)
+* AdColony adapter (`FreestarAds-AdColony` pod) v. 3.2.1 released (dependency fix)
+
 ##### 2021-04-05
 
 Core SDK (`FreestarAds` pod) version 3.6.1. Bug fixes.
