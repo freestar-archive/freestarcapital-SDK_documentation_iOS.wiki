@@ -1,5 +1,24 @@
 ## Changelog
 
+##### 2021-05-03
+
+1. Core SDK (`FreestarAds` pod) version 4.0.0. GDPR compliant, see [GDPR FAQ](https://freestar.atlassian.net/wiki/spaces/FD/pages/1556709377/Freestar+App+SDK+-+GDPR+FAQ).
+2. Adapter updates for AdColony, AppLovin, Amazon, Criteo, Googleadmob, GAM, Google, Tapjoy, Unity, Mopub, Nimbus, and Vungle:
+    
+    * `FreestarAds-AdColony`        v. 4.0.0
+    * `FreestarAds-AppLovin`        v. 4.0.0
+    * `FreestarAds-Amazon`          v. 3.0.0
+    * `FreestarAds-Criteo`          v. 2.0.0
+    * `FreestarAds-Googleadmob`     v. 3.0.0
+    * `FreestarAds-GAM`             v. 2.0.0
+    * `FreestarAds-Google`          v. 4.0.0
+    * `FreestarAds-Tapjoy`          v. 4.0.0
+    * `FreestarAds-Unity`           v. 5.0.0
+    * `FreestarAds-Mopub`           v. 4.0.0
+    * `FreestarAds-Nimbus`          v. 2.0.0
+    * `FreestarAds-Vungle`          v. 4.0.0
+
+
 ##### 2021-04-26
 
 * Nimbus adapter (`FreestarAds-Nimbus` pod) v. 1.0.3 released (bug fixes)
