@@ -49,7 +49,7 @@ target 'FreestarSwiftSample' do # app name
   # Only specify the partners for which you want to run ads
   pod 'FreestarAds-AdColony', '~> 4.0'
   pod 'FreestarAds-AppLovin', '~> 4.0'
-  pod 'FreestarAds-Googleadmob', '~> 4.0'
+  pod 'FreestarAds-Googleadmob', '~> 3.0'
   pod 'FreestarAds-Tapjoy', '~> 4.0'
   pod 'FreestarAds-Unity', '~> 5.0'
   pod 'FreestarAds-Vungle', '~> 4.0'
