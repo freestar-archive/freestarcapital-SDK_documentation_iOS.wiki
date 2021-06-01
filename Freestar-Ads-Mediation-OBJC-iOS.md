@@ -278,6 +278,13 @@ This allows your app to listen to ad events and act appropriately. You will pass
 FreestarReward *rew = [FreestarReward blankReward];
 rew.rewardName = @"Coins";
 rew.rewardAmount = 1000;
+rew.userID = @"CoolGuy";
+rew.secretKey = @"Bx34da3yn";
+
+        //Note: If you want to use server-to-server rewarded callbacks, the Freestar team will provide
+        //      you with a secret key and only that will work.
+        //      However, if you want to use client-side only rewarded callbacks, then you can supply
+        //      your own "secretKey" or null.
 
 //self is the object that implements FreestarRewardedDelegate
 self.rewarded = [[FreestarRewardedAd alloc] initWithDelegate:self
