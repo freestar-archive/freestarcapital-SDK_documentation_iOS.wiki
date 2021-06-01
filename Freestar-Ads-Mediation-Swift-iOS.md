@@ -283,6 +283,14 @@ This allows your app to listen to ad events and act appropriately. You will pass
 let rew = FreestarReward.blank()
 rew.rewardName = "Coins"
 rew.rewardAmount = 1000
+rew.userID = "CoolGuy"
+rew.secretKey = "Bx34da3yn"
+
+        //Note: If you want to use server-to-server rewarded callbacks, the Freestar team will provide
+        //      you with a secret key and only that will work.
+        //      However, if you want to use client-side only rewarded callbacks, then you can supply
+        //      your own "secretKey" or null.
+
 self.rewardedAd = FreestarRewardedAd(delegate: self, andReward: rew)
 self.rewardedAd?.loadPlacement("rewarded_p1") //or pass in nil for default
 ```
