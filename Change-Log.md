@@ -1,5 +1,9 @@
 ## Changelog
 
+##### 2021-06-11
+
+* TAM (Amazon Publisher Services) adapter added: Cocoapod `FreestarAds-TAM` v. 1.0.0
+
 ##### 2021-05-03
 
 1. Core SDK (`FreestarAds` pod) version 4.0.0. GDPR compliant, see [GDPR FAQ](https://freestar.atlassian.net/wiki/spaces/FD/pages/1556709377/Freestar+App+SDK+-+GDPR+FAQ).

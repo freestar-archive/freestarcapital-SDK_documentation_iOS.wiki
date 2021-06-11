@@ -28,7 +28,7 @@ The current version of the Freestar SDK is 4.0.0.
   <tr>  <td>Vungle</td> <td>6.9.1</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
   <tr>  <td>Google IMA</td> <td>3.14.1</td>  <td>Preroll</td> </tr>
   <tr>  <td>Nimbus</td> <td>1.8.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
-
+  <tr>  <td>TAM (Amazon Publisher Services)</td> <td>4.0.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
 
 </table>
 
@@ -59,7 +59,7 @@ target 'FreestarSwiftSample' do # app name
   pod 'FreestarAds-GAM', '~> 2.0'
   pod 'FreestarAds-Mopub', '~> 4.0'
   pod 'FreestarAds-Nimbus', '~> 2.0'
-
+  pod 'FreestarAds-TAM', '~> 1.0'
 end
 ```
 
