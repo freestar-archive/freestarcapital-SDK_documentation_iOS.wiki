@@ -1,5 +1,9 @@
 ## Changelog
 
+##### 2011-06-14
+
+ReactNative doc updated for plugin version 1.2.0, with updated banner and newly included native ad support.
+
 ##### 2021-06-11
 
 * TAM (Amazon Publisher Services) adapter added: Cocoapod `FreestarAds-TAM` v. 1.0.0

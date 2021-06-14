@@ -13,21 +13,20 @@ This document describes how to integrate the Freestar SDK into your ReactNative 
 The current version of the Freestar SDK is 4.0.0.
 
 <table>
-  <tr><td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
+  <tr>  <td>AdColony</td> <td>4.6.0</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
+  <tr>  <td>Amazon</td> <td>3.1.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Preroll</td> </tr>
+  <tr>  <td>AppLovin</td> <td>10.1.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td>  </tr>
+  <tr>  <td>Criteo</td> <td>4.3.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Admob</td> <td>7.69.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
+  <tr>  <td>Google Ads Manager</td> <td>7.69.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
 
-  <tr>  <td>AdColony</td> <td>4.4.1.1</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
-  <tr>  <td>Amazon</td> <td>3.0.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Preroll</td> </tr>
-  <tr>  <td>AppLovin</td> <td>6.14.8</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td>  </tr>
-  <tr>  <td>Criteo</td> <td>3.4.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
-
-  <tr>  <td>Facebook</td> <td>6.2.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>Admob</td> <td>7.68.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>Google Ads Manager</td> <td>7.68.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
-
-  <tr>  <td>MoPub</td> <td>5.14.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>Tapjoy</td> <td>12.4.2</td>  <td>Fullscreen Rewarded</td> </tr>
-  <tr>  <td>Unity Ads</td> <td>4.1.2</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
-  <tr>  <td>Vungle</td> <td>6.8.1</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
+  <tr>  <td>MoPub</td> <td>5.16.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
+  <tr>  <td>Tapjoy</td> <td>12.8.0</td>  <td>Fullscreen Rewarded</td> </tr>
+  <tr>  <td>Unity Ads</td> <td>3.7.0</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
+  <tr>  <td>Vungle</td> <td>6.9.1</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
+  <tr>  <td>Google IMA</td> <td>3.14.1</td>  <td>Preroll</td> </tr>
+  <tr>  <td>Nimbus</td> <td>1.8.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>TAM (Amazon Publisher Services)</td> <td>4.0.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
 </table>
 
 <h2>Project Setup</h2>
@@ -44,20 +43,22 @@ Then edit the <a href="https://github.com/freestarcapital/SDK_documentation_iOS/
 
 ```platform :ios, '10.0' # minimum ios version```
 
-2. You need to specify the partners for which you want to run ads via Freestar mediation. Add them to the Podfile:
+2. You need to specify the partners for which you want to run ads via Freestar mediation. Append them to the React-generated Podfile:
 
 ```
-pod 'FreestarAds-AdColony', '~> 3.1'
-pod 'FreestarAds-AppLovin', '~> 3.2'
-pod 'FreestarAds-Googleadmob', '~> 2.2'
-pod 'FreestarAds-Tapjoy', '~> 3.1'
-pod 'FreestarAds-Unity', '~> 4.1'
-pod 'FreestarAds-Vungle', '~> 3.1'
-pod 'FreestarAds-Amazon', '~> 2.1'
-pod 'FreestarAds-Criteo', '~> 1.0'
-pod 'FreestarAds-GAM', '~> 1.0'
-pod 'FreestarAds-Facebook', '~> 3.1'
-pod 'FreestarAds-Mopub', '~> 3.2'
+pod 'FreestarAds-AdColony', '~> 4.0'
+pod 'FreestarAds-AppLovin', '~> 4.0'
+pod 'FreestarAds-Googleadmob', '~> 3.0'
+pod 'FreestarAds-Tapjoy', '~> 4.0'
+pod 'FreestarAds-Unity', '~> 5.0'
+pod 'FreestarAds-Vungle', '~> 4.0'
+pod 'FreestarAds-Amazon', '~> 3.0'
+pod 'FreestarAds-Google', '~> 4.0'
+pod 'FreestarAds-Criteo', '~> 2.0'
+pod 'FreestarAds-GAM', '~> 2.0'
+pod 'FreestarAds-Mopub', '~> 4.0'
+pod 'FreestarAds-Nimbus', '~> 2.0'
+pod 'FreestarAds-TAM', '~> 1.0'
 ```
 
 Rerun `pod install` in the `ios` directory of the ReactNative project. Then open the generated `.xcworkspace` project with Xcode.
@@ -225,10 +226,19 @@ does not result in a fill.  Please see the <a href="https://github.com/freestarc
 <h2>Banner Ad</h2>
 
 FreeStar supports <strong>300x250</strong> (`MREC`) and <strong>320x50</strong> (`BANNER`) banner ad formats and allows you to
-control the refresh intervals remotely. You can use ReactNative to place the ads in appropriate locations in your app. To do so, first, import the BannerAd object from the plugin:
+control the refresh intervals remotely. You can use ReactNative to place the ads in appropriate locations in your app.
 
-`import BannerAd from 'freestar-plugin-react/BannerAd';
-`
+
+
+To do so, first, import the banner ad objects from the plugin:
+
+```
+import BannerAd from '@freestar/freestar-plugin-react-native/BannerAd';
+import MrecBannerAd from '@freestar/freestar-plugin-react-native/MrecBannerAd';
+import MrecBannerAd2 from '@freestar/freestar-plugin-react-native/MrecBannerAd2';
+```
+
+MrecBannerAd comes in separate classes to enable displaying the MREC-size ad in different contexts without them overriding each other -- a reload of an ad in one banner does not affect the others. There are 4 built-in options: `MrecBannerAd`, `MrecBannerAd2`, `MrecBannerAd3` and `MrecBannerAd4`, with identical behavior. The same setup applies to the Small and Medium native ad units (see below): 4 distinct options for each.
 
 Then setup the ad:
 
@@ -241,7 +251,42 @@ Then setup the ad:
       />
 ```
 
+And for MREC:
+
+```
+<View style={{ flexDirection: 'row', paddingTop: 10}}>
+  <MrecBannerAd
+      style={{width: 300, height: 250}}
+      requestOptions={
+        {
+            size:'MREC',
+            isCoppaEnabled: false,
+            targetingParams: {
+                  'someparam1': 'somevalue1',
+                  'someparam2': 'somevalue2',
+                  'someparam3': 'somevalue3',
+            },
+            testDeviceIds: ['deviceId1','deviceId2', 'deviceId3']
+        }
+      }
+      onBannerAdLoaded={bannerLoaded}
+      onBannerAdFailedToLoad={bannerFailed}
+  />
+</View>
+      
+  <View style={{ flexDirection: 'row', paddingTop: 10}}>
+  <MrecBannerAd2
+    style={{width: 300, height: 250}}
+    requestOptions={{}}
+    onBannerAdLoaded={bannerLoaded}
+    onBannerAdFailedToLoad={bannerFailed}
+  />
+</View>
+```
+
 The `bannerLoaded` and `bannerFailed` should be functions implemented by you to handle the corresponding events. The ad will load automatically after being inserted into the view hierarchy, and display when it is ready.
+
+Note: the `requestOptions` parameter is required. If your app has no additional parameters to pass in, add `requestOptions={{}}` to the banner ad element.
 
 <h3>Custom Targeting</h3>
 
@@ -338,6 +383,54 @@ When the user has closed the rewarded ad, the `onRewardedDismissed` callback eve
 ❗⚠ Please assume that ads will expire in about 1 hour after the loaded callback.  Meaning, you may <i>cache</i> an ad
   in your app or game, but must be displayed with the allotted hour.
 </blockquote>
+
+<h2>Native Ads</h2>
+
+Organizationally, native ads work similar to banner ads, but permit customization of how ad data is displayed. They are only supported by the following partners:
+
+* Mopub
+* Googleadmob
+* GAM
+
+To display native ads in a ReactNative app, first import the native ad objects from the plugin:
+
+```
+import SmallNativeAd from '@freestar/freestar-plugin-react-native/SmallNativeAd';
+import MediumNativeAd2 from '@freestar/freestar-plugin-react-native/MediumNativeAd';
+```
+
+And then add them to the app at the appropriate location:
+
+```
+<View style={{ flexDirection: 'row', paddingTop: 30}}>
+  <MediumNativeAd
+      style={{width: 300, height: 250}}
+      requestOptions={
+        {
+            targetingParams: {
+                  'someparam1': 'somevalue1',
+                  'someparam2': 'somevalue2',
+                  'someparam3': 'somevalue3',
+            },
+            testDeviceIds: ['deviceId1','deviceId2', 'deviceId3']
+        }
+      }
+      onNativeAdLoaded={nativeLoaded}
+      onNativeAdFailedToLoad={nativeFailed}
+  />
+  </View>
+  
+  <View style={{ flexDirection: 'row', paddingTop: 10}}>
+  <SmallNativeAd
+    style={{width: 320, height: 50}}
+    requestOptions={{}}
+    onNativeAdLoaded={nativeLoaded}
+    onNativeAdFailedToLoad={nativeFailed}
+  />
+</View>
+```
+
+Just like with banners, the `nativeLoaded` and `nativeFailed` should be functions implemented by you to handle the corresponding events, and the `requestOptions` parameter is required. If your app has no additional parameters to pass in, add `requestOptions={{}}` to the native ad element.
 
 <h2>Sample Project</h2>
 <b>
