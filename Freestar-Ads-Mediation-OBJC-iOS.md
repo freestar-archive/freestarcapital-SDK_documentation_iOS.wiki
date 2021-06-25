@@ -10,7 +10,7 @@ This document describes how to integrate the Freestar SDK into your native iOS a
   <i>All</i> applicable providers are enabled by default.
 </blockquote>
 
-The current version of the Freestar SDK is 4.0.0.
+The current version of the Freestar SDK is 4.1.0.
 
 <table>
   <tr><td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
@@ -19,8 +19,8 @@ The current version of the Freestar SDK is 4.0.0.
   <tr>  <td>Amazon</td> <td>3.1.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Preroll</td> </tr>
   <tr>  <td>AppLovin</td> <td>10.1.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td>  </tr>
   <tr>  <td>Criteo</td> <td>4.3.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>Admob</td> <td>7.69.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
-  <tr>  <td>Google Ads Manager</td> <td>7.69.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
+  <tr>  <td>Admob</td> <td>8.5.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
+  <tr>  <td>Google Ads Manager</td> <td>8.5.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
 
   <tr>  <td>MoPub</td> <td>5.16.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
   <tr>  <td>Tapjoy</td> <td>12.8.0</td>  <td>Fullscreen Rewarded</td> </tr>
@@ -44,19 +44,19 @@ platform :ios, '10.0' # minimum ios version
 target 'FreestarOBJCSample' do # app name
   # Uncomment the next line if you're using Swift or would like to use dynamic frameworks
   # use_frameworks!
-  pod 'FreestarAds', '~> 4.0' # required
+  pod 'FreestarAds', '~> 4.1' # required
 
   # Only specify the partners for which you want to run ads
   pod 'FreestarAds-AdColony', '~> 4.0'
   pod 'FreestarAds-AppLovin', '~> 4.0'
-  pod 'FreestarAds-Googleadmob', '~> 3.0'
+  pod 'FreestarAds-Googleadmob', '~> 5.0'
   pod 'FreestarAds-Tapjoy', '~> 4.0'
   pod 'FreestarAds-Unity', '~> 5.0'
   pod 'FreestarAds-Vungle', '~> 4.0'
   pod 'FreestarAds-Amazon', '~> 3.0'
   pod 'FreestarAds-Google', '~> 4.0'
   pod 'FreestarAds-Criteo', '~> 2.0'
-  pod 'FreestarAds-GAM', '~> 2.0'
+  pod 'FreestarAds-GAM', '~> 4.0'
   pod 'FreestarAds-Mopub', '~> 4.0'
   pod 'FreestarAds-Nimbus', '~> 2.0',
   pod 'FreestarAds-TAM', '~> 1.0'
@@ -217,6 +217,10 @@ does not result in a fill.  Please see the <a href="https://github.com/freestarc
 ❗⚠Warning: Attempting to load a new ad from the <code>freestarInterstitialFailed:because:</code> method is <strong>strongly</strong> discouraged. If you must load an ad from <code>freestarInterstitialFailed:because:</code>, limit ad load retries to avoid continuous failed ad requests in situations such as limited network connectivity.
 </blockquote>
 
+<blockquote>
+The clicked callback does is no longer reported for Googleadmob or GAM ads. This also applies to banner ads as well as interstitial.
+</blockquote>
+
 <h3>Custom Targeting</h3>
 
 Freestar Ads allows for custom targeting parameters that will be sent on to our Google Ads Manager adapter.
@@ -253,6 +257,16 @@ When the banner ad is ready, the <strong>freestarBannerLoaded:</strong> callback
 If you insert the banner ad into the view hierarchy at this point, the ad will display automatically.
 
 Banner ads can also be specified in Interface Builder layout and will be automatically loaded. If you do this, however, you will need to set the `size` and `delegate` properties on the ad object before calling `loadPlacement:`
+
+The `320x50` ad size a standard for iPhones, on iPads, the corresponding banner ad size is `728x90`. By default, a banner ad created with `FreestarBanner320x50` as the size parameter will be rendered as a `320x50` ad on iPhones, and as a `728x90` ad on iPads. If you want to *always* render the ad as `320x50`, regardless of device, you should set the `fixedSize` flag on the ad object:
+
+```
+smallBanner = [[FreestarBannerAd alloc] initWithDelegate:self andSize:FreestarBanner320x50];
+smallBanner.fixedSize = YES;
+[smallBanner loadPlacement:nil]; //or pass in specific placement
+```
+
+This will always show the in `320x50` size, no matter what device your app is running on.
 
 <h2>Rewarded Ad</h2>
 

@@ -1,5 +1,17 @@
 ## Changelog
 
+##### 2011-06-25
+
+1. Core SDK (`FreestarAds` pod) version 4.1.0. Bug fixes and 728x90 banner ads on iPads.
+
+2. Adapter updates for Unity, Criteo, Googleadmob, GAM, and Nimbus:
+    
+    * `FreestarAds-Criteo`          v. 2.0.1
+    * `FreestarAds-Googleadmob`     v. 5.0.0
+    * `FreestarAds-GAM`             v. 4.0.0
+    * `FreestarAds-Unity`           v. 5.0.1
+    * `FreestarAds-Nimbus`          v. 2.0.1
+
 ##### 2011-06-14
 
 ReactNative doc updated for plugin version 1.2.0, with updated banner and newly included native ad support.
