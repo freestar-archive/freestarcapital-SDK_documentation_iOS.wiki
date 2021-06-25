@@ -221,7 +221,7 @@ does not result in a fill.  Please see the <a href="https://github.com/freestarc
 </blockquote>
 
 <blockquote>
-The clicked callback does is no longer reported for Googleadmob or GAM ads. This also applies to banner ads as well as interstitial.
+The clicked callback is no longer reported for Googleadmob or GAM ads. This also applies to banner ads as well as interstitial.
 </blockquote>
 
 <h3>Custom Targeting</h3>
