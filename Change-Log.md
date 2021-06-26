@@ -7,8 +7,8 @@
 2. Adapter updates for Unity, Criteo, Googleadmob, GAM, and Nimbus:
     
     * `FreestarAds-Criteo`          v. 2.0.1
-    * `FreestarAds-Googleadmob`     v. 5.0.0
-    * `FreestarAds-GAM`             v. 4.0.0
+    * `FreestarAds-Googleadmob`     v. 5.0.0 (uses Google Mobile SDK v. 8.5.0, sunsets ad click events)
+    * `FreestarAds-GAM`             v. 4.0.0 (uses Google Mobile SDK v. 8.5.0, sunsets ad click events)
     * `FreestarAds-Unity`           v. 5.0.1
     * `FreestarAds-Nimbus`          v. 2.0.1
 
