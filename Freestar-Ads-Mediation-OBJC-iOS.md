@@ -58,7 +58,7 @@ target 'FreestarOBJCSample' do # app name
   pod 'FreestarAds-Criteo', '~> 2.0'
   pod 'FreestarAds-GAM', '~> 4.0'
   pod 'FreestarAds-Mopub', '~> 4.0'
-  pod 'FreestarAds-Nimbus', '~> 2.0',
+  pod 'FreestarAds-Nimbus', '~> 2.0'
   pod 'FreestarAds-TAM', '~> 1.0'
 end
 ```
