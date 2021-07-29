@@ -1,5 +1,9 @@
 ## Changelog
 
+##### 2021-07-29
+
+Docs updated to no longer reference the sunsetted `AmazonAds` adapter
+
 ##### 2021-07-02
 
 Typos in docs fixed.

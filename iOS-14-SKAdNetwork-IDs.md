@@ -387,7 +387,6 @@
 <table>
   <tr><td>Ad Provider</td>
   <tr>  <td>AdColony</td> 
-  <tr>  <td>Amazon</td> 
   <tr>  <td>AppLovin</td> 
   <tr>  <td>Criteo</td> 
 

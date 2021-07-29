@@ -16,7 +16,6 @@ The current version of the Freestar SDK is 4.1.0.
   <tr><td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
 
   <tr>  <td>AdColony</td> <td>4.6.0</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
-  <tr>  <td>Amazon</td> <td>3.1.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Preroll</td> </tr>
   <tr>  <td>AppLovin</td> <td>10.1.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td>  </tr>
   <tr>  <td>Criteo</td> <td>4.3.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Admob</td> <td>8.5.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
@@ -53,7 +52,6 @@ target 'FreestarSwiftSample' do # app name
   pod 'FreestarAds-Tapjoy', '~> 4.0'
   pod 'FreestarAds-Unity', '~> 5.0'
   pod 'FreestarAds-Vungle', '~> 4.0'
-  pod 'FreestarAds-Amazon', '~> 3.0'
   pod 'FreestarAds-Google', '~> 4.0'
   pod 'FreestarAds-Criteo', '~> 2.0'
   pod 'FreestarAds-GAM', '~> 4.0'
