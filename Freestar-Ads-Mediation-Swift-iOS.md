@@ -165,6 +165,8 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
   Note: if you would like to see ads from TAM (Amazon Publisher Services), make sure your `AppDelegate` implements the `window` property from `UIApplicationDelegate` protocol:
 
   `var window : UIWindow? = UIWindow(frame: UIScreen.main.bounds)`
+
+  The `window` parameter **must** be a `var` declaration with type `UIWindow?`
 </blockquote>
 
 <h2>Interstitial Ad</h2>
