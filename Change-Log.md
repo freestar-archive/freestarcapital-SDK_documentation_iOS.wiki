@@ -1,5 +1,9 @@
 ## Changelog
 
+##### 2021-08-05
+
+Added workaround requirement of having a `window` property in `AppDelegate` due to an issue with TAM SDK.
+
 ##### 2021-07-29
 
 Docs updated to no longer reference the sunsetted `AmazonAds` adapter

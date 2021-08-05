@@ -161,6 +161,12 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 }
 ```
 
+<blockquote>
+  Note: if you would like to see ads from TAM (Amazon Publisher Services), make sure your `AppDelegate` implements the `window` property from `UIApplicationDelegate` protocol:
+
+  `var window : UIWindow? = UIWindow(frame: UIScreen.main.bounds)`
+</blockquote>
+
 <h2>Interstitial Ad</h2>
 
 Implement the `FreestarInterstitialDelegate` protocol in one of your classes:

@@ -160,6 +160,12 @@ static NSString* const FREESTAR_API_KEY = @"P8RIA3";
 }
 ```
 
+<blockquote>
+  Note: if you would like to see ads from TAM (Amazon Publisher Services), make sure your `AppDelegate` implements the `window` property from `UIApplicationDelegate` protocol:
+
+  `@property(nullable, nonatomic) UIWindow* window;`
+</blockquote>
+
 <h2>Interstitial Ad</h2>
 
 Implement the `FreestarInterstitialDelegate` protocol in one of your classes:
