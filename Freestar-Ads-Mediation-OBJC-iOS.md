@@ -10,7 +10,7 @@ This document describes how to integrate the Freestar SDK into your native iOS a
   <i>All</i> applicable providers are enabled by default.
 </blockquote>
 
-The current version of the Freestar SDK is 4.1.0.
+The current version of the Freestar SDK is 5.0.0.
 
 <table>
   <tr><td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
@@ -18,16 +18,17 @@ The current version of the Freestar SDK is 4.1.0.
   <tr>  <td>AdColony</td> <td>4.6.0</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
   <tr>  <td>AppLovin</td> <td>10.1.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td>  </tr>
   <tr>  <td>Criteo</td> <td>4.3.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>Admob</td> <td>8.5.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
-  <tr>  <td>Google Ads Manager</td> <td>8.5.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
+  <tr>  <td>Admob</td> <td>8.9.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
+  <tr>  <td>Google Ads Manager</td> <td>8.9.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
 
   <tr>  <td>MoPub</td> <td>5.16.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
   <tr>  <td>Tapjoy</td> <td>12.8.0</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
-  <tr>  <td>Unity Ads</td> <td>3.7.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50</td> </tr>
+  <tr>  <td>Unity Ads</td> <td>3.7.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50</td> </tr>
   <tr>  <td>Vungle</td> <td>6.9.1</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
   <tr>  <td>Google IMA</td> <td>3.14.1</td>  <td>Preroll</td> </tr>
-  <tr>  <td>Nimbus</td> <td>1.8.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Nimbus</td> <td>1.10.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>TAM (Amazon Publisher Services)</td> <td>4.0.0</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Pangle</td> <td>3.7.0.8</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
 
 </table>
 
@@ -43,26 +44,27 @@ platform :ios, '10.0' # minimum ios version
 target 'FreestarOBJCSample' do # app name
   # Uncomment the next line if you're using Swift or would like to use dynamic frameworks
   # use_frameworks!
-  pod 'FreestarAds', '~> 4.1' # required
+  pod 'FreestarAds', '~> 5.0' # required
 
   # Only specify the partners for which you want to run ads
-  pod 'FreestarAds-AdColony', '~> 4.0'
-  pod 'FreestarAds-AppLovin', '~> 4.0'
-  pod 'FreestarAds-Googleadmob', '~> 5.0'
-  pod 'FreestarAds-Tapjoy', '~> 4.0'
-  pod 'FreestarAds-Unity', '~> 5.0'
-  pod 'FreestarAds-Vungle', '~> 4.0'
-  pod 'FreestarAds-Google', '~> 4.0'
-  pod 'FreestarAds-Criteo', '~> 2.0'
-  pod 'FreestarAds-GAM', '~> 4.0'
-  pod 'FreestarAds-Mopub', '~> 4.0'
-  pod 'FreestarAds-Nimbus', '~> 2.0'
-  pod 'FreestarAds-TAM', '~> 1.0'
+  pod 'FreestarAds-AdColony', '~> 5.0'
+  pod 'FreestarAds-AppLovin', '~> 5.0'
+  pod 'FreestarAds-Googleadmob', '~> 6.0'
+  pod 'FreestarAds-Tapjoy', '~> 5.0'
+  pod 'FreestarAds-Unity', '~> 6.0'
+  pod 'FreestarAds-Vungle', '~> 5.0'
+  pod 'FreestarAds-Google', '~> 5.0'
+  pod 'FreestarAds-Criteo', '~> 3.0'
+  pod 'FreestarAds-GAM', '~> 5.0'
+  pod 'FreestarAds-Mopub', '~> 5.0'
+  pod 'FreestarAds-Nimbus', '~> 3.0'
+  pod 'FreestarAds-TAM', '~> 2.0'
+  pod 'FreestarAds-Pangle', '~> 1.0'
 end
 ```
 
 <blockquote>
-  Note: If you don't use the Google adapter, you may have 9.0 as the minimum deployment target.
+  Note: If you don't use the Google, Nimbus, Mopub, or Pangle adapters, you may have 9.0 as the minimum deployment target.
 </blockquote>
 
 Once the podfile is setup, enter the Xcode project's base directory in the terminal and run `pod install`. Then open the generated `.xcworkspace` project with Xcode.
@@ -112,8 +114,8 @@ In the above entry, you should change the reasons to be appropriate for your app
 You can enable detailed logging from the SDK to inspect the ad mediation process in detail via an app's console. This is done by setting a flag in the `Info.plist` file:
 
 ```
-<key>CHP_LOGGING_ENABLE</key>
-<string>true</string>
+<key>FSTR_LOGGING_ENABLE</key>
+<true />
 ```
 
 Once this change is made, rebuild the app to see the logs.
@@ -145,14 +147,14 @@ Use the following simple api in conjunction with your existing Consent Managemen
 Freestar must be initialized in the `application:didFinishLaunchingWithOptions:` of your `AppDelegate` (or at another time as close as possible to the app launch). This gives the prefetch mechanism time work and thus, makes ad fill more likely when a request is made.
 
 ```
-static NSString* const FREESTAR_API_KEY = @"P8RIA3";
+static NSString* const FREESTAR_APP_KEY = @"P8RIA3";
 
 @implementation AppDelegate
 
 
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
     // Override point for customization after application launch.
-    [Freestar initWithAdUnitID:FREESTAR_API_KEY];
+    [Freestar initWithAppKey:FREESTAR_APP_KEY];
 
     //more initialization code
 
@@ -402,7 +404,7 @@ By default, you are not required to modify the native ad templates.  However, if
 
 If you wish to modify the templates, <a href="https://github.com/freestarcapital/SDK_documentation_iOS/tree/master/Native-Ads-Templates">get a copy here</a>.
 
-Get the `Freestar-Native-Medium-Custom.xib` and `Freestar-Native-Small-Custom.xib` files and add them to your App bundle with Xcode. You may them with Interface Builder to better meet your needs. However, when you modify either of the `.xib` files,
+Get the `Freestar-Native-Medium-Custom.xib` and `Freestar-Native-Small-Custom.xib` files and add them to your App bundle with Xcode. You may edit them with Interface Builder to better meet your needs. However, when you modify either of the `.xib` files,
 _please do not remove any elements, rename any `IBOutlets`, or change the tag property on any element in the hierarchy._ To drop back to using the default Freestar templates, simply remove the custom files from your app bundle.
 
 <h2>Sample Project</h2>

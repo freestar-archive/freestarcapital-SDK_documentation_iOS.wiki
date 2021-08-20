@@ -1,5 +1,35 @@
 ## Changelog
 
+##### 2021-08-20
+
+Major version update for core SDK and all adapters.
+
+1. Core SDK (`FreestarAds` pod) version 5.0.0
+    * Consolidation: separate `FreestarAdsCore.framework` removed, in favor of unified `FreestarAds.framework`
+    * Standardization of `Info.plist` SDK flags: all are prefixed with `FSTR` and are booleans
+    * Callback delegate methods are optional
+    * `adUnitID` in the API deprecated in favor of `appKey`
+    * Delegates on ad objects are nullable
+
+2. Adapter major version updates:
+    * `FreestarAds-AdColony`        v. 5.0.0
+    * `FreestarAds-AppLovin`        v. 5.0.0
+    * `FreestarAds-Criteo`          v. 3.0.0
+    * `FreestarAds-Googleadmob`     v. 6.0.0
+        - Update to Google-Mobile-Ads-SDK v. 8.9.0
+    * `FreestarAds-GAM`             v. 5.0.0
+        - Update to Google-Mobile-Ads-SDK v. 8.9.0
+    * `FreestarAds-Google`          v. 5.0.0
+    * `FreestarAds-Tapjoy`          v. 5.0.0
+    * `FreestarAds-Unity`           v. 6.0.0
+    * `FreestarAds-Mopub`           v. 5.0.0
+    * `FreestarAds-Nimbus`          v. 3.0.0
+        - Update to Nimbus SDK v. 1.10.2
+    * `FreestarAds-Vungle`          v. 5.0.0
+    * `FreestarAds-TAM`             v. 2.0.0
+
+3. New adapter: pod `FreestarAds-Pangle` v. 1.0.0. Ads from the [Pangle](https://www.pangleglobal.com) platform
+
 ##### 2021-08-05
 
 Added workaround requirement of having a `window` property in `AppDelegate` due to an issue with TAM SDK.
