@@ -10,7 +10,7 @@ This document describes how to integrate the Freestar SDK into your ReactNative 
   <i>All</i> applicable providers are enabled by default.
 </blockquote>
 
-<a href="https://github.com/freestarcapital/SDK_documentation_iOS/wiki/Freestar-Ads-Mediation-OBJC-iOS#overview">See SDK Version and Supported Demand Source Partner Verions</a>
+<a href="https://github.com/freestarcapital/SDK_documentation_iOS/wiki/Freestar-Ads-Mediation-OBJC-iOS#overview">See SDK Version and Supported Demand Source Partner Versions</a>
 
 <h2>Project Setup</h2>
 
