@@ -10,7 +10,7 @@ This document describes how to integrate the Freestar SDK into your ReactNative 
   <i>All</i> applicable providers are enabled by default.
 </blockquote>
 
-The current version of the Freestar SDK is 4.0.0.
+The current version of the Freestar SDK is 5.0.0.
 
 <table>
   <tr>  <td>AdColony</td> <td>4.6.0</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
@@ -45,18 +45,19 @@ Then edit the <a href="https://github.com/freestarcapital/SDK_documentation_iOS/
 2. You need to specify the partners for which you want to run ads via Freestar mediation. Append them to the React-generated Podfile:
 
 ```
-pod 'FreestarAds-AdColony', '~> 4.0'
-pod 'FreestarAds-AppLovin', '~> 4.0'
-pod 'FreestarAds-Googleadmob', '~> 3.0'
-pod 'FreestarAds-Tapjoy', '~> 4.0'
-pod 'FreestarAds-Unity', '~> 5.0'
-pod 'FreestarAds-Vungle', '~> 4.0'
-pod 'FreestarAds-Google', '~> 4.0'
-pod 'FreestarAds-Criteo', '~> 2.0'
-pod 'FreestarAds-GAM', '~> 2.0'
-pod 'FreestarAds-Mopub', '~> 4.0'
-pod 'FreestarAds-Nimbus', '~> 2.0'
-pod 'FreestarAds-TAM', '~> 1.0'
+  pod 'FreestarAds-AdColony', '~> 5.0'
+  pod 'FreestarAds-AppLovin', '~> 5.0'
+  pod 'FreestarAds-Googleadmob', '~> 6.0'
+  pod 'FreestarAds-Tapjoy', '~> 5.0'
+  pod 'FreestarAds-Unity', '~> 6.0'
+  pod 'FreestarAds-Vungle', '~> 5.0'
+  pod 'FreestarAds-Google', '~> 5.0'
+  pod 'FreestarAds-Criteo', '~> 3.0'
+  pod 'FreestarAds-GAM', '~> 5.0'
+  pod 'FreestarAds-Mopub', '~> 5.0'
+  pod 'FreestarAds-Nimbus', '~> 3.0'
+  pod 'FreestarAds-TAM', '~> 2.0'
+  pod 'FreestarAds-Pangle', '~> 1.0'
 ```
 
 Rerun `pod install` in the `ios` directory of the ReactNative project. Then open the generated `.xcworkspace` project with Xcode.
