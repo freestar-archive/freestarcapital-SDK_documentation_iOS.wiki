@@ -18,6 +18,11 @@ The ReactNative environment generates an Xcode project on creation, including a 
 
 ```
 npm install --save @freestar/freestar-plugin-react-native
+
+NOTE: if you already have the plugin installed, you should update it:
+
+npm update --save @freestar/freestar-plugin-react-native
+
 ```
 
 Then edit the <a href="https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/FreestarReactNativeSample/ios/Podfile">Podfile</a>:
