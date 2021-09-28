@@ -279,6 +279,54 @@ smallBanner.loadPlacement(nil) //or pass in specific placement
 
 This will always show the in `320x50` size, no matter what device your app is running on.
 
+### Adaptive Banner (320x50 only)
+Adaptive banner is a feature that allows for the option to serve dynamic banner sizes, i.e. a fullscreen width and a variable height.  This presentation can give users an improved UX because of the fact that it is a fullscreen width format.  Normal small banners are fixed at 320px in width, while adaptive banner can often times be 390px or more.
+<br/>
+_Note: To properly support adaptive banner, it is likely that the current project autolayout will need to be modified.  Please see below examples._
+
+##### Enable Adaptive Banner in AppDelegate
+`Freestar.setAdaptiveBannerEnabledIfAvailable(true)
+ Freestar.initWithAppKey('FREESTAR_API_KEY')`
+
+##### Calculate and Set the _adaptiveBannerWidth_ Property (Optional)
+_Note: This property defaults to fullscreen width based on orientation_
+`
+    banner.adaptiveBannerWidth = calculateAdaptiveViewWidth()
+    banner.translatesAutoresizingMaskIntoConstraints = false  // autolayout is the preferred approach
+    func calculateAdaptiveViewWidth() -> CGFloat {
+        let frame = { () -> CGRect in
+          // Here safe area is taken into account, hence the view frame is used
+          // after the view has been laid out.
+          if #available(iOS 11.0, *) {
+            return view.frame.inset(by: view.safeAreaInsets)
+          } else {
+            return view.frame
+          }
+        }()
+        return frame.size.width
+    }
+`
+
+##### Autolayout Using Constraints
+Since adaptive banner is a flexible width and/or height format, it may be required to change your current layout to support dynamic size.  This is just one example of how this can be achieved, but is by no means, the only approach.
+
+`
+    func freestarBannerLoaded(_ ad: FreestarBannerAd) {
+        container?.addSubview(ad) // add banner to container
+                
+        ad.centerXAnchor.constraint(equalTo: container!.centerXAnchor).isActive = true  // horizontal center
+        ad.centerYAnchor.constraint(equalTo: container!.centerYAnchor).isActive = true  // vertical center 
+        if (ad.isAdaptive) {  // check if current banner is adaptive
+            // set adaptive width (but also ensure, using autolayout, there is sufficient height available for up to 90x)
+            ad.widthAnchor.constraint(equalToConstant: calculateAdaptiveViewWidth()).isActive = true
+        } else {
+            // non-adaptive so set fixed width
+            ad.widthAnchor.constraint(equalToConstant: ad.frame.width).isActive = true
+            ad.heightAnchor.constraint(equalToConstant: ad.frame.height).isActive = true
+        }
+    }       
+`
+
 <h2>Rewarded Ad</h2>
 
 <blockquote>
