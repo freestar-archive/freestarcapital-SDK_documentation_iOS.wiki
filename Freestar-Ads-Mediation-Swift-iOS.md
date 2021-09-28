@@ -285,9 +285,10 @@ Adaptive banner is a feature that allows for the option to serve dynamic banner 
 _Note: To properly support adaptive banner, it is likely that the current project autolayout will need to be modified.  Please see below examples._
 
 ##### Enable Adaptive Banner in AppDelegate
-`Freestar.setAdaptiveBannerEnabledIfAvailable(true)
-
- Freestar.initWithAppKey('FREESTAR_API_KEY')`
+`
+Freestar.setAdaptiveBannerEnabledIfAvailable(true)
+Freestar.initWithAppKey('FREESTAR_API_KEY')
+`
 
 ##### Calculate and Set the _adaptiveBannerWidth_ Property (Optional)
 _Note: This property defaults to fullscreen width based on orientation_
