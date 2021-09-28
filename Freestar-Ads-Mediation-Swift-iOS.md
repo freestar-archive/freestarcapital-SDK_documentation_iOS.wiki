@@ -286,6 +286,7 @@ _Note: To properly support adaptive banner, it is likely that the current projec
 
 ##### Enable Adaptive Banner in AppDelegate
 `Freestar.setAdaptiveBannerEnabledIfAvailable(true)
+
  Freestar.initWithAppKey('FREESTAR_API_KEY')`
 
 ##### Calculate and Set the _adaptiveBannerWidth_ Property (Optional)
