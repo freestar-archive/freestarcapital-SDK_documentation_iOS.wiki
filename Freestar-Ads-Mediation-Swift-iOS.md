@@ -285,14 +285,14 @@ Adaptive banner is a feature that allows for the option to serve dynamic banner 
 _Note: To properly support adaptive banner, it is likely that the current project autolayout will need to be modified.  Please see below examples._
 
 ##### Enable Adaptive Banner in AppDelegate
-`
+```
 Freestar.setAdaptiveBannerEnabledIfAvailable(true)
 Freestar.initWithAppKey('FREESTAR_API_KEY')
-`
+```
 
 ##### Calculate and Set the _adaptiveBannerWidth_ Property (Optional)
 _Note: This property defaults to fullscreen width based on orientation_
-`
+```
     banner.adaptiveBannerWidth = calculateAdaptiveViewWidth()
     banner.translatesAutoresizingMaskIntoConstraints = false  // autolayout is the preferred approach
     func calculateAdaptiveViewWidth() -> CGFloat {
@@ -307,12 +307,12 @@ _Note: This property defaults to fullscreen width based on orientation_
         }()
         return frame.size.width
     }
-`
+```
 
 ##### Autolayout Using Constraints
 Since adaptive banner is a flexible width and/or height format, it may be required to change your current layout to support dynamic size.  This is just one example of how this can be achieved, but is by no means, the only approach.
 
-`
+```
     func freestarBannerLoaded(_ ad: FreestarBannerAd) {
         container?.addSubview(ad) // add banner to container
                 
@@ -327,7 +327,7 @@ Since adaptive banner is a flexible width and/or height format, it may be requir
             ad.heightAnchor.constraint(equalToConstant: ad.frame.height).isActive = true
         }
     }       
-`
+```
 
 <h2>Rewarded Ad</h2>
 
