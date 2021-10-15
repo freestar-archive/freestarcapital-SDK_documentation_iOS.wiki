@@ -1,5 +1,31 @@
 ## Changelog
 
+##### 2021-10-14
+Minor version update for core and various adapters.
+
+1. Core SDK (`FreestarAds` pod) version 5.1.0
+    * Adaptive banner feature
+    * Support for iOS 10.0+
+    * GDPR business logic update
+    * 24-hr location caching for GDPR use
+
+2. Adapter minor version updates:
+    * FreestarAds-AppLovin (5.1.0)
+    * FreestarAds-GAM (5.1.0)
+         - adaptive banner update
+    * FreestarAds-Googleadmob (6.1.0)
+         - adaptive banner update
+    * FreestarAds-Nimbus (3.1.0)
+         - NimbusSDK (1.10.5)
+         - Rewarded video close button 15s delay
+    * FreestarAds-Pangle (1.1.0)
+         - logging update
+    * FreestarAds-TAM (2.1.0)
+         - logging update
+         - null slot id check
+    * FreestarAds-Vungle (5.1.0)
+         - Vungle SDK (6.10.3)
+
 ##### 2021-08-20
 
 Major version update for core SDK and all adapters.
