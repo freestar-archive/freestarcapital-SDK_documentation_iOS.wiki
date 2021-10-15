@@ -10,20 +10,20 @@ Minor version update for core and various adapters.
     * 24-hr location caching for GDPR use
 
 2. Adapter minor version updates:
-    * FreestarAds-AppLovin (5.1.0)
-    * FreestarAds-GAM (5.1.0)
+    * `FreestarAds-AppLovin` (5.1.0)
+    * `FreestarAds-GAM` (5.1.0)
          - adaptive banner update
-    * FreestarAds-Googleadmob (6.1.0)
+    * `FreestarAds-Googleadmob` (6.1.0)
          - adaptive banner update
-    * FreestarAds-Nimbus (3.1.0)
+    * `FreestarAds-Nimbus` (3.1.0)
          - NimbusSDK (1.10.5)
          - Rewarded video close button 15s delay
-    * FreestarAds-Pangle (1.1.0)
+    * `FreestarAds-Pangle` (1.1.0)
          - logging update
-    * FreestarAds-TAM (2.1.0)
+    * `FreestarAds-TAM` (2.1.0)
          - logging update
          - null slot id check
-    * FreestarAds-Vungle (5.1.0)
+    * `FreestarAds-Vungle` (5.1.0)
          - Vungle SDK (6.10.3)
 
 ##### 2021-08-20
