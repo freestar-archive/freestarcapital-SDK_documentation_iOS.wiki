@@ -378,6 +378,10 @@
            <key>SKAdNetworkIdentifier</key>
            <string>9b89h5y424.skadnetwork</string>
        </dict>
+       <dict>
+           <key>SKAdNetworkIdentifier</key>
+           <string>nu4557a4je.skadnetwork</string>
+       </dict>
     </array>
 </plist>
  ```
