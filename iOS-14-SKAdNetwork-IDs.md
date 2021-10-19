@@ -401,6 +401,7 @@
   <tr>  <td>Tapjoy</td> 
   <tr>  <td>Unity Ads</td> 
   <tr>  <td>Vungle</td> 
+  <tr>  <td>HyprMX</td> 
 
 
 
