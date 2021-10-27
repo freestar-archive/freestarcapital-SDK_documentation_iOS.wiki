@@ -61,6 +61,7 @@ target 'FreestarOBJCSample' do # app name
   pod 'FreestarAds-Nimbus', '~> 3.0'
   pod 'FreestarAds-TAM', '~> 2.0'
   pod 'FreestarAds-Pangle', '~> 1.0'
+  pod 'FreestarAds-Hyprmx', '~> 1.0'
 end
 ```
 
