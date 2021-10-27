@@ -1,5 +1,12 @@
 ## Changelog
 
+##### 2021-10-27
+Minor version update for core and MoPub, Hyprmx adapter(s).
+1. Core SDK (`FreestarAds` pod) version 5.2.0
+2. Adapter update(s):
+    * `FreestarAds-Mopub` (5.1.0)
+    * `FreestarAds-Hyprmx` (1.0.0)
+
 ##### 2021-10-14
 Minor version update for core and various adapters.
 
