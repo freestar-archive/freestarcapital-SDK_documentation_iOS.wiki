@@ -2,7 +2,7 @@
 
 ##### 2021-11-09
 Minor version update for core and AdColony, Nimbus, TAM and Vungle adapter(s).
-1. Core SDK (`FreestarAds` pod) version 5.2.0
+1. Core SDK (`FreestarAds` pod) version 5.3.0
     - Added internal bidder tracker event(s)
 2. Adapter update(s):
     * `FreestarAds-AdColony` (5.1.0)
