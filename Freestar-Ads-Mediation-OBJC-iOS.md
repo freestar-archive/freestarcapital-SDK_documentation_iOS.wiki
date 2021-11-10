@@ -10,12 +10,12 @@ This document describes how to integrate the Freestar SDK into your native iOS a
   <i>All</i> applicable providers are enabled by default.
 </blockquote>
 
-The current version of the Freestar SDK is 5.0.0.
+The current version of the Freestar SDK is 5.3.0.
 
 <table>
   <tr><td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
 
-  <tr>  <td>AdColony</td> <td>4.6.0</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
+  <tr>  <td>AdColony</td> <td>4.7.2</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
   <tr>  <td>AppLovin</td> <td>10.1.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td>  </tr>
   <tr>  <td>Criteo</td> <td>4.3.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Admob</td> <td>8.9.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
