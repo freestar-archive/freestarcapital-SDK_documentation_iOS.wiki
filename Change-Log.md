@@ -1,5 +1,16 @@
 ## Changelog
 
+##### 2021-11-29
+Minor version update for core and AdColony, Nimbus, TAM and Vungle adapter(s).
+1. Core SDK (`FreestarAds` pod) version 5.4.0
+    - Updated connectivity-type to tracker header
+    - Remove support for legacy GDPR (TCF 1.0)
+2. Adapter update(s):
+    * `FreestarAds-Googleadmob` (6.2.0)
+    * `FreestarAds-GAM` (5.2.0)
+    * `FreestarAds-AppLovin` (5.2.0)
+    * `FreestarAds-Vungle` (5.3.0)
+
 ##### 2021-11-09
 Minor version update for core and AdColony, Nimbus, TAM and Vungle adapter(s).
 1. Core SDK (`FreestarAds` pod) version 5.3.0
