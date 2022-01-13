@@ -1,5 +1,14 @@
 ## Changelog
 
+##### 2022-1-12
+Minor version update for core and GAM, Admob and Nimbus adapter(s).
+1. Core SDK (`FreestarAds` pod) version 5.5.0
+   - App Open
+2. Adapter update(s):
+    * `FreestarAds-Googleadmob` (6.4.0)
+    * `FreestarAds-GAM` (5.4.0)
+    * `FreestarAds-Nimbus` (3.5.0)
+
 ##### 2021-11-29
 Minor version update for core and AdColony, Nimbus, TAM and Vungle adapter(s).
 1. Core SDK (`FreestarAds` pod) version 5.4.0
