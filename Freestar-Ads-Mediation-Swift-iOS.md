@@ -467,7 +467,7 @@ _please do not remove any elements, rename any `IBOutlets`, or change the tag pr
 
 To enable App Open Ad(s), please add this code after SDK initialization and UI window setup.
 
-`Freestar.requestAppOpenAds(withPlacement: "interstitial_p1", waitScreen: true) { placement, event, error in }`
+```Freestar.requestAppOpenAds(withPlacement: "interstitial_p1", waitScreen: true) { placement, event, error in }```
 
 <h2>Sample Project</h2>
 <b>
