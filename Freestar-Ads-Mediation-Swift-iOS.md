@@ -463,6 +463,12 @@ If you wish to modify the templates, <a href="https://github.com/freestarcapital
 Get the `Freestar-Native-Medium-Custom.xib` and `Freestar-Native-Small-Custom.xib` files and add them to your App bundle with Xcode. You may edit them with Interface Builder to better meet your needs. However, when you modify either of the `.xib` files,
 _please do not remove any elements, rename any `IBOutlets`, or change the tag property on any element in the hierarchy._ To drop back to using the default Freestar templates, simply remove the custom files from your app bundle.
 
+## App Open Ad
+
+To enable App Open Ad(s), please add this code after SDK initialization and UI window setup.
+
+`Freestar.requestAppOpenAds(withPlacement: "interstitial_p1", waitScreen: true) { placement, event, error in }`
+
 <h2>Sample Project</h2>
 <b>
 All of this and more, such as <i>Preroll Ads</i> can be seen in the sample <a href="https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/FreestarSwiftSample/FreestarSwiftSample">FreestarSwiftSample</a>:
