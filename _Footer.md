@@ -53,11 +53,12 @@ Here is a list of IAB approved CMP Service providers you can implement in your g
   
 # Testing
 
-For iOS, please use our iOS test key **P8RIA3** (we have a different key for Android, so don't use for both iOS and Android) for all your iOS testing runs and enable test mode.  
+For iOS, please use our iOS test key **91784edd-3492-4111-8742-f71bd3803dd3** (we have a different key for Android, so don't use for both iOS and Android) for all your iOS testing runs and enable test mode.  
 
 Turn on test mode:
 <pre>
-Add CHP_TEST_ADS to your app Info.plist and give it value "enable"
+<key>FSTR_TEST_ADS</key>
+	<true/>
 </pre>
 
 You will usually get 100% fill on all ad units.  
