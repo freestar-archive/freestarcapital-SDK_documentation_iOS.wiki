@@ -1,6 +1,6 @@
 ## Changelog
 
-##### 2022-1-16
+##### 2022-2-16
 Minor version update for core and GAM, Admob and Nimbus adapter(s).
 1. Core SDK (`FreestarAds` pod) version 5.7.0
    - No core changes, only version bump.
