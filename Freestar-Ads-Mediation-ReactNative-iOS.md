@@ -242,7 +242,7 @@ And for MREC:
 
 ```
 <View style={{ flexDirection: 'row', paddingTop: 10}}>
-  <MrecBannerAd
+  <BannerAd
       style={{width: 300, height: 250}}
       requestOptions={
         {
@@ -262,7 +262,7 @@ And for MREC:
 </View>
       
   <View style={{ flexDirection: 'row', paddingTop: 10}}>
-  <MrecBannerAd2
+  <BannerAd2
     style={{width: 300, height: 250}}
     requestOptions={{}}
     onBannerAdLoaded={bannerLoaded}
