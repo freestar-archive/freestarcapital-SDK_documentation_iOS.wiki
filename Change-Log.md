@@ -1,5 +1,20 @@
 ## Changelog
 
+##### 2022-3-7
+Minor version update for core and GAM, Admob, HyprMX, AppLovin, and AppLovinMax adapter(s).
+1. Core SDK (`FreestarAds` pod) version 5.8.0
+   - xcFramework packaging
+   - version bump
+2. Adapter update(s):
+   * `FreestarAds-GAM` (5.6.0)
+      - OB bidding AppLovin, AdColony
+   * `FreestarAds-Googleadmob` (6.6.0)
+      - OB bidding AppLovin, AdColony
+   * `FreestarAds-AppLovinMax` (11.0.0.1)
+      - new demand partner
+   * `FreestarAds-Hyprmx` (6.0.0.2)
+      - optional MRAID
+
 ##### 2022-2-16
 Minor version update for core and GAM, Admob and Nimbus adapter(s).
 1. Core SDK (`FreestarAds` pod) version 5.7.0
