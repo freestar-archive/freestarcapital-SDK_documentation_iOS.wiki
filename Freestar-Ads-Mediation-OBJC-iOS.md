@@ -51,7 +51,7 @@ target 'FreestarOBJCSample' do # app name
   # Only specify the partners for which you want to run ads
   pod 'FreestarAds-AdColony', '~> 5.0'
   pod 'FreestarAds-AppLovin', '~> 5.0'
-  pod 'FreestarAds-AppLovinMax', '~> 11.0.0'
+  pod 'FreestarAds-AppLovinMax', '~> 11.0'
   pod 'FreestarAds-Googleadmob', '~> 6.0'
   pod 'FreestarAds-Tapjoy', '~> 5.0'
   pod 'FreestarAds-Unity', '~> 6.0'
@@ -63,7 +63,7 @@ target 'FreestarOBJCSample' do # app name
   pod 'FreestarAds-Nimbus', '~> 3.0'
   pod 'FreestarAds-TAM', '~> 2.0'
   pod 'FreestarAds-Pangle', '~> 1.0'
-  pod 'FreestarAds-Hyprmx', '~> 1.0'
+  pod 'FreestarAds-Hyprmx', '~> 6.0'
 end
 ```
 
