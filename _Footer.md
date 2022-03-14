@@ -109,6 +109,9 @@ For further reference:<br>
 [https://github.com/CocoaPods/CocoaPods/issues/10104](https://github.com/CocoaPods/CocoaPods/issues/10104)<br>
 [https://stackoverflow.com/questions/63607158/xcode-12-building-for-ios-simulator-but-linking-in-object-file-built-for-ios/63955114#63955114](https://stackoverflow.com/questions/63607158/xcode-12-building-for-ios-simulator-but-linking-in-object-file-built-for-ios/63955114#63955114)
 
-# Google IMA and Nimbus SDK conflict
-
-Due to a conflict related to Cocoapods transitive dependencies, Nimbus SDK is not compatible with our _FreestarAds-Google_ pod dependency.  As a result, our preroll offering isn't compatible with our _FreestarAds-Nimbus_ pod dependency.  As a publisher, you must choose one or the other but not both, as that will result in a Cocoapods transitive dependency error.
+# Yahoo Demand Partner Configuration
+If Yahoo is being added as a demand partner in your Podfile, then it is required to add an entry into your Info.plist.  See example below:
+```
+<key>VerizonAdsSourceAppId</key>
+<string>Replace_this_with_your_App's_App_Store_ID</string>
+```
