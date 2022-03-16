@@ -14,7 +14,7 @@ Freestar Ads Mediation - Unity Integration Guide for iOS
   <tr>  <td>Admob</td> <td>7.68.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Google Ads Manager</td> <td>7.68.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
 
-  <tr>  <td>MoPub</td> <td>5.14.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>MoPub (deprecated)</td> <td>5.14.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Tapjoy</td> <td>12.4.2</td>  <td>Fullscreen Rewarded</td> </tr>
   <tr>  <td>Unity Ads</td> <td>4.1.2</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
   <tr>  <td>Vungle</td> <td>6.8.1</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
