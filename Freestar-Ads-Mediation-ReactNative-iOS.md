@@ -42,7 +42,7 @@ Then edit the <a href="https://github.com/freestarcapital/SDK_documentation_iOS/
   pod 'FreestarAds-Vungle', '~> 5.0'
   pod 'FreestarAds-Criteo', '~> 3.0'
   pod 'FreestarAds-GAM', '~> 5.0'
-  pod 'FreestarAds-Mopub', '~> 5.0'
+  pod 'FreestarAds-Mopub', '~> 5.0' # (deprecated)
   pod 'FreestarAds-Nimbus', '~> 3.0'
   pod 'FreestarAds-TAM', '~> 2.0'
   pod 'FreestarAds-Pangle', '~> 1.0'
@@ -375,7 +375,7 @@ When the user has closed the rewarded ad, the `onRewardedDismissed` callback eve
 
 Organizationally, native ads work similar to banner ads, but permit customization of how ad data is displayed. They are only supported by the following partners:
 
-* Mopub
+* Mopub (deprecated)
 * Googleadmob
 * GAM
 
