@@ -9,7 +9,7 @@
   <tr>  <td>AppLovin</td> <td>10.1.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td>  </tr>
   <tr>  <td>Admob</td> <td>8.12.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
   <tr>  <td>Google Ads Manager</td> <td>8.12.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
-  <tr>  <td>MoPub</td> <td>5.18.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
+  <tr>  <td>MoPub (deprecated)</td> <td>5.18.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
   <tr>  <td>Tapjoy</td> <td>12.8.0</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
   <tr>  <td>Unity Ads</td> <td>3.7.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50</td> </tr>
   <tr>  <td>Vungle</td> <td>6.10.3</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
@@ -57,7 +57,7 @@ If you do not wish to integrate every advertising partner, edit the following se
               <pod name="FreestarAds-TAM" spec="~> 2.2" />
               <pod name="FreestarAds-Pangle" spec="~> 1.1" />
               <pod name="FreestarAds-Hyprmx" spec="~> 1.0" />
-              <pod name="FreestarAds-Mopub" spec="~> 5.1" />
+              <pod name="FreestarAds-Mopub" spec="~> 5.1" /> (deprecated)
             </pods>
 ```
 
