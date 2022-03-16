@@ -22,7 +22,7 @@ The current version of the Freestar SDK is 5.8.0.
   <tr>  <td>Admob</td> <td>8.12.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
   <tr>  <td>Google Ads Manager</td> <td>8.12.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
 
-  <tr>  <td>MoPub</td> <td>5.18.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
+  <tr>  <td>MoPub (deprecated)</td> <td>5.18.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
   <tr>  <td>Tapjoy</td> <td>12.8.0</td>  <td>Fullscreen Rewarded</td> </tr>
   <tr>  <td>Unity Ads</td> <td>3.7.2</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
   <tr>  <td>Vungle</td> <td>6.10.3</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
@@ -59,17 +59,13 @@ target 'FreestarOBJCSample' do # app name
   pod 'FreestarAds-Google', '~> 5.0'
   pod 'FreestarAds-Criteo', '~> 3.0'
   pod 'FreestarAds-GAM', '~> 5.0'
-  pod 'FreestarAds-Mopub', '~> 5.0'
+  pod 'FreestarAds-Mopub', '~> 5.0' # (deprecated)
   pod 'FreestarAds-Nimbus', '~> 3.0'
   pod 'FreestarAds-TAM', '~> 2.0'
   pod 'FreestarAds-Pangle', '~> 1.0'
   pod 'FreestarAds-Hyprmx', '~> 6.0'
 end
 ```
-
-<blockquote>
-  Note: If you don't use the Google, Nimbus, Mopub, or Pangle adapters, you may have 9.0 as the minimum deployment target.
-</blockquote>
 
 Once the podfile is setup, enter the Xcode project's base directory in the terminal and run `pod install`. Then open the generated `.xcworkspace` project with Xcode.
 
