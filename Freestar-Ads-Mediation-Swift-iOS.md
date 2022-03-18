@@ -52,7 +52,6 @@ target 'FreestarSwiftSample' do # app name
   # Only specify the partners for which you want to run ads
 
   # M1 compatible
-  pod "FreestarAds", "~> 5.9"
   pod "FreestarAds-AdColony", "~> 4.7"
   pod "FreestarAds-Tapjoy", "~> 12.8"
   pod "FreestarAds-Criteo", "~> 4.3"
