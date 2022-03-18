@@ -115,3 +115,6 @@ If Yahoo is being added as a demand partner in your Podfile, then it is required
 <key>VerizonAdsSourceAppId</key>
 <string>Replace_this_with_your_App's_App_Store_ID</string>
 ```
+
+# GAM and Googleadmob OB adapters
+If you would like to make usage of Google Open Bidding (OB) adapters for FreestarAds, please contact your account manager (AM) for further instructions.  We do not advise including OB adapters into your project without first consulting with your AM.
