@@ -10,7 +10,7 @@ This document describes how to integrate the Freestar SDK into your Swift iOS ap
   <i>All</i> applicable providers are enabled by default.
 </blockquote>
 
-The current version of the Freestar SDK is 5.8.0.
+The current version of the Freestar SDK is 5.9.0.
 
 <table>
   <tr><td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
@@ -50,20 +50,32 @@ target 'FreestarSwiftSample' do # app name
   pod 'FreestarAds', '~> 5.0' # required
 
   # Only specify the partners for which you want to run ads
-  pod 'FreestarAds-AdColony', '~> 5.0'
-  pod 'FreestarAds-AppLovin', '~> 5.0'
-  pod 'FreestarAds-AppLovinMax', '~> 11.0'
-  pod 'FreestarAds-Googleadmob', '~> 6.0'
-  pod 'FreestarAds-Tapjoy', '~> 5.0'
-  pod 'FreestarAds-Unity', '~> 6.0'
-  pod 'FreestarAds-Vungle', '~> 5.0'
-  pod 'FreestarAds-Criteo', '~> 3.0'
-  pod 'FreestarAds-GAM', '~> 5.0'
-  pod 'FreestarAds-Mopub', '~> 5.0' # (deprecated)
-  pod 'FreestarAds-Nimbus', '~> 3.0'
-  pod 'FreestarAds-TAM', '~> 2.0'
-  pod 'FreestarAds-Pangle', '~> 1.0'
-  pod 'FreestarAds-Hyprmx', '~> 6.0'
+
+  # M1 compatible
+  pod "FreestarAds", "~> 5.9"
+  pod "FreestarAds-AdColony", "~> 4.7"
+  pod "FreestarAds-Tapjoy", "~> 12.8"
+  pod "FreestarAds-Criteo", "~> 4.3"
+  pod "FreestarAds-AppLovin", "~> 11.0"
+  pod "FreestarAds-AppLovinMax", "~> 11.0"
+  pod "FreestarAds-TAM", "~> 4.3"
+  pod "FreestarAds-Hyprmx", "~> 6.0"
+  pod "FreestarAds-Yahoo", "~> 1.14"
+  
+  # Not M1 compatible pods
+  pod 'FreestarAds-Googleadmob', '~> 8.12'
+  pod 'FreestarAds-Googleadmob/Facebook', '~> 8.12'
+  pod 'FreestarAds-Googleadmob/AdColony', '~> 8.12'
+  pod 'FreestarAds-Googleadmob/AppLovin', '~> 8.12'
+  pod 'FreestarAds-GAM', '~> 8.12'
+  pod 'FreestarAds-GAM/Facebook', '~> 8.12'
+  pod 'FreestarAds-GAM/AdColony', '~> 8.12'
+  pod 'FreestarAds-GAM/AppLovin', '~> 8.12'
+  pod "FreestarAds-Unity", "~> 3.7"
+  pod "FreestarAds-Vungle", "~> 6.10"
+  pod "FreestarAds-Nimbus", "~> 1.10"
+  pod "FreestarAds-Google", "~> 3.13"
+  pod "FreestarAds-Pangle", "~> 3.7"
 end
 ```
 
