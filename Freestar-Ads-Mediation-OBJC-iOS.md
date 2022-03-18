@@ -10,7 +10,7 @@ This document describes how to integrate the Freestar SDK into your native iOS a
   <i>All</i> applicable providers are enabled by default.
 </blockquote>
 
-The current version of the Freestar SDK is 5.8.0.
+The current version of the Freestar SDK is 5.9.0.
 
 <table>
   <tr><td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
@@ -25,13 +25,13 @@ The current version of the Freestar SDK is 5.8.0.
   <tr>  <td>MoPub (deprecated)</td> <td>5.18.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
   <tr>  <td>Tapjoy</td> <td>12.8.0</td>  <td>Fullscreen Rewarded</td> </tr>
   <tr>  <td>Unity Ads</td> <td>3.7.2</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
-  <tr>  <td>Vungle</td> <td>6.10.3</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
+  <tr>  <td>Vungle</td> <td>6.10.6</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
   <tr>  <td>Google IMA</td> <td>3.13.0</td>  <td>Preroll</td> </tr>
   <tr>  <td>Nimbus</td> <td>1.10.5</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>TAM (Amazon Publisher Services)</td> <td>4.3.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Pangle</td> <td>3.7.0.8</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
   <tr>  <td>Hyprmx</td> <td>6.0.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
-
+  <tr>  <td>Yahoo</td> <td>1.14.2</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50</td> </tr>
 </table>
 
 <h2>Project Setup</h2>
