@@ -10,7 +10,7 @@ This document describes how to integrate the Freestar SDK into your Swift iOS ap
   <i>All</i> applicable providers are enabled by default.
 </blockquote>
 
-The current version of the Freestar SDK is 5.9.0.
+The current version of the Freestar SDK is 5.10.0.
 
 <table>
   <tr><td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
@@ -20,7 +20,7 @@ The current version of the Freestar SDK is 5.9.0.
   <tr>  <td>AppLovinMax</td> <td>11.0.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td>  </tr>
   <tr>  <td>Criteo</td> <td>4.3.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Admob</td> <td>8.12.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
-  <tr>  <td>Google Ads Manager</td> <td>8.12.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
+  <tr>  <td>Google Ads Manager</td> <td>9.2.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
 
   <tr>  <td>MoPub (deprecated)</td> <td>5.18.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
   <tr>  <td>Tapjoy</td> <td>12.8.0</td>  <td>Fullscreen Rewarded</td> </tr>
@@ -60,16 +60,12 @@ target 'FreestarSwiftSample' do # app name
   pod "FreestarAds-TAM", "~> 4.3"
   pod "FreestarAds-Hyprmx", "~> 6.0"
   pod "FreestarAds-Yahoo", "~> 1.14"
+  pod 'FreestarAds-Googleadmob', '~> 9.2'
+  pod 'FreestarAds-Googleadmob/Facebook', '~> 9.2'
+  pod 'FreestarAds-GAM', '~> 9.2'
+  pod 'FreestarAds-GAM/Facebook', '~> 9.2'
   
   # Not M1 compatible pods
-  pod 'FreestarAds-Googleadmob', '~> 8.12'
-  pod 'FreestarAds-Googleadmob/Facebook', '~> 8.12'
-  pod 'FreestarAds-Googleadmob/AdColony', '~> 8.12'
-  pod 'FreestarAds-Googleadmob/AppLovin', '~> 8.12'
-  pod 'FreestarAds-GAM', '~> 8.12'
-  pod 'FreestarAds-GAM/Facebook', '~> 8.12'
-  pod 'FreestarAds-GAM/AdColony', '~> 8.12'
-  pod 'FreestarAds-GAM/AppLovin', '~> 8.12'
   pod "FreestarAds-Unity", "~> 3.7"
   pod "FreestarAds-Vungle", "~> 6.10"
   pod "FreestarAds-Nimbus", "~> 1.10"
