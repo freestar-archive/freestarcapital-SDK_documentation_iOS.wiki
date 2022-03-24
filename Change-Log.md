@@ -1,5 +1,20 @@
 ## Changelog
 
+##### 2022-3-24
+Minor version update for core and GAM, Admob, and Unity adapter(s).
+1. Core SDK (`FreestarAds` pod) version 5.10.0
+   - version bump
+   - minimum iOS 11.0 target.
+2. Adapter update(s):
+ * `FreestarAdsGAM` (9.2.0.2)
+ * `FreestarAdsGAM/Facebook` (9.2.0.2)
+ * `FreestarAdsGoogleadmob` (9.2.0.2)
+ * `FreestarAdsGoogleadmob/Facebook` (9.2.0.2)
+      - dependency update(s)
+      - removed adcolony and applovin OB adapter(s).
+ * `FreestarAdsUnity` (3.7.0.2)
+      - fixed minor crash related to missing placement id.
+
 ##### 2022-3-18
 Minor version update for core and GAM, Admob, HyprMX, AppLovin, and AppLovinMax adapter(s).
 1. Core SDK (`FreestarAds` pod) version 5.9.0
