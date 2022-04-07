@@ -1,18 +1,25 @@
 ## Changelog
 
+##### 2022-4-7
+Unity adapter update.
+1. Adapter update(s):
+ * `FreestarAds-Unity` (4.1.0.3)
+      - xcframework
+      - M1 Mac compatibility
+
 ##### 2022-3-24
 Minor version update for core and GAM, Admob, and Unity adapter(s).
 1. Core SDK (`FreestarAds` pod) version 5.10.0
    - version bump
    - minimum iOS 11.0 target.
 2. Adapter update(s):
- * `FreestarAdsGAM` (9.2.0.2)
- * `FreestarAdsGAM/Facebook` (9.2.0.2)
- * `FreestarAdsGoogleadmob` (9.2.0.2)
- * `FreestarAdsGoogleadmob/Facebook` (9.2.0.2)
+ * `FreestarAds-GAM` (9.2.0.2)
+ * `FreestarAds-GAM/Facebook` (9.2.0.2)
+ * `FreestarAds-Googleadmob` (9.2.0.2)
+ * `FreestarAds-Googleadmob/Facebook` (9.2.0.2)
       - dependency update(s)
       - removed adcolony and applovin OB adapter(s).
- * `FreestarAdsUnity` (3.7.0.2)
+ * `FreestarAds-Unity` (3.7.0.2)
       - fixed minor crash related to missing placement id.
 
 ##### 2022-3-18
@@ -20,53 +27,53 @@ Minor version update for core and GAM, Admob, HyprMX, AppLovin, and AppLovinMax 
 1. Core SDK (`FreestarAds` pod) version 5.9.0
    - version bump
 2. Adapter update(s):
- * `FreestarAdsAdColony` (4.7.2.1)
+ * `FreestarAds-AdColony` (4.7.2.1)
       - new semantic versioning scheme
       - xcframework
- * `FreestarAdsAppLovin` (11.0.0.2)
+ * `FreestarAds-AppLovin` (11.0.0.2)
       - new semantic versioning scheme
       - xcframework
- * `FreestarAdsAppLovinMax` (11.0.0.2)
+ * `FreestarAds-AppLovinMax` (11.0.0.2)
       - version bump
- * `FreestarAdsCriteo` (4.3.1.1)
+ * `FreestarAds-Criteo` (4.3.1.1)
       - new semantic versioning scheme
       - xcframework
- * `FreestarAdsGAM` (8.12.0.1)
- * `FreestarAdsGAM/AdColony` (8.12.0.1)
- * `FreestarAdsGAM/AppLovin` (8.12.0.1)
- * `FreestarAdsGAM/Facebook` (8.12.0.1)
+ * `FreestarAds-GAM` (8.12.0.1)
+ * `FreestarAds-GAM/AdColony` (8.12.0.1)
+ * `FreestarAds-GAM/AppLovin` (8.12.0.1)
+ * `FreestarAds-GAM/Facebook` (8.12.0.1)
       - new semantic versioning scheme
       - xcframework
       - OB adapters now optional
- * `FreestarAdsGoogle` (3.13.0.1)
- * `FreestarAdsGoogleadmob` (8.12.0.1)
- * `FreestarAdsGoogleadmob/AdColony` (8.12.0.1)
- * `FreestarAdsGoogleadmob/AppLovin` (8.12.0.1)
- * `FreestarAdsGoogleadmob/Facebook` (8.12.0.1)
+ * `FreestarAds-Google` (3.13.0.1)
+ * `FreestarAds-Googleadmob` (8.12.0.1)
+ * `FreestarAds-Googleadmob/AdColony` (8.12.0.1)
+ * `FreestarAds-Googleadmob/AppLovin` (8.12.0.1)
+ * `FreestarAds-Googleadmob/Facebook` (8.12.0.1)
       - new semantic versioning scheme
       - xcframework
       - OB adapters now optional
- * `FreestarAdsHyprmx` (6.0.0.3)
+ * `FreestarAds-Hyprmx` (6.0.0.3)
       - version bump
- * `FreestarAdsNimbus` (1.10.5.1)
+ * `FreestarAds-Nimbus` (1.10.5.1)
       - new semantic versioning scheme
       - xcframework
- * `FreestarAdsPangle` (3.7.0.1)
+ * `FreestarAds-Pangle` (3.7.0.1)
       - new semantic versioning scheme
       - xcframework
- * `FreestarAdsTAM` (4.3.0.1)
+ * `FreestarAds-TAM` (4.3.0.1)
       - new semantic versioning scheme
       - xcframework
- * `FreestarAdsTapjoy` (12.8.0.1)
+ * `FreestarAds-Tapjoy` (12.8.0.1)
       - new semantic versioning scheme
       - xcframework
- * `FreestarAdsUnity` (3.7.0.1)
+ * `FreestarAds-Unity` (3.7.0.1)
       - new semantic versioning scheme
       - xcframework
- * `FreestarAdsVungle` (6.10.6.1)
+ * `FreestarAds-Vungle` (6.10.6.1)
       - sdk update
       - xcframework
- * `FreestarAdsYahoo` (1.14.2.1)
+ * `FreestarAds-Yahoo` (1.14.2.1)
       - new partner added
       - xcframework
 
