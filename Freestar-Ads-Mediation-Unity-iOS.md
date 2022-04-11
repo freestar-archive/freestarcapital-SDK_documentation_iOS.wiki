@@ -57,7 +57,7 @@ Make sure you switched to iOS:
 
 <h2>Import Custom Package</h2>
 
-Download <a href="https://github.com/freestarcapital/SDK_documentation_iOS/tree/master/Unity-Integration">FreestarMediation.unitypackage</a>
+Download <a href="https://github.com/freestarcapital/freestar-plugin-unity3d/tree/master/UnityPackage">FreestarMediation.unitypackage</a>
 
 Next, we will import it into Unity as a Custom Package.
 
