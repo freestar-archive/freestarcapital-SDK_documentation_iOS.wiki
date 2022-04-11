@@ -30,9 +30,9 @@ Start displaying Freestar Ads in your Unity game today by following the simple s
 
 <h2>Requirements</h2>
 
-• Unity 2018 or newer
+• Unity 2020 or newer
 
-• iOS SDK with Xcode for iOS 10 or higher
+• Xcode 13 and iOS 11 or higher
 
 • <a href="https://www.cocoapods.org">Cocoapods</a>
 
@@ -48,7 +48,7 @@ Make sure you switched to iOS:
 
 ![Import FreestarMediation unitypackage](https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/images/unity-ios-settings.png)
 
-**Other settings: Target minimum iOS version: 10.0**
+**Other settings: Target minimum iOS version: 11.0**
 
 **Other settings: Graphics API:  Open GLES2**
 
