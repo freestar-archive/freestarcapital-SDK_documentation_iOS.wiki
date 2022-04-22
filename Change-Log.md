@@ -1,5 +1,13 @@
 ## Changelog
 
+##### 2022-4-22
+Unity adapter update.
+1. Core SDK (`FreestarAds` pod) version 5.11.0
+   - version bump
+2. Adapter update(s):
+ * `FreestarAds-Unity` (4.1.0.4)
+      - Unity multi-instance (banner, interstitial, rewarded) support.
+
 ##### 2022-4-7
 Unity adapter update.
 1. Adapter update(s):
