@@ -73,6 +73,48 @@ Next, we will import it into Unity as a Custom Package.
 
 **Hit the Import button.**
 
+<h2>Additional Post Setup Steps</h2>
+For certain project file type(s), it may be necessary to make manual changes to your Xcode project to make it build correctly.
+  <br>
+  <br>
+
+<ol>
+<li>Add this line in the pod file and save it. Before saving you can exclude (by removing the pod dependencies) any mediation partners that you don’t want to integrate (Please contact your account manager for more details):
+
+```
+Podfile:
+use_frameworks! :linkage => :static
+```
+</li>
+<li>
+Run <em>`pod install —-repo-update`</em> to download and install the latest version.
+</li>
+<li>
+Open the <em>`<Project_Name>.xcworkspace`</em> file by double clicking it.
+</li>
+<li>
+Go to:<br>
+Pods → Target Support Files → Pods-UnityFramework → Pod-UnityFramework-resources.sh
+And delete below lines:
+
+```
+install_resource "${BUILT_PRODUCTS_DIR}/FreestarAds/FreestarAds.framework/Freestar-Native-Medium.nib"
+install_resource "${BUILT_PRODUCTS_DIR}/FreestarAds/FreestarAds.framework/Freestar-Native-Small.nib"
+```
+<br>
+There could be more than one instance of these lines depending on the number of "$CONFIGURATION".  Please make sure to delete these two lines from all configurations.
+</li>
+<li>
+Add <em>`/usr/lib/swift`</em> to your Run Search Paths Xcode build setting:
+</li>
+<li>
+Add and embed below shown frameworks.
+
+![](https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/images/xcode_embedded_frameworks.png)
+
+</li>
+</ol>
+
 <h2>Resolve iOS Dependencies</h2>
 
 One of the files imported in the `FreestarMediation` package is the dependencies spec: `Editor/FreestarMediationDependencies.xml`. This will be used to generate the Podfile for the Xcode project. The relevant section is the following:
@@ -196,7 +238,7 @@ And then pass in the object that implements this interface to `FreestarUnityBrid
 
 `FreestarUnityBridge.setBannerAdListener(this);`
 
-Finally, you request the ad. There are no separate load and show calls: 
+Finally, you request the ad. There are no separate load and show calls:
 
 ```
 FreestarUnityBridge.ShowBannerAd(
@@ -216,8 +258,8 @@ Make sure the placement string and size you pass in match.
 
 Take a look at the <a href="https://github.com/freestarcapital/SDK_documentation_iOS/FreestarUnitySample/TestUnityApp2019">sample project</a> and specifically its `Main.cs` class.
 
-This working sample shows how to initialize, implement the ad listeners, and show fullscreen Interstitial, Rewarded, and banner ads.  
-**SampleScene.scene** is also included.  
+This working sample shows how to initialize, implement the ad listeners, and show fullscreen Interstitial, Rewarded, and banner ads.
+**SampleScene.scene** is also included.
 
 Some publishers like to create a singleton class based on this sample.  Utilize it as you see fit.
 
@@ -272,4 +314,3 @@ With the equivalent:
 `#import <AVKit/AVKit.h>`
 
 Now, the Xcode will build the app and you can run it on your device or simulator as if it was a native app.
-
