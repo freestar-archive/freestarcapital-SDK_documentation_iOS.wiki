@@ -105,12 +105,20 @@ install_resource "${BUILT_PRODUCTS_DIR}/FreestarAds/FreestarAds.framework/Freest
 There could be more than one instance of these lines depending on the number of "$CONFIGURATION".  Please make sure to delete these two lines from all configurations.
 </li>
 <li>
-Add <em>`/usr/lib/swift`</em> to your Run Search Paths Xcode build setting:
+Add <em>`/usr/lib/swift`</em> to your Run Search Paths Xcode build setting.
 </li>
 <li>
 Add and embed below shown frameworks.
 
 ![](https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/images/xcode_embedded_frameworks.png)
+
+</li>
+<li>
+Go to <AppName> -> Libraries -> com.unity.ads -> plugin -> iOS
+
+Select all files under this and deselect the ‘UnityFramework’ under target membership on right hand side.
+
+![](https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/images/unity_plugin_deselect.png)
 
 </li>
 </ol>
