@@ -135,7 +135,7 @@ Once this change is made, rebuild the app to see the logs.
 
 To interface with the Freestar ad mediation, have the following at the top of the code file where you want to make use of the SDK:
 
-`import FreestarAds;`
+`@import FreestarAds;`
 
 <h3>GDPR Support</h3>
 
