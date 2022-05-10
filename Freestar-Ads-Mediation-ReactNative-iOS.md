@@ -111,6 +111,8 @@ To interface with the Freestar ad mediation, have the following at the top of th
 
 `import FreestarReactBridge from 'freestar-plugin-react';`
 
+`import FreestarReactBridge from "@freestar/freestar-plugin-react-native";`
+
 <h3>GDPR Support</h3>
 
 Freestar is GDPR-ready and supports the IAB Standards for GDPR compliance.
