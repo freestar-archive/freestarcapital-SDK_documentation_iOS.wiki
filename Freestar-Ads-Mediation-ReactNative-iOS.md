@@ -132,7 +132,7 @@ Freestar must be initialized as close as possible to the app launch. This gives 
 ```
 export default function App(props) {
     let FREESTAR_API_KEY = "P8RIA3";
-    FreestarReactBridge.initWithAppID(FREESTAR_API_KEY);
+    FreestarReactBridge. initWithAdUnitID(FREESTAR_API_KEY);
 
     //more initialization code
 
