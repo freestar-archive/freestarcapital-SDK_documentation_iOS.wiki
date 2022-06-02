@@ -2,9 +2,11 @@
 
 ##### 2022-6-02
 
-TAM adapter update
+TAM Plug React update
 
-1. TAM Plugin React Update 
+1.`FreestarAds-TAM` (4.4.3.2)
+
+* Updated latest version. 
 
 ##### 2022-6-01
 TAM adapter update.
