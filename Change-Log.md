@@ -1,11 +1,17 @@
 ## Changelog
 
+##### 2022-6-02
+
+TAM adapter update
+
+1. TAM Plugin React Update 
+
 ##### 2022-6-01
 TAM adapter update.
 
-1.* `FreestarAds-TAM` (4.4.3.2)
+1. `FreestarAds-TAM` (4.4.3.2)
 
-Updated latest version. 
+* Updated latest version. 
 
 ##### 2022-4-22
 Unity adapter update.
