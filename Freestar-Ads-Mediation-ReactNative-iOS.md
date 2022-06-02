@@ -29,7 +29,7 @@ Then edit the <a href="https://github.com/freestarcapital/SDK_documentation_iOS/
 
 1. ReactNative generates a project with the minimum iOS target version of 9.0. FreestarAds mimum requirement is 10.0, and the Podfile needs to reflect that:
 
-```platform :ios, '10.0' # minimum ios version```
+```platform :ios, '11.0' # minimum ios version```
 
 2. You need to specify the partners for which you want to run ads via Freestar mediation. Append them to the React-generated Podfile:
 
