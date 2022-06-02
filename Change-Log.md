@@ -2,7 +2,9 @@
 
 ##### 2022-6-01
 TAM adapter update.
-1.* `FreestarAds-TAM` (4.3.3.2)
+
+1.* `FreestarAds-TAM` (4.4.3.2)
+
 Updated latest version. 
 
 ##### 2022-4-22
