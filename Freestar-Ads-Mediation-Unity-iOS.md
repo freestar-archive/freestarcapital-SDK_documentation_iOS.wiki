@@ -129,21 +129,24 @@ One of the files imported in the `FreestarMediation` package is the dependencies
 
 ```
  <iosPods>
-    <iosPod name="FreestarAds" version="~> 5.0"></iosPod>
-    <iosPod name="FreestarAds-AdColony" version="~> 4.7"></iosPod>
-    <iosPod name="FreestarAds-AppLovin" version="~> 11.0"></iosPod>
-    <iosPod name="FreestarAds-AppLovinMax" version="~> 11.0"></iosPod>
-    <iosPod name="FreestarAds-Tapjoy" version="~> 12.8"></iosPod>
+    <iosPod name="FreestarAds" version="~> 5.11.0"></iosPod>
+    <iosPod name="FreestarAds-AdColony" version="~> 5.2.0"></iosPod>
+    <iosPod name="FreestarAds-AppLovin" version="~> 11.0.0"></iosPod>
+    <iosPod name="FreestarAds-AppLovinMax" version="~> 11.0.0"></iosPod>
+    <iosPod name="FreestarAds-Tapjoy" version="~> 12.8.0"></iosPod>
     <iosPod name="FreestarAds-Googleadmob" version="~> 9.2"></iosPod>
     <iosPod name="FreestarAds-Googleadmob/Facebook" version="~> 9.2"></iosPod>
     <iosPod name="FreestarAds-GAM" version="~> 9.2"></iosPod>
     <iosPod name="FreestarAds-GAM/Facebook" version="~> 9.2"></iosPod>
-    <iosPod name="FreestarAds-TAM" version="~> 4.3"></iosPod>
-    <iosPod name="FreestarAds-Criteo" version="~> 4.3"></iosPod>
-    <iosPod name="FreestarAds-Unity" version="~> 4.1"></iosPod>
-    <iosPod name="FreestarAds-Vungle" version="~> 6.10"></iosPod>
-    <iosPod name="FreestarAds-Pangle" version="~> 3.7"></iosPod>
+    <iosPod name="FreestarAds-TAM" version="~> 4.4.3.2"></iosPod>
+    <iosPod name="FreestarAds-Criteo" version="~> 4.3.1.1"></iosPod>
+    <iosPod name="FreestarAds-Unity" version="~> 6.1.0"></iosPod>
+    <iosPod name="FreestarAds-Vungle" version="~> 6.10.6"></iosPod>
+    <iosPod name="FreestarAds-Pangle" version="~> 3.7.0.8"></iosPod>
+    <iosPod name="FreestarAds-Yahoo" version="~> 1.14.2"></iosPod>
+    <iosPod name="FreestarAds-Hyprmx" version="~> 6.0.0"></iosPod>
   </iosPods>
+</dependencies>
   ```
 
   You may wish to only include some ad partners. Remove or comment out the lines listing those you do not wish to use. However, the `FreestarAds` pod is required.
