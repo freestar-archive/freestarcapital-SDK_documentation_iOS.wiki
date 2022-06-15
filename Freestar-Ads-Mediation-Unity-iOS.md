@@ -274,6 +274,8 @@ This working sample shows how to initialize, implement the ad listeners, and sho
 
 Some publishers like to create a singleton class based on this sample.  Utilize it as you see fit.
 
+Please use test key **91784edd-3492-4111-8742-f71bd3803dd3** 
+
 
 <h1>The generated project</h1>
 
