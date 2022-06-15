@@ -267,12 +267,13 @@ Make sure the placement string and size you pass in match.
 
 ## Working sample
 
-Take a look at the <a href="https://github.com/freestarcapital/SDK_documentation_iOS/FreestarUnitySample/TestUnityApp2019">sample project</a> and specifically its `Main.cs` class.
+Take a look at **Assets/FreestarMediation/SampleFreestarAds.cs** which was imported into your Unity project.
 
-This working sample shows how to initialize, implement the ad listeners, and show fullscreen Interstitial, Rewarded, and banner ads.
-**SampleScene.scene** is also included.
+This working sample shows how to initialize, implement the ad listeners, and show banner, fullscreen Interstitial and Rewarded ads.  
+**Assets/FreestarMediation/SampleFreestar.scene** is also included.  
 
 Some publishers like to create a singleton class based on this sample.  Utilize it as you see fit.
+
 
 <h1>The generated project</h1>
 
