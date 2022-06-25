@@ -1,7 +1,7 @@
 ## Changelog
 
 ##### 2022-6-24
-Prebid adapter.
+Prebid adapter (banner).
 1. Core SDK (`FreestarAds` pod) version 5.12
 2. `FreestarAds-Prebid` (2.0.0.2)
 3. User-level metrics. 
