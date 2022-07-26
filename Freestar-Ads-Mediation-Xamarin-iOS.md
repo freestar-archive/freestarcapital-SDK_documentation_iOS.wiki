@@ -6,15 +6,9 @@ Freestar Ads Mediation provides support for Xamarin iOS in C# by providing the n
 <i>Note: The supported list for Xamarin may differ from our Native iOS</i>
 <table>
   <tr><td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
-
-  <tr>  <td>AdColony</td> <td>4.1.4</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
-  <tr>  <td>Amazon</td> <td>3.0.0</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>AppLovin</td> <td>6.11.5</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50</td>  </tr>
-  <tr>  <td>Criteo</td> <td>3.4.2</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50</td> </tr>
-
-  <tr>  <td>Admob</td> <td>7.53.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>Google Ads Manager</td> <td>7.53.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>Unity Ads</td> <td>3.4.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50</td> </tr>
+  <tr>  <td>Admob</td> <td>9.2.0.3</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Google Ads Manager</td> <td>9.2.0.3</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>TAM (Amazon Publisher Services)</td> <td>4.4.3.3</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50</td> </tr>
 </table>
 
 <h2>Getting Started</h2>
@@ -24,14 +18,18 @@ Start displaying Freestar Ads in your Xamarin app today by following the simple 
 
 • Before we begin, you must have a working Xamarin app running on an iOS device.  This document will not show how to create a Xamarin app for iOS as that would be beyond the scope of Freestar Ads Mediation.
 
-• Your Xamarin app must target <code>Xamarin.iOS 9.0 or higher</code>.
+• Your Xamarin app must target <code>Xamarin.iOS 11.0 or higher</code>.
 
 <h2>NuGet Dependencies</h2>
 In Visual Studio, INSTALL the following NuGet packages:
 <table>
 <tr><td>NuGet Package Name</td><td>Version</td></tr>
-<tr><td>Xamarin.Essentials</td><td>1.3.1</td></tr>
-<tr><td>xam.ios.freestar_ads</td><td>3.2.5</td></tr>
+<tr><td>Xamarin.Essentials</td><td>1.7.3</td></tr>
+<tr><td>Xamarin.Build.Download</td><td>0.11.2</td></tr>
+<tr><td>Xamarin.iOS.FreestarAds</td><td>5.13.0</td></tr>
+<tr><td>Xamarin.iOS.FreestarAdsAdmobAdapter</td><td>9.2.0.3</td></tr>
+<tr><td>Xamarin.iOS.FreestarAdsGAMAdapter</td><td>9.2.0.3</td></tr>
+<tr><td>Xamarin.iOS.FreestarAdsTAMAdapter</td><td>4.4.3.3</td></tr>
 </table>
 
 <h2>Info.plist</h2>
