@@ -1,5 +1,12 @@
 ## Changelog
 
+##### 2022-7-25
+Xamarin compatibility.
+1. Core SDK (`FreestarAds` pod) version 5.13
+2. `FreestarAds-GAM` (9.2.0.3)
+3. `FreestarAds-Googleadmob` (9.2.0.3)
+4. `FreestarAds-TAM` (4.4.3.3)
+
 ##### 2022-6-24
 Prebid adapter (banner).
 1. Core SDK (`FreestarAds` pod) version 5.12
