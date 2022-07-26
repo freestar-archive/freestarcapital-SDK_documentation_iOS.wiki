@@ -74,11 +74,10 @@ In the above entry, you should change the reasons to be appropriate for your app
 
 ##### Logging
 
-You can enable detailed logging from the SDK to inspect the ad mediation process in detail via an app's console. This is done by setting a flag in the `Info.plist` file:
+You can enable detailed logging from the SDK to inspect the ad mediation process in detail via an app's console. This is done by setting the logging API to true (enabled):
 
 ```
-<key>CHP_LOGGING_ENABLE</key>
-<string>true</string>
+Freestar.SetLoggingEnabled(true);
 ```
 
 Once this change is made, rebuild the app to see the logs.
@@ -90,7 +89,7 @@ Once this change is made, rebuild the app to see the logs.
 <h3> Using the Freestar SDK</h3>
 
 <blockquote>
-<i>Note: Any Xamarin class calling Freestar code will need the following directive: <code>using FreestarAds;</code></i>
+<i>Note: Any Xamarin class calling Freestar code will need the following directive: <code>using com.freestar.ios.ads;</code></i>
 </blockquote>
 
 <h2>FreeStar Initialization</h2>
@@ -98,7 +97,7 @@ Once this change is made, rebuild the app to see the logs.
 In the <code>FinishedLaunching</code> of your starting AppDelegate:
 
 ```
-Freestar.InitWithAdUnitID("P8RIA3"); //use our test key
+Freestar.InitWithAppKey("XqjhRR"); // this is a test key for test use only, make sure to replace this with production key for App Store releases
 ```
 
 <h2>Interstitial Ads</h2>
