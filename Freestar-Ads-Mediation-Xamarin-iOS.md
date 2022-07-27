@@ -99,7 +99,7 @@ In the <code>FinishedLaunching</code> of your starting AppDelegate:
 ```
 Freestar.InitWithAppKey("XqjhRR"); // this is a test key for test use only, make sure to replace this with production key for App Store releases
 ```
-
+<!--
 <h2>Interstitial Ads</h2>
 
 How to display full screen Interstitial ads:
@@ -161,7 +161,7 @@ When you receive <code>FreestarRewardedLoaded</code> from your <code>IFreestarRe
 ```
 rewardedAd.ShowFrom([YOUR App's current top ViewController]);
 ```
-
+-->
 <h2>Banner Ads</h2>
 
 How to display Banner ads:
