@@ -30,7 +30,7 @@ The current version of the Freestar SDK is 5.13.0.
   <tr>  <td>Pangle</td> <td>3.7.0.8</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
   <tr>  <td>Hyprmx</td> <td>6.0.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Yahoo</td> <td>1.14.2</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50</td> </tr>
-  <!-- <tr>  <td>Prebid</td> <td>2.0.0</td>  <td>Banner 300x250, Banner 320x50</td> </tr> -->
+  <tr>  <td>Prebid</td> <td>2.0.0</td>  <td>Banner 300x250, Banner 320x50</td> </tr>
 </table>
 
 <h2>Project Setup</h2>
