@@ -29,7 +29,8 @@ The current version of the Freestar SDK is 5.13.0.
   <tr>  <td>TAM (Amazon Publisher Services)</td> <td>4.4.3</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Pangle</td> <td>3.7.0.8</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
   <tr>  <td>Hyprmx</td> <td>6.0.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>Yahoo</td> <td>1.14.2</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Yahoo</td> <td>1.14.2.2</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Ogury</td> <td>2.1.0.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Prebid</td> <td>2.0.0</td>  <td>Banner 300x250, Banner 320x50</td> </tr>
 </table>
 
@@ -57,7 +58,8 @@ target 'FreestarSwiftSample' do # app name
   pod "FreestarAds-AppLovinMax", "~> 11.0"
   pod "FreestarAds-TAM", "~> 4.4.3"
   pod "FreestarAds-Hyprmx", "~> 6.0"
-  pod "FreestarAds-Yahoo", "~> 1.14"
+  pod "FreestarAds-Yahoo", "~> 1.14.2.2"
+  pod "FreestarAds-Ogury", "~> 2.1.0.2"
   pod 'FreestarAds-Googleadmob', '~> 9.2'
   pod 'FreestarAds-Googleadmob/Facebook', '~> 9.2'
   pod 'FreestarAds-GAM', '~> 9.2'
