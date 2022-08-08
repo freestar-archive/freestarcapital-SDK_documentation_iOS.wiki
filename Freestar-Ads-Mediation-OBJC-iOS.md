@@ -57,7 +57,8 @@ target 'FreestarOBJCSample' do # app name
   pod "FreestarAds-AppLovinMax", "~> 11.0"
   pod "FreestarAds-TAM", "~> 4.4.3"
   pod "FreestarAds-Hyprmx", "~> 6.0"
-  pod "FreestarAds-Yahoo", "~> 1.14"
+  pod "FreestarAds-Yahoo", "~> 1.14.2.2"
+  pod "FreestarAds-Ogury", "~> 2.1.0.2"
   pod 'FreestarAds-Googleadmob', '~> 9.2'
   pod 'FreestarAds-Googleadmob/Facebook', '~> 9.2'
   pod 'FreestarAds-GAM', '~> 9.2'
