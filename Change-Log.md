@@ -1,4 +1,9 @@
 ## Changelog
+##### 2022-8-24
+Prebid App Store Id update
+1. Core SDK (`FreestarAds` pod) version 5.14
+2. `FreestarAds-Prebid` (2.0.0.4)
+
 
 ##### 2022-7-25
 Xamarin compatibility.
