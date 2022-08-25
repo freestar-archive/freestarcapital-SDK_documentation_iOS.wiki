@@ -15,18 +15,18 @@ The current version of the Freestar SDK is 5.14.0.
 <table>
   <tr><td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
 
-  <tr>  <td>AdColony</td> <td>4.7.2</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
-  <tr>  <td>AppLovin</td> <td>11.0.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50</td>  </tr>
+  <tr>  <td>AdColony</td> <td>4.7.2.1</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
+  <tr>  <td>AppLovin</td> <td>11.0.0.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50</td>  </tr>
   <tr>  <td>AppLovinMax</td> <td>11.0.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td>  </tr>
-  <tr>  <td>Criteo</td> <td>4.3.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Criteo</td> <td>4.3.1.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Admob</td> <td>9.2.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
   <tr>  <td>Google Ads Manager</td> <td>9.2.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
-  <tr>  <td>Tapjoy</td> <td>12.8.0</td>  <td>Fullscreen Rewarded</td> </tr>
-  <tr>  <td>Unity Ads</td> <td>4.1.0</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
+  <tr>  <td>Tapjoy</td> <td>12.8.0.1</td>  <td>Fullscreen Rewarded</td> </tr>
+  <tr>  <td>Unity Ads</td> <td>4.1.0.4</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
   <tr>  <td>Vungle</td> <td>6.10.6</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
   <tr>  <td>Google IMA</td> <td>3.13.0</td>  <td>Preroll</td> </tr>
   <tr>  <td>Nimbus</td> <td>1.10.5</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>TAM (Amazon Publisher Services)</td> <td>4.4.3</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>TAM (Amazon Publisher Services)</td> <td>4.4.3.3</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Pangle</td> <td>3.7.0.8</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
   <tr>  <td>Hyprmx</td> <td>6.0.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Yahoo</td> <td>1.14.2.2</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50, Native</td> </tr>
@@ -51,20 +51,20 @@ target 'FreestarOBJCSample' do # app name
   # Only specify the partners for which you want to run ads
 
   # M1 compatible
-  pod "FreestarAds-AdColony", "~> 4.7"
-  pod "FreestarAds-Tapjoy", "~> 12.8"
-  pod "FreestarAds-Criteo", "~> 4.3"
-  pod "FreestarAds-AppLovin", "~> 11.0"
+  pod "FreestarAds-AdColony", "~> 4.7.2.1"
+  pod "FreestarAds-Tapjoy", "~> 12.8.0.1"
+  pod "FreestarAds-Criteo", "~> 4.3.1.1"
+  pod "FreestarAds-AppLovin", "~> 11.0.0.1"
   pod "FreestarAds-AppLovinMax", "~> 11.0"
-  pod "FreestarAds-TAM", "~> 4.4.3"
+  pod "FreestarAds-TAM", "~> 4.4.3.3"
   pod "FreestarAds-Hyprmx", "~> 6.0"
   pod "FreestarAds-Yahoo", "~> 1.14.2.2"
   pod "FreestarAds-Ogury", "~> 2.1.0.2"
   pod 'FreestarAds-Googleadmob', '~> 9.2'
   pod 'FreestarAds-Googleadmob/Facebook', '~> 9.2'
-  pod 'FreestarAds-GAM', '~> 9.2'
+  pod 'FreestarAds-GAM', '~> 9.2.0.3'
   pod 'FreestarAds-GAM/Facebook', '~> 9.2'
-  pod "FreestarAds-Unity", "~> 4.1"
+  pod "FreestarAds-Unity", "~> 4.1.0.4"
   pod "FreestarAds-Prebid", "~> 2.0.0.4"
   
   # Not M1 compatible pods
