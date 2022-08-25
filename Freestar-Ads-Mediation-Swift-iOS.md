@@ -10,7 +10,7 @@ This document describes how to integrate the Freestar SDK into your Swift iOS ap
   <i>All</i> applicable providers are enabled by default.
 </blockquote>
 
-The current version of the Freestar SDK is 5.13.0.
+The current version of the Freestar SDK is 5.14.0.
 
 <table>
   <tr><td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
@@ -31,7 +31,7 @@ The current version of the Freestar SDK is 5.13.0.
   <tr>  <td>Hyprmx</td> <td>6.0.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Yahoo</td> <td>1.14.2.2</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50, Native</td> </tr>
   <tr>  <td>Ogury</td> <td>2.1.0.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>Prebid</td> <td>2.0.0</td>  <td>Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Prebid</td> <td>2.0.0.4</td>  <td>Banner 300x250, Banner 320x50</td> </tr>
 </table>
 
 <h2>Project Setup</h2>
@@ -65,7 +65,7 @@ target 'FreestarSwiftSample' do # app name
   pod 'FreestarAds-GAM', '~> 9.2'
   pod 'FreestarAds-GAM/Facebook', '~> 9.2'
   pod "FreestarAds-Unity", "~> 4.1"
-  pod "FreestarAds-Prebid", "~> 2.0"
+  pod "FreestarAds-Prebid", "~> 2.0.0.4"
   
   # Not M1 compatible pods
   pod "FreestarAds-Vungle", "~> 6.10"
