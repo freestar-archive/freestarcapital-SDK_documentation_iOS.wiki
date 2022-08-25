@@ -46,7 +46,7 @@ platform :ios, '10.0' # minimum ios version
 target 'FreestarSwiftSample' do # app name
   # Uncomment the next line if you're using Swift or would like to use dynamic frameworks
   # use_frameworks!
-  pod 'FreestarAds', '~> 5.0' # required
+  pod 'FreestarAds', '~> 5.14.0' # required
 
   # Only specify the partners for which you want to run ads
 
