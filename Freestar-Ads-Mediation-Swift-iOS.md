@@ -495,7 +495,8 @@ All of this and more, such as <i>Preroll Ads</i> can be seen in the sample <a hr
     func setupConfig() {
         //FreestarThumbnailAd Configurations
         FreestarThumbnailAd.setWhitelistBundleIdentifiers(["io.freestar.ads.FreestarSwiftSample"])
-        FreestarThumbnailAd.setBlacklistViewControllers(["BlackViewController","FullscreenAdViewControllerPush","FullscreenAdViewController"])
+        
+FreestarThumbnailAd.setBlacklistViewControllers(["BlackViewController","FullscreenAdViewControllerPush","FullscreenAdViewController"])
         FreestarThumbnailAd.setGravity(FreestarThumbnailAdGravity.TopLeft)
         FreestarThumbnailAd.setXMargin(100)
         FreestarThumbnailAd.setYMargin(500)
@@ -503,4 +504,17 @@ All of this and more, such as <i>Preroll Ads</i> can be seen in the sample <a hr
         
 </pre>
 
-https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/FreestarSwiftSample/FreestarSwiftSample
+#### Thumbnail Options
+
+<pre>
+
+    class ThumbnailOptions {
+
+    static let shared = ThumbnailOptions()
+
+    var isShowingThumbnail: Bool = false
+
+    private init() {}
+}
+        
+</pre>
