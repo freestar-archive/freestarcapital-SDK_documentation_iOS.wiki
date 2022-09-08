@@ -488,10 +488,18 @@ All of this and more, such as <i>Preroll Ads</i> can be seen in the sample <a hr
 
 ### Get Started
 
-## Blacklist Settings
+#### Blacklist Settings
 
 <pre>
-        import FreestarAds
+
+    func setupConfig() {
+        //FreestarThumbnailAd Configurations
+        FreestarThumbnailAd.setWhitelistBundleIdentifiers(["io.freestar.ads.FreestarSwiftSample"])
+        FreestarThumbnailAd.setBlacklistViewControllers(["BlackViewController","FullscreenAdViewControllerPush","FullscreenAdViewController"])
+        FreestarThumbnailAd.setGravity(FreestarThumbnailAdGravity.TopLeft)
+        FreestarThumbnailAd.setXMargin(100)
+        FreestarThumbnailAd.setYMargin(500)
+    }
         
 </pre>
 
