@@ -486,4 +486,13 @@ All of this and more, such as <i>Preroll Ads</i> can be seen in the sample <a hr
 All of this and more, such as <i>Preroll Ads</i> can be seen in the sample <a href="https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/FreestarSwiftSample/FreestarSwiftSample">FreestarSwiftSample</a>:
 </b>
 
+### Get Started
+
+## Blacklist Settings
+
+<pre>
+        import FreestarAds
+        
+</pre>
+
 https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/FreestarSwiftSample/FreestarSwiftSample
