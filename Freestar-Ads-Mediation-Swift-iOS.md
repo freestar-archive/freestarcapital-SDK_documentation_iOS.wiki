@@ -518,18 +518,20 @@ FreestarThumbnailAd.setBlacklistViewControllers(["BlackViewController","Fullscre
 Implemented On
 
 </pre>
+```
 func showThumbnailAd() {
         thumbnailOptions.isShowingThumbnail = true
         thumbnailAd?.show()
     }
-</pre>  
+``` 
 func onThumbnailClosed(_ ad: FreestarThumbnailAd) {
         self.thumbnailAdReady = false
         thumbnailOptions.isShowingThumbnail = false
     }
-</pre>
+```
 func onThumbnailDismissed(_ ad: FreestarThumbnailAd) {
         self.thumbnailAdReady = false
         thumbnailOptions.isShowingThumbnail = false
-    }    
+    } 
+```   
 </pre>
