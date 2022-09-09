@@ -483,7 +483,6 @@ All of this and more, such as <i>Preroll Ads</i> can be seen in the sample <a hr
 
 <h2>Thumbnail Settings</h2>
 <b>
-All of this and more, such as <i>Preroll Ads</i> can be seen in the sample <a href="https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/FreestarSwiftSample/FreestarSwiftSample">FreestarSwiftSample</a>:
 </b>
 
 ### Get Started
@@ -505,7 +504,7 @@ FreestarThumbnailAd.setBlacklistViewControllers(["BlackViewController","Fullscre
 #### Thumbnail Options
 
 <pre>
-    class ThumbnailOptions {
+class ThumbnailOptions {
 
     static let shared = ThumbnailOptions()
 
@@ -515,23 +514,37 @@ FreestarThumbnailAd.setBlacklistViewControllers(["BlackViewController","Fullscre
 }
 </pre>
 
-Implemented On
+Implemented on `ThumbnailAdViewController`
 
-</pre>
-```
-func showThumbnailAd() {
+<pre>
+    func showThumbnailAd() {
         thumbnailOptions.isShowingThumbnail = true
         thumbnailAd?.show()
     }
- 
-func onThumbnailClosed(_ ad: FreestarThumbnailAd) {
+
+    func onThumbnailClosed(_ ad: FreestarThumbnailAd) {
         self.thumbnailAdReady = false
         thumbnailOptions.isShowingThumbnail = false
     }
 
-func onThumbnailDismissed(_ ad: FreestarThumbnailAd) {
+    func onThumbnailDismissed(_ ad: FreestarThumbnailAd) {
         self.thumbnailAdReady = false
         thumbnailOptions.isShowingThumbnail = false
-    } 
-```   
+    }   
+</pre>
+Implemented on `FullscreenAdViewController`
+<pre>
+extension FullscreenAdViewController : FreestarInterstitialDelegate {
+    func loadInterstitialAd() {
+        if thumbnailOptions.isShowingThumbnail == true {
+            debugPrint("isShowingThumbnail TRUE")
+            return
+        }
+
+extension FullscreenAdViewController : FreestarRewardedDelegate {
+    func loadRewardedAd() {
+        if thumbnailOptions.isShowingThumbnail == true {
+            debugPrint("isShowingThumbnail TRUE")
+            return
+        }
 </pre>
