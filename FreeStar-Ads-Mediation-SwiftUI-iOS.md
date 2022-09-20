@@ -50,4 +50,4 @@ Adding a new SPM package to your project is an easy 4-step process for each adap
 
 5.  Repeat steps (#1-4) for each SPM partner package your account manager has approved for integration.
 
-<h3>[Continue Integration Steps Here](https://github.com/freestarcapital/SDK_documentation_iOS/wiki/Freestar-Ads-Mediation-Swift-iOS#infoplist)</h3>
+<h4>[Continue Integration Steps Here](https://github.com/freestarcapital/SDK_documentation_iOS/wiki/Freestar-Ads-Mediation-Swift-iOS#infoplist)</h4>
