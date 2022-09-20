@@ -19,6 +19,7 @@ Freestar provides an effective ad mediation solution. The Freestar mediation met
 
 <h2>Project Setup</h2>
 <h3>SPM Repositories</h2>
+
 | Partner  | SPM URL |
 | ------------- | ------------- |
 | Admob  | https://gitlab.com/freestar/spm-freestarads-admob.git  |
