@@ -1,1 +1,20 @@
- 
+## Overview
+<a href="https://github.com/freestarcapital/SDK_documentation_iOS/wiki/Change-Log-SPM">SPM Change Log</a>
+
+Freestar provides an effective ad mediation solution. The Freestar mediation method is universal auction, not the traditional waterfall. Universal auction is more sophisticated than waterfall and provides, by far, the best eCPM. This document describes how to integrate the Freestar SDK into your SwiftUI iOS app quickly and easily. This repo is a fully integrated Swift iOS sample app. Feel free to clone it, install the appropriate Swift Package Manager (SPM) dependencies, open with Xcode and run it on a device.
+
+<blockquote>
+  Note: You can remotely toggle on/off any of the following ad providers as you see fit using our web dashboard.  
+  <i>All</i> applicable providers are enabled by default.
+</blockquote>
+
+<table>
+  <tr><td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
+  <tr>  <td>Admob</td> <td>9.2.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
+  <tr>  <td>Google Ads Manager</td> <td>9.2.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
+  <tr>  <td>Nimbus</td> <td>1.10.5</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>TAM (Amazon Publisher Services)</td> <td>4.4.3.3</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Prebid</td> <td>2.0.0.4</td>  <td>Banner 300x250, Banner 320x50</td> </tr>
+</table>
+
+<h2>Project Setup</h2>
