@@ -27,3 +27,18 @@ Freestar provides an effective ad mediation solution. The Freestar mediation met
 | Prebid  | https://gitlab.com/freestar/spm-freestarads-prebid.git  |
 | TAM  | https://gitlab.com/freestar/spm-freestarads-tam.git  |
 | Nimbus  | https://gitlab.com/freestar/spm-freestarads-nimbus.git  |
+
+<h3>Using Xcode to add partner SPM packages</h2>
+Adding a new SPM package to your project is an easy 4-step process.  Please see below:
+
+1. Xcode --> File --> Add Packages
+![Add Packages](https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/images/add_package.png)
+
+2. Searching sources
+![Searching sources](https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/images/searching_sources.png)
+
+3. Confirm Add Package
+![Confirm](https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/images/confirm.png)
+
+4. Done
+![Done](https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/images/done.png)
