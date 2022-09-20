@@ -2,7 +2,7 @@
 Generally, SDK and partner adapter updates will arrive via Cocoapods before SPM.  Because we do distribute our SDK using both methods (Cocoapods and SPM), it is useful to have a matrix that maps Cocoapods versions to SPM versions.
 
 | Date Released | Partner  | SPM version | Cocoapods version| 
-| ------------- | ------------- | ------------ |
+| ------------- | ------------- | ------------- | ------------ |
 | 9.20.2022 | Core | 5.14.0 | 5.14.0 |
 | 9.20.2022 | Admob  | 9.2.0  | 9.2.0.3 |
 | 9.20.2022 | GAM  | 9.2.0  | 9.2.0.3 |
