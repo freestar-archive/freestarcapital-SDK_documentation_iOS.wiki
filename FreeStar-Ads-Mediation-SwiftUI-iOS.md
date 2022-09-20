@@ -1,7 +1,7 @@
 ## Overview
 <a href="https://github.com/freestarcapital/SDK_documentation_iOS/wiki/SPM-Change-Log-and-Version-Matrix">SPM Change Log and Version Matrix</a>
 
-Freestar provides an effective ad mediation solution. The Freestar mediation method is universal auction, not the traditional waterfall. Universal auction is more sophisticated than waterfall and provides, by far, the best eCPM. This document describes how to integrate the Freestar SDK into your SwiftUI iOS app quickly and easily. This repo is a fully integrated Swift iOS sample app. Feel free to clone it, install the appropriate Swift Package Manager (SPM) dependencies, open with Xcode and run it on a device.
+Freestar provides an effective ad mediation solution. The Freestar mediation method is universal auction, not the traditional waterfall. Universal auction is more sophisticated than waterfall and provides, by far, the best eCPM. This document describes how to integrate the Freestar SDK into your SwiftUI iOS app quickly and easily. This repo is a fully integrated SwiftUI iOS sample app. Feel free to clone it, install the appropriate Swift Package Manager (SPM) dependencies, open with Xcode and run it on a device.
 
 <blockquote>
   Note: You can remotely toggle on/off any of the following ad providers as you see fit using our web dashboard.  
