@@ -29,6 +29,7 @@ Freestar provides an effective ad mediation solution. The Freestar mediation met
 | Nimbus  | https://gitlab.com/freestar/spm-freestarads-nimbus.git  |
 
 <h3>Using Xcode to add partner SPM packages</h2>
+
 Adding a new SPM package to your project is an easy 4-step process.  Please see below:
 
 1. Xcode --> File --> Add Packages
