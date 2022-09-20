@@ -33,13 +33,17 @@ Freestar provides an effective ad mediation solution. The Freestar mediation met
 Adding a new SPM package to your project is an easy 4-step process.  Please see below:
 
 1. Xcode --> File --> Add Packages
+
 ![Add Packages](https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/images/add_package.png)
 
 2. Searching sources
+
 ![Searching sources](https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/images/searching_sources.png)
 
 3. Confirm Add Package
+
 ![Confirm](https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/images/confirm.png)
 
 4. Done
+
 ![Done](https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/images/done.png)
