@@ -34,16 +34,16 @@ Adding a new SPM package to your project is an easy 4-step process.  Please see 
 
 1. Xcode --> File --> Add Packages
 
-![Add Packages](https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/images/add_package.png)
+![Add Packages](https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/images/swiftui/add_package.png)
 
 2. Searching sources
 
-![Searching sources](https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/images/searching_sources.png)
+![Searching sources](https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/images/swiftui/searching_sources.png)
 
 3. Confirm Add Package
 
-![Confirm](https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/images/confirm.png)
+![Confirm](https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/images/swiftui/confirm.png)
 
 4. Done
 
-![Done](https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/images/done.png)
+![Done](https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/images/swiftui/done.png)
