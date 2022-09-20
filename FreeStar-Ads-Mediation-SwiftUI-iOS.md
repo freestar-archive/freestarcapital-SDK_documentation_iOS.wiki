@@ -14,7 +14,15 @@ Freestar provides an effective ad mediation solution. The Freestar mediation met
   <tr>  <td>Google Ads Manager</td> <td>9.2.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
   <tr>  <td>Nimbus</td> <td>1.10.5</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>TAM (Amazon Publisher Services)</td> <td>4.4.3.3</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>Prebid</td> <td>2.0.0.4</td>  <td>Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Prebid</td> <td>2.0.0.6</td>  <td>Banner 300x250, Banner 320x50</td> </tr>
 </table>
 
 <h2>Project Setup</h2>
+<h3>SPM Repositories</h2>
+| Partner  | SPM URL |
+| ------------- | ------------- |
+| Admob  | https://gitlab.com/freestar/spm-freestarads-admob.git  |
+| GAM  | https://gitlab.com/freestar/spm-freestarads-gam.git  |
+| Prebid  | https://gitlab.com/freestar/spm-freestarads-prebid.git  |
+| TAM  | https://gitlab.com/freestar/spm-freestarads-tam.git  |
+| Nimbus  | https://gitlab.com/freestar/spm-freestarads-nimbus.git  |
