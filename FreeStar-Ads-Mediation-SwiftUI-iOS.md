@@ -10,10 +10,10 @@ Freestar provides an effective ad mediation solution. The Freestar mediation met
 
 <table>
   <tr><td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
-  <tr>  <td>Admob</td> <td>9.2.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
-  <tr>  <td>Google Ads Manager</td> <td>9.2.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
+  <tr>  <td>Admob</td> <td>9.2.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Google Ads Manager</td> <td>9.2.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Nimbus</td> <td>1.10.5</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>TAM (Amazon Publisher Services)</td> <td>4.4.3.3</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>TAM (Amazon Publisher Services)</td> <td>4.4.3.3</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Prebid</td> <td>2.0.0.6</td>  <td>Banner 300x250, Banner 320x50</td> </tr>
 </table>
 
@@ -22,6 +22,7 @@ Freestar provides an effective ad mediation solution. The Freestar mediation met
 
 | Partner  | SPM URL |
 | ------------- | ------------- |
+| Core  | https://gitlab.com/freestar/spm-freestarads-core  |
 | Admob  | https://gitlab.com/freestar/spm-freestarads-admob.git  |
 | GAM  | https://gitlab.com/freestar/spm-freestarads-gam.git  |
 | Prebid  | https://gitlab.com/freestar/spm-freestarads-prebid.git  |
