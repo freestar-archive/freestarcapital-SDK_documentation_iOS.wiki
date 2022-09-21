@@ -40,6 +40,7 @@ Adding a new SPM package to your project is an easy 4-step process for each adap
 ![Add Packages](https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/images/swiftui/add_package.png)
 
 2. Searching sources
+<br>
 Note: It is recommended to use the dependency rule --> up-to-next Major to ensure you always get the latest stable release.
 
 ![Searching sources](https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/images/swiftui/searching_sources.png)
