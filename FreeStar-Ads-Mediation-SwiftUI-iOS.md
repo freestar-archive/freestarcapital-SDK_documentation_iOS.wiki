@@ -41,7 +41,7 @@ Adding a new SPM package to your project is an easy 4-step process for each adap
 
 2. Searching sources
 <br>
-Note: It is recommended to use the dependency rule --> _Up to Next Major Release_ to ensure you always get the latest stable release.
+Note: It is recommended to use the dependency rule --> __Up to Next Major Release__ to ensure you always get the latest stable release.
 
 ![Searching sources](https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/images/swiftui/searching_sources.png)
 
