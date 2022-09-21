@@ -73,26 +73,6 @@ Some ad networks require adding special parameters in the app's `Info.plist` fil
 <string>{YOUR_ADMOB_KEY}</string>
 ```
 
-##### AppLovin
-
-```
-<key>AppLovinSdkKey</key>
-<string>{YOUR_APPLOVIN_KEY}</string>
-```
-
-##### AdColony
-
-```
-<key>NSCalendarsUsageDescription</key>
-<string>Adding events</string>
-<key>NSPhotoLibraryUsageDescription</key>
-<string>Taking selfies</string>
-<key>NSCameraUsageDescription</key>
-<string>Taking selfies</string>
-<key>NSMotionUsageDescription </key>
-<string>Interactive ad controls</string>
-```
-
 In the above entry, you should change the reasons to be appropriate for your app.
 
 ##### Logging
@@ -388,64 +368,6 @@ func freestarRewardedClosed(_ ad: FreestarRewardedAd) {}
 ❗⚠ Please assume that ads will expire in about 1 hour after the loaded callback.  Meaning, you may <i>cache</i> an ad
   in your app or game, but must be displayed with the allotted hour.
 </blockquote>
-
-## Native Ad
-
-### Medium and Small Native ADs
-![ad images](https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/images/native-ad-ipad.png)
-
-Freestar supports the Native Ad unit.  Native ads are well suited for content-based or feed-based apps because developers can actually customize the ad layout to better match their user experience.
-
-### Get Started
-<pre>
-        import FreestarAds
-        ...
-
-        self.nativeAd = FreestarNativeAd(delegate: self, andSize: .medium) //or .small
-        self.nativeAd.loadPlacement(nil);
-        //Note: you may pass in a "placement" parameter in loadPlacement but it requires prior remote staff setup
-        
-</pre>
-
-Assuming you implemented the `FreestarNativeAdDelegate` protocol: 
-
-```
-func freestarNativeClosed(_ ad: FreestarNativeAd)
-func freestarNativeFailed(_ ad: FreestarNativeAd, because reason: FreestarNoAdReason)
-func freestarNativeLoaded(_ ad: FreestarNativeAd)
-func freestarNativeShown(_ ad: FreestarNativeAd)
-func freestarNativeClicked(_ ad: FreestarNativeAd)
-```
-
-and set the delegate object on `nativeAd`, when the native ad is ready, the `freestarNativeLoaded` callback will occur.
-
-<pre>
-func freestarNativeLoaded(_ ad: FreestarNativeAd) {
-    self.nativeAd.center = self.view.center //choose the position of your ad within your app view 
-    self.view.addSubview(self.nativeAd)
-}
-</pre>
-
-### Another Way
-
-Another way to display native ads is to put `FreestarNativeAd` directly into your Interface Builder layout by placing a view where you want and assigning its class to be `FreestarNativeAd`.
-
-<b>NOTE: If you choose this route, then you do not need any code in Objective-C or Swift since the ad
-will automatically be fetched and displayed.</b>  Also, if you need to set targeting parameters in the 
-AdRequest, then please use the programmatic approach (above) and do not put the native ad in the layout. However, to receive the delegate callbacks listed above, you will need to assign the delegate object to the ad from the XIB once it is loaded.
-
-### Native Templates
-
-Freestar supports two native ad templates: **small and medium**
-
-By default, you are not required to modify the native ad templates.  However, if you want to modify, keep reading...
-
-### Modify Small and/or Medium Templates
-
-If you wish to modify the templates, <a href="https://github.com/freestarcapital/SDK_documentation_iOS/tree/master/Native-Ads-Templates">get a copy here</a>.
-
-Get the `Freestar-Native-Medium-Custom.xib` and `Freestar-Native-Small-Custom.xib` files and add them to your App bundle with Xcode. You may edit them with Interface Builder to better meet your needs. However, when you modify either of the `.xib` files,
-_please do not remove any elements, rename any `IBOutlets`, or change the tag property on any element in the hierarchy._ To drop back to using the default Freestar templates, simply remove the custom files from your app bundle.
 
 ## App Open Ad
 
