@@ -34,18 +34,19 @@ Then edit the <a href="https://github.com/freestarcapital/SDK_documentation_iOS/
 2. You need to specify the partners for which you want to run ads via Freestar mediation. Append them to the React-generated Podfile:
 
 ```
+  pod 'FreestarAds-Ogury', '~> 2.1.0.3' 
   pod 'FreestarAds-AdColony', '~> 5.2.0'
   pod 'FreestarAds-AppLovin', '~> 11.0.0.1'
   pod 'FreestarAds-Googleadmob', '~> 9.2.0.2'
   pod 'FreestarAds-Tapjoy', '~> 12.8.0.1'
   pod 'FreestarAds-Unity', '~> 6.1.0'
   pod 'FreestarAds-Vungle', '~> 6.10.6.1'
-  pod 'FreestarAds-Google', '~> 5.1.0'
   pod 'FreestarAds-Criteo', '~> 4.3.1.1'
   pod 'FreestarAds-GAM', '~> 9.2.0.2'
   pod 'FreestarAds-Nimbus', '~> 3.6.0'
-  pod 'FreestarAds-TAM', '~> 4.4.3.2'
+
 ```
+NOTE: The FreestarAds Core version is '5.15.0' from plugin dependency https://github.com/freestarcapital/freestar-plugin-react-native/blob/349c62a98e717e47485fbe2ce46eb18bde520d81/freestar-plugin-react-native.podspec#L18
 
 Rerun `pod install` in the `ios` directory of the ReactNative project. Then open the generated `.xcworkspace` project with Xcode.
 
