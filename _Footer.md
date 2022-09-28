@@ -118,3 +118,26 @@ If Yahoo is being added as a demand partner in your Podfile, then it is required
 
 # GAM and Googleadmob OB adapters
 If you would like to make usage of Google Open Bidding (OB) adapters for FreestarAds, please contact your account manager (AM) for further instructions.  We do not advise including OB adapters into your project without first consulting with your AM.
+
+# Static Linking for Cocoapods
+When using cocoapods integration for your project, it is important to keep in mind, our SDK depends on the usage of dynamic libraries, so putting the <i>use_frameworks!</i> config in your Podfile is an SDK requirement:
+
+Podfile:
+```
+use_frameworks!
+```
+However, there might be certain situation(s) where static linkage is required for certain dependencies.  If that is the case, then follow these steps:
+
+1. add <i>use_frameworks! :linkage => :static</i> to your Podfile.
+2. install [cocoapods-pod-linkage](https://github.com/microsoft/cocoapods-pod-linkage) plugin
+3. if you are using TAM adapter, add this line <i>pod "FMDB", :linkage => :dynamic</i> to your Podfile:
+```
+use_frameworks! :linkage => :static
+
+pod "FreestarAds-TAM"
+pod "FMDB", :linkage => :dynamic
+...
+```
+
+
+
