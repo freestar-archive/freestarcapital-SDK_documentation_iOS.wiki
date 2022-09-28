@@ -34,28 +34,29 @@ Then edit the <a href="https://github.com/freestarcapital/SDK_documentation_iOS/
 2. You need to specify the partners for which you want to run ads via Freestar mediation. Append them to the React-generated Podfile:
 
 ```
- # M1 compatible
-  pod "FreestarAds-AdColony", "~> 4.7.2.1"
-  pod "FreestarAds-Tapjoy", "~> 12.8.0.1"
-  pod "FreestarAds-Criteo", "~> 4.3.1.1"
-  pod "FreestarAds-AppLovin", "~> 11.0.0.1"
-  pod "FreestarAds-AppLovinMax", "~> 11.0"
-  pod "FreestarAds-TAM", "~> 4.4.3"
-  pod "FreestarAds-Hyprmx", "~> 6.0.0.3"
-  pod "FreestarAds-Yahoo", "~> 1.14.2.2"
-  pod "FreestarAds-Ogury", "~> 2.1.0.3"
-  pod 'FreestarAds-Googleadmob', '~> 9.2.0.2'
-  pod 'FreestarAds-Googleadmob/Facebook', '~> 9.2'
-  pod 'FreestarAds-GAM', '~> 9.2.0.2'
-  pod 'FreestarAds-GAM/Facebook', '~> 9.2'
-  pod "FreestarAds-Unity", "~> 4.1"
-  pod "FreestarAds-Prebid", "~> 2.0.0.4"
-  
-  # Not M1 compatible pods
-  pod "FreestarAds-Vungle", "~> 6.10"
-  pod "FreestarAds-Nimbus", "~> 1.10"
-  pod "FreestarAds-Google", "~> 3.13"
-  pod "FreestarAds-Pangle", "~> 3.7"
+# M1 compatible
+pod "FreestarAds-AdColony", "~> 4.7.2.1"
+pod "FreestarAds-Tapjoy", "~> 12.8.0.1"
+pod "FreestarAds-Criteo", "~> 4.3.1.1"
+pod "FreestarAds-AppLovin", "~> 11.0.0.1"
+pod "FreestarAds-AppLovinMax", "~> 11.0.0.2"
+pod "FreestarAds-Hyprmx", "~> 6.0.0.3"
+pod "FreestarAds-Yahoo", "~> 1.14.2.2"
+pod "FreestarAds-Ogury", "~> 2.1.0.3"
+pod 'FreestarAds-Googleadmob', '~> 9.2.0.3'
+pod 'FreestarAds-Googleadmob/Facebook', '~> 9.2.0.3'
+pod 'FreestarAds-GAM', '~> 9.2.0.3'
+pod 'FreestarAds-GAM/Facebook', '~> 9.2.0.3'
+pod "FreestarAds-Unity", "~> 4.1.0.4"
+pod "FreestarAds-Prebid", "~> 2.0.0.4"
+# TAM not Working  with ReactNative
+# pod "FreestarAds-TAM", "~> 4.4.3.3"
+
+# Not M1 compatible pods
+pod "FreestarAds-Vungle", "~> 6.10.6.1"
+pod "FreestarAds-Nimbus", "~> 1.10.5.1"
+pod "FreestarAds-Google", "~> 3.13.0.1"
+pod "FreestarAds-Pangle", "~> 3.7.0.1"
 
 ```
 NOTE: The FreestarAds Core version is '5.17.0'. 
