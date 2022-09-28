@@ -58,8 +58,7 @@ Then edit the <a href="https://github.com/freestarcapital/SDK_documentation_iOS/
   pod "FreestarAds-Pangle", "~> 3.7"
 
 ```
-NOTE: The FreestarAds Core version is '5.15.0' from plugin dependency https://github.com/freestarcapital/freestar-plugin-react-native/blob/349c62a98e717e47485fbe2ce46eb18bde520d81/freestar-plugin-react-native.podspec#L18
-
+NOTE: The FreestarAds Core version is '5.17.0'. 
 Rerun `pod install` in the `ios` directory of the ReactNative project. Then open the generated `.xcworkspace` project with Xcode.
 
 <h3>Info.plist</h3>
