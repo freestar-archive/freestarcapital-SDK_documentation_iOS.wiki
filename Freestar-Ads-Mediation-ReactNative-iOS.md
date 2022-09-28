@@ -35,7 +35,7 @@ Then edit the <a href="https://github.com/freestarcapital/SDK_documentation_iOS/
 
 ```
  # M1 compatible
-  pod "FreestarAds-AdColony", "~> 5.2.0"
+  pod "FreestarAds-AdColony", "~> 4.7.2.1"
   pod "FreestarAds-Tapjoy", "~> 12.8.0.1"
   pod "FreestarAds-Criteo", "~> 4.3.1.1"
   pod "FreestarAds-AppLovin", "~> 11.0.0.1"
