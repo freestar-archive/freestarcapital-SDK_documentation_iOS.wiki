@@ -433,6 +433,49 @@ And then add them to the app at the appropriate location:
 
 Just like with banners, the `nativeLoaded` and `nativeFailed` should be functions implemented by you to handle the corresponding events, and the `requestOptions` parameter is required. If your app has no additional parameters to pass in, add `requestOptions={{}}` to the native ad element.
 
+## Thumbnail Ad
+
+Freestar supports Thumbnail Ads.  These are small, floating box ads that overlay your application content.  They are _not_ part of your layout design, but you can choose their initial screen location when they first appear.  Users can drag them around and can close them via an 'X' button, similar to YouTube 'mini-player' mode.
+
+### Load Thumbnail Ad:
+
+<pre>
+    FreestarReactBridge.loadThumbnailAd(state.placementID);
+</pre>
+
+### Display Thumbnail Ad:
+
+Subscribe to the Thumbnail Ad callbacks:
+
+<pre>
+FreestarReactBridge.subscribeToThumbnailAdCallbacks((eventName) => {
+    if(eventName === "onThumbnailAdLoaded") {
+      state.thumbnailReady = true;
+         /*
+            'bottomLeft' or 'bottomRight' or 'topLeft' or 'topRight' are possible initial screen
+             location values of the Thumbnail Ad.
+         */
+         FreestarReactBridge.showThumbnailAd(state.placementID, "TopRight", 0, 0);
+
+    } else if (eventName === "onThumbnailAdClicked") {
+
+    } else if (eventName === "onThumbnailAdShown") {
+      state.isShowingThumbnail = true;
+    } else if (eventName === "onThumbnailAdFailed") {
+      Alert.alert('Thumbnail Ad not available');
+      state.thumbnailReady = false;
+      state.isShowingThumbnail = false;
+      setCanShowThumbnail(enableShowThumbnail());
+    } else if (eventName === "onThumbnailAdDismissed") {
+      state.isShowingThumbnail = false;
+      state.thumbnailReady = false;
+      setCanShowThumbnail(enableShowThumbnail());
+    } else {
+       console.log("unknown Thumbnail event");
+    }
+});
+</pre>
+
 <h2>Sample Project</h2>
 <b>
 All of this and more, can be seen in the sample <a href="https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/FreestarReactNativeSample">FreestarReactNativeSample</a>:
