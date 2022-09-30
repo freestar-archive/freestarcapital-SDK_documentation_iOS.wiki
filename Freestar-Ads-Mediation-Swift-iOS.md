@@ -476,6 +476,90 @@ To enable App Open Ad(s), please add this code after SDK initialization and UI w
 
 ```Freestar.requestAppOpenAds(withPlacement: "interstitial_p1", waitScreen: true) { placement, event, error in }```
 
+## Thumbnail Ad
+
+Freestar supports Thumbnail Ads.  These are small, floating box ads that overlay your application content.  They are _not_ part of your layout design, but you can choose their initial screen location when they first appear.  Users can drag them around and can close them via an 'X' button, similar to YouTube 'mini-player' mode.
+
+FreeStar supports <strong>180x180</strong> thumbnail ad format and allows you to
+control the refresh intervals remotely.
+
+```
+    - (BOOL)supportsThumbnail:(FreestarThumbnailAdSize)adSize {
+    self.freestarAdSize = adSize;
+    switch(adSize){
+        case FreestarThumbnail180x180:
+            self.requestedSize = CGSizeMake(180, 180);
+            return YES;
+        default:
+            return NO;
+    }                                  
+```
+
+When the `thumbnail ad` is ready, the <strong>onThumbnailLoaded()</strong> callback will occur.
+
+```
+func onThumbnailLoaded(_ ad: FreestarThumbnailAd) {
+    self.thumbnailAdReady = true
+}
+```
+### Load Thumbnail Ad:
+
+<pre>
+        #import "OguryThumbnailMediator.h"
+        #import "UIKit/UIKit.h"
+        #import "OguryChoiceManager/OguryChoiceManager.h"
+        #import "OguryAds/OguryAds.h"
+
+        ...
+
+        @property (nonatomic, strong) OguryThumbnailAd *thumbnail;
+        @property CGSize requestedSize;
+        @property(nonatomic, assign) FreestarThumbnailAdGravity freestarAdGravity;
+        @property(nonatomic, assign) FreestarThumbnailAdSize freestarAdSize;
+</pre>
+
+### Display Thumbnail Ad:
+
+In your listener implementation:
+
+<pre>
+    func setupConfig() {
+        FreestarThumbnailAd.setWhitelistBundleIdentifiers(["io.freestar.ads.FreestarSwiftSample"])      
+        FreestarThumbnailAd.setBlacklistViewControllers(["BlackViewController",
+                                                         "FullscreenAdViewControllerPush","FullscreenAdViewController"])
+        FreestarThumbnailAd.setGravity(FreestarThumbnailAdGravity.TopLeft)
+        FreestarThumbnailAd.setXMargin(100)
+        FreestarThumbnailAd.setYMargin(500)
+    }
+</pre>
+
+The `thumbnailOptions.isShowingThumbnail` flag will avoid to load InterstitialAd and RewardedAd if the ThumbnailAd is show
+
+<pre>
+extension FullscreenAdViewControllerPush : FreestarInterstitialDelegate {
+    func loadInterstitialAd() {
+        if thumbnailOptions.isShowingThumbnail == true {
+            debugPrint("isShowingThumbnail TRUE")
+            return
+        }
+        ...
+    }
+    ...
+}
+
+extension FullscreenAdViewControllerPush : FreestarRewardedDelegate {
+    func loadRewardedAd() {
+        if thumbnailOptions.isShowingThumbnail == true {
+            debugPrint("isShowingThumbnail TRUE")
+            return
+        } 
+        ... 
+    }
+    ...
+}     
+</pre>
+
+
 <h2>Sample Project</h2>
 <b>
 All of this and more, such as <i>Preroll Ads</i> can be seen in the sample <a href="https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/FreestarSwiftSample/FreestarSwiftSample">FreestarSwiftSample</a>:
