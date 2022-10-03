@@ -49,8 +49,7 @@ pod 'FreestarAds-GAM', '~> 9.2.0.3'
 pod 'FreestarAds-GAM/Facebook', '~> 9.2.0.3'
 pod "FreestarAds-Unity", "~> 4.1.0.4"
 pod "FreestarAds-Prebid", "~> 2.0.0.4"
-# TAM not Working  with ReactNative
-# pod "FreestarAds-TAM", "~> 4.4.3.3"
+pod "FreestarAds-TAM", "~> 4.4.3.3"
 
 # Not M1 compatible pods
 pod "FreestarAds-Vungle", "~> 6.10.6.1"
