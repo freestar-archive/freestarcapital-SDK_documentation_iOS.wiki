@@ -1,4 +1,8 @@
 ## Changelog
+##### 2022-10-4
+Hyprmx Adapter update
+1. `FreestarAds-Hyprmx` (6.0.3.4)
+
 ##### 2022-8-24
 Prebid App Store Id update
 1. Core SDK (`FreestarAds` pod) version 5.14
