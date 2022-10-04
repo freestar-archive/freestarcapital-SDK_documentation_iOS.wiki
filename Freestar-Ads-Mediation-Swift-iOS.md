@@ -56,7 +56,7 @@ pod "FreestarAds-Tapjoy", "~> 12.8.0.1"
 pod "FreestarAds-Criteo", "~> 4.3.1.1"
 pod "FreestarAds-AppLovin", "~> 11.0.0.1"
 pod "FreestarAds-AppLovinMax", "~> 11.0.0.2"
-pod "FreestarAds-Hyprmx", "~> 6.0.0.3"
+pod "FreestarAds-Hyprmx", "~> 6.0.3.4"
 pod "FreestarAds-Yahoo", "~> 1.14.2.2"
 pod "FreestarAds-Ogury", "~> 2.1.0.3"
 pod 'FreestarAds-Googleadmob', '~> 9.2.0.3'
