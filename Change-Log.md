@@ -1,6 +1,6 @@
 ## Changelog
 ##### 2022-10-4
-Hyprmx Adapter update
+Hyprmx Adapter update for iOS 16
 1. `FreestarAds-Hyprmx` (6.0.3.4)
 
 ##### 2022-8-24
