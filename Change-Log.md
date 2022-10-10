@@ -1,4 +1,8 @@
 ## Changelog
+##### 2022-10-10
+Prebid Adapter update to resolve calendar permissions issue during App Store submission.
+1. `FreestarAds-Prebid` (2.0.3.5)
+
 ##### 2022-10-4
 Hyprmx Adapter update for iOS 16
 1. `FreestarAds-Hyprmx` (6.0.3.4)
