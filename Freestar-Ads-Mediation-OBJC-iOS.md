@@ -31,7 +31,7 @@ The current version of the Freestar SDK is 5.17.0.
   <tr>  <td>Hyprmx</td> <td>6.0.3.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Yahoo</td> <td>1.14.2.2</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50, Native</td> </tr>
   <tr>  <td>Ogury</td> <td>2.1.0.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>Prebid</td> <td>2.0.0.4</td>  <td>Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Prebid</td> <td>2.0.3.5</td>  <td>Banner 300x250, Banner 320x50</td> </tr>
 </table>
 
 <h2>Project Setup</h2>
@@ -64,7 +64,7 @@ target 'FreestarOBJCSample' do # app name
  pod 'FreestarAds-GAM', '~> 9.2.0.3'
  pod 'FreestarAds-GAM/Facebook', '~> 9.2.0.3'
  pod "FreestarAds-Unity", "~> 4.1.0.4"
- pod "FreestarAds-Prebid", "~> 2.0.0.4"
+ pod "FreestarAds-Prebid", "~> 2.0.3.5"
  pod "FreestarAds-TAM", "~> 4.4.3.3" 
 
 # Not M1 compatible pods
