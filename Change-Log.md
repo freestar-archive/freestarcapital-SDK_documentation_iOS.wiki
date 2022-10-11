@@ -2,8 +2,8 @@
 ##### 2022-10-11
 Update GMA SDK dependency to latest (9.11.0).
 1. `FreestarAds-GAM` (9.11.0.4)
-1. `FreestarAds-Googleadmob` (9.11.0.4)
-1. `FreestarAds-Prebid` (2.0.3.6)
+2. `FreestarAds-Googleadmob` (9.11.0.4)
+3. `FreestarAds-Prebid` (2.0.3.6)
 
 ##### 2022-10-10
 Prebid Adapter update to resolve calendar permissions issue during App Store submission.
