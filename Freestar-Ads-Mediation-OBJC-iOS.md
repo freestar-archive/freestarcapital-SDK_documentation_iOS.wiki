@@ -19,8 +19,8 @@ The current version of the Freestar SDK is 5.17.0.
   <tr>  <td>AppLovin</td> <td>11.0.0.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50</td>  </tr>
   <tr>  <td>AppLovinMax</td> <td>11.0.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td>  </tr>
   <tr>  <td>Criteo</td> <td>4.3.1.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>Admob</td> <td>9.2.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
-  <tr>  <td>Google Ads Manager</td> <td>9.2.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
+  <tr>  <td>Admob</td> <td>9.11.0.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
+  <tr>  <td>Google Ads Manager</td> <td>9.11.0.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
   <tr>  <td>Tapjoy</td> <td>12.8.0.1</td>  <td>Fullscreen Rewarded</td> </tr>
   <tr>  <td>Unity Ads</td> <td>4.1.0.4</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
   <tr>  <td>Vungle</td> <td>6.10.6</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
@@ -31,7 +31,7 @@ The current version of the Freestar SDK is 5.17.0.
   <tr>  <td>Hyprmx</td> <td>6.0.3.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Yahoo</td> <td>1.14.2.2</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50, Native</td> </tr>
   <tr>  <td>Ogury</td> <td>2.1.0.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>Prebid</td> <td>2.0.3.5</td>  <td>Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Prebid</td> <td>2.0.3.6</td>  <td>Banner 300x250, Banner 320x50</td> </tr>
 </table>
 
 <h2>Project Setup</h2>
@@ -59,12 +59,12 @@ target 'FreestarOBJCSample' do # app name
  pod "FreestarAds-Hyprmx", "~> 6.0.3.4"
  pod "FreestarAds-Yahoo", "~> 1.14.2.2"
  pod "FreestarAds-Ogury", "~> 2.1.0.3"
- pod 'FreestarAds-Googleadmob', '~> 9.2.0.3'
- pod 'FreestarAds-Googleadmob/Facebook', '~> 9.2.0.3'
- pod 'FreestarAds-GAM', '~> 9.2.0.3'
- pod 'FreestarAds-GAM/Facebook', '~> 9.2.0.3'
+ pod 'FreestarAds-Googleadmob', '~> 9.11.0.4'
+ pod 'FreestarAds-Googleadmob/Facebook', '~> 9.11.0.4'
+ pod 'FreestarAds-GAM', '~> 9.11.0.4'
+ pod 'FreestarAds-GAM/Facebook', '~> 9.11.0.4'
  pod "FreestarAds-Unity", "~> 4.1.0.4"
- pod "FreestarAds-Prebid", "~> 2.0.3.5"
+ pod "FreestarAds-Prebid", "~> 2.0.3.6"
  pod "FreestarAds-TAM", "~> 4.4.3.3" 
 
 # Not M1 compatible pods
