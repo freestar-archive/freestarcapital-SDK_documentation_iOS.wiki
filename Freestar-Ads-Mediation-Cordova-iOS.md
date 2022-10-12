@@ -8,16 +8,17 @@
 <tr>  <td>AdColony</td> <td>4.7.2</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
   <tr>  <td>AppLovin</td> <td>11.0.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50</td>  </tr>
   <tr>  <td>AppLovinMax</td> <td>11.0.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td>  </tr>
-  <tr>  <td>Admob</td> <td>9.2.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
-  <tr>  <td>Google Ads Manager</td> <td>9.2.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
+  <tr>  <td>Admob</td> <td>9.2.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Criteo</td> <td>4.3.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Google Ads Manager</td> <td>9.2.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Tapjoy</td> <td>12.8.0</td>  <td>Fullscreen Rewarded</td> </tr>
   <tr>  <td>Unity Ads</td> <td>4.1.0</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
   <tr>  <td>Vungle</td> <td>6.10.6</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
   <tr>  <td>Nimbus</td> <td>1.10.5</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>TAM (Amazon Publisher Services)</td> <td>4.4.3</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>Pangle</td> <td>3.7.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
+  <tr>  <td>Pangle</td> <td>3.7.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Hyprmx</td> <td>6.0.3</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>Yahoo</td> <td>1.14.2</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50, Native</td> </tr>
+  <tr>  <td>Yahoo</td> <td>1.14.2</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Ogury</td> <td>2.1.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Prebid</td> <td>2.0.3</td>  <td>Banner 300x250, Banner 320x50</td> </tr>
 </table>
@@ -53,6 +54,7 @@ If you do not wish to integrate every advertising partner, edit the following se
                 <pod name="FreestarAds-AdColony" spec="~> 4.7" />
                 <pod name="FreestarAds-AppLovin" spec="~> 11.0" />
                 <pod name="FreestarAds-AppLovinMax" spec="~> 11.0" />
+                <pod name="FreestarAds-Criteo" spec="~> 4.3" />  
                 <pod name="FreestarAds-GAM" spec="~> 9.2" />
                 <pod name="FreestarAds-GAM/Facebook" spec="~> 9.2" />
                 <pod name="FreestarAds-Googleadmob" spec="~> 9.2" />
