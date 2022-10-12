@@ -16,7 +16,7 @@
   <tr>  <td>Unity Ads</td> <td>4.1.0</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
   <tr>  <td>Vungle</td> <td>6.10.6</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
   <tr>  <td>Nimbus</td> <td>1.10.5</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>TAM (Amazon Publisher Services)</td> <td>4.4.3.3</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>TAM (Amazon Publisher Services)</td> <td>4.4.3</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Pangle</td> <td>3.7.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
   <tr>  <td>Hyprmx</td> <td>6.0.3</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Yahoo</td> <td>1.14.2</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50, Native</td> </tr>
