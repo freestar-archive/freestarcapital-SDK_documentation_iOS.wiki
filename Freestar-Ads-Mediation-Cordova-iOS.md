@@ -6,16 +6,20 @@
   <tr><td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
   
 <tr>  <td>AdColony</td> <td>4.7.2</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
-  <tr>  <td>AppLovin</td> <td>10.1.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td>  </tr>
-  <tr>  <td>Admob</td> <td>8.12.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
-  <tr>  <td>Google Ads Manager</td> <td>8.12.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
-  <tr>  <td>Tapjoy</td> <td>12.8.0</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
-  <tr>  <td>Unity Ads</td> <td>3.7.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50</td> </tr>
-  <tr>  <td>Vungle</td> <td>6.10.3</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
-  <tr>  <td>TAM (Amazon Publisher Services)</td> <td>4.4.3.2</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>Pangle</td> <td>3.7.0.8</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
-  <tr>  <td>Hyprmx</td> <td>6.0.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
-
+  <tr>  <td>AppLovin</td> <td>11.0.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50</td>  </tr>
+  <tr>  <td>AppLovinMax</td> <td>11.0.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td>  </tr>
+  <tr>  <td>Admob</td> <td>9.2.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
+  <tr>  <td>Google Ads Manager</td> <td>9.2.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
+  <tr>  <td>Tapjoy</td> <td>12.8.0</td>  <td>Fullscreen Rewarded</td> </tr>
+  <tr>  <td>Unity Ads</td> <td>4.1.0</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
+  <tr>  <td>Vungle</td> <td>6.10.6</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
+  <tr>  <td>Nimbus</td> <td>1.10.5</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>TAM (Amazon Publisher Services)</td> <td>4.4.3.3</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Pangle</td> <td>3.7.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
+  <tr>  <td>Hyprmx</td> <td>6.0.3</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Yahoo</td> <td>1.14.2</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50, Native</td> </tr>
+  <tr>  <td>Ogury</td> <td>2.1.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Prebid</td> <td>2.0.3</td>  <td>Banner 300x250, Banner 320x50</td> </tr>
 </table>
 
 <h1>Getting Started</h1>
@@ -29,7 +33,7 @@ Start displaying Freestar Ads in your Cordova app today by following the simple 
 
 • Cordova 9 or newer
 
-• iOS SDK with Xcode for iOS 10 or higher
+• iOS SDK with Xcode for iOS 11 or higher
 
 • <a href="https://www.cocoapods.org">Cocoapods</a>
 
@@ -45,18 +49,24 @@ If you do not wish to integrate every advertising partner, edit the following se
 
 ```
 <pods use-frameworks="true">
-              <pod name="FreestarAds" spec="~> 5.3" />
-              <pod name="FreestarAds-AdColony" spec="~> 5.1" />
-              <pod name="FreestarAds-AppLovin" spec="~> 5.1" />
-              <pod name="FreestarAds-Googleadmob" spec="~> 6.1" />
-              <pod name="FreestarAds-Tapjoy" spec="~> 5.0" />
-              <pod name="FreestarAds-Unity" spec="~> 6.0" />
-              <pod name="FreestarAds-Vungle" spec="~> 5.2" />
-              <pod name="FreestarAds-GAM" spec="~> 5.1" />
-              <pod name="FreestarAds-TAM" spec="~> 4.4.3.2" />
-              <pod name="FreestarAds-Pangle" spec="~> 1.1" />
-              <pod name="FreestarAds-Hyprmx" spec="~> 1.0" />
-              <pod name="FreestarAds-Mopub" spec="~> 5.1" /> (deprecated)
+                <pod name="FreestarAds" spec="~> 5.17" />
+                <pod name="FreestarAds-AdColony" spec="~> 4.7" />
+                <pod name="FreestarAds-AppLovin" spec="~> 11.0" />
+                <pod name="FreestarAds-AppLovinMax" spec="~> 11.0" />
+                <pod name="FreestarAds-GAM" spec="~> 9.2" />
+                <pod name="FreestarAds-GAM/Facebook" spec="~> 9.2" />
+                <pod name="FreestarAds-Googleadmob" spec="~> 9.2" />
+                <pod name="FreestarAds-Googleadmob/Facebook" spec="~> 9.2" />
+                <pod name="FreestarAds-Hyprmx" spec="~> 6.0" />
+                <pod name="FreestarAds-Nimbus" spec="~> 1.10" />
+                <pod name="FreestarAds-Ogury" spec="~> 2.1" />
+                <pod name="FreestarAds-Pangle" spec="~> 3.7" />
+                <pod name="FreestarAds-Prebid" spec="~> 2.0" />
+                <pod name="FreestarAds-TAM" spec="~> 4.4" />
+                <pod name="FreestarAds-Tapjoy" spec="~> 12.8" />
+                <pod name="FreestarAds-Unity" spec="~> 4.1" />
+                <pod name="FreestarAds-Vungle" spec="~> 6.10" />
+                <pod name="FreestarAds-Yahoo" spec="~> 1.14" />
             </pods>
 ```
 
