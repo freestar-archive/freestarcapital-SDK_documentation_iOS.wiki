@@ -1,4 +1,8 @@
 ## Changelog
+##### 2022-10-26
+Added Fyber Adapter (8.1.6).
+1. `FreestarAds-Fyber2` (8.1.6.1)
+
 ##### 2022-10-11
 Update GMA SDK dependency to latest (9.11.0).
 1. `FreestarAds-GAM` (9.11.0.4)
