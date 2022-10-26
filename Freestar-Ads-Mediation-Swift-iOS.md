@@ -32,6 +32,7 @@ The current version of the Freestar SDK is 5.17.0.
   <tr>  <td>Yahoo</td> <td>1.14.2.2</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50, Native</td> </tr>
   <tr>  <td>Ogury</td> <td>2.1.0.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Prebid</td> <td>2.0.3.6</td>  <td>Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Fyber</td> <td>8.1.6.1</td>  <td>Banner 300x250, Banner 320x50</td> </tr>
 </table>
 
 <h2>Project Setup</h2>
@@ -66,6 +67,7 @@ pod 'FreestarAds-GAM/Facebook', '~> 9.11.0.4'
 pod "FreestarAds-Unity", "~> 4.1.0.4"
 pod "FreestarAds-Prebid", "~> 2.0.3.6"
 pod "FreestarAds-TAM", "~> 4.4.3.3"
+pod "FreestarAds-Fyber2", "~> 8.1.6.1"
 
 # Not M1 compatible pods
 pod "FreestarAds-Vungle", "~> 6.10.6.1"
