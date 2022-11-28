@@ -1,4 +1,8 @@
 ## Changelog
+##### 2022-11-28
+Update to Prebid adapter to fix semantic version.
+1. `FreestarAds-Prebid` (2.0.3.7)
+
 ##### 2022-10-26
 Added Fyber Adapter (8.1.6).
 1. `FreestarAds-Fyber2` (8.1.6.1)
