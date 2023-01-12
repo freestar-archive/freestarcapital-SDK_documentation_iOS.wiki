@@ -1,4 +1,8 @@
 ## Changelog
+##### 2023-01-12
+Update to Nimbus adapter for Mac silicon compatibility.
+1. `FreestarAds-Nimbus` (2.1.2.2)
+
 ##### 2022-11-28
 Update to Prebid adapter to fix semantic version.
 1. `FreestarAds-Prebid` (2.0.3.7)
