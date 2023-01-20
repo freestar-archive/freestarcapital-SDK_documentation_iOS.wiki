@@ -6,6 +6,8 @@ Generally, SDK and partner adapter updates will arrive via Cocoapods before SPM.
 
 | Date Released | Partner  | SPM version | Cocoapods version| 
 | ------------- | ------------- | ------------- | ------------ |
+| 01.19.2023 | | | |
+|  | Prebid  | 2.0.4  | 2.0.3.7 |
 | 01.18.2023 | | | |
 |  | Nimbus  | 2.1.2 | 2.1.2.2 |
 | 10.13.2022 | | | |
