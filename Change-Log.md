@@ -1,4 +1,10 @@
 ## Changelog
+##### 2023-02-06
+Update to GAM, Admob, and Prebid adapter(s) for Firebase 10 compatibility.
+1. `FreestarAds-GAM` (10.0.0.5)
+2. `FreestarAds-Googleadmob` (10.0.0.5)
+3. `FreestarAds-Prebid` (2.0.3.8)
+
 ##### 2023-01-12
 Update to Nimbus adapter for Mac silicon compatibility.
 1. `FreestarAds-Nimbus` (2.1.2.2)
