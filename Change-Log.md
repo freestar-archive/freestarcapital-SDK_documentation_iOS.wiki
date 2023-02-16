@@ -1,4 +1,12 @@
 ## Changelog
+##### 2023-02-15
+Update to Core SDK.
+1. `FreestarAds` (5.18.0)
+   - v4 migration
+   - ad quality kit
+   - dynamic auction timeout
+   - capping and pacing refinement
+
 ##### 2023-02-06
 Update to GAM, Admob, and Prebid adapter(s) for Firebase 10 compatibility.
 1. `FreestarAds-GAM` (10.0.0.5)
