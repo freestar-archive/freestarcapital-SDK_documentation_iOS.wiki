@@ -90,6 +90,7 @@ For proper functioning of Freestar SDK and all partner adapters, ensure -ObjC fl
 ```
 Build Settings -> Other linker flags -> double click . Add $(inherited) to a new line.  -ObjC should also appear, if not, please add -ObjC to a new line.
 ``` 
+![ad images](https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/images/ObjC.png)
 
 ##### Google Ad Manager
 
