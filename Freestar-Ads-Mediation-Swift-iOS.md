@@ -84,6 +84,13 @@ Once the podfile is setup, enter the Xcode project's base directory in the termi
 
 Some ad networks require adding special parameters in the app's `Info.plist` file. Below are the partner-specific `Info.plist` requirements.
 
+##### Other Linker Flags
+For proper functioning of Freestar SDK and all partner adapters, ensure -ObjC flag is present in your build settings:
+
+```
+Build Settings -> Other linker flags -> double click . Add $(inherited) to a new line.  -ObjC should also appear, if not, please add -ObjC to a new line.
+``` 
+
 ##### Google Ad Manager
 
 ```
