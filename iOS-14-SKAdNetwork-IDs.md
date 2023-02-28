@@ -814,7 +814,18 @@
             <key>SKAdNetworkIdentifier</key>
             <string>a2p9lx4jpn.skadnetwork</string>
         </dict>
-
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>w7jznl3r6g.skadnetwork</string>
+        </dict>
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>cp8zw746q7.skadnetwork</string>
+        </dict>
+        <dict>
+            <key>SKAdNetworkIdentifier</key>
+            <string>47vhws6wlr.skadnetwork</string>
+        </dict>
     </array>
 </plist>
  ```
