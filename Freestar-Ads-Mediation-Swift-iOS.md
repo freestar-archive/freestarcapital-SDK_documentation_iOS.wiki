@@ -68,10 +68,10 @@ pod "FreestarAds-Unity", "~> 4.1.0.4"
 pod "FreestarAds-Prebid", "~> 2.0.3.8"
 pod "FreestarAds-TAM", "~> 4.4.3.3"
 pod "FreestarAds-Fyber2", "~> 8.1.6.1"
+pod "FreestarAds-Nimbus", "~> 2.1.2.2"
 
 # Not M1 compatible pods
 pod "FreestarAds-Vungle", "~> 6.10.6.1"
-pod "FreestarAds-Nimbus", "~> 2.1.2.2"
 pod "FreestarAds-Google", "~> 3.13.0.1"
 pod "FreestarAds-Pangle", "~> 3.7.0.1"
 end
