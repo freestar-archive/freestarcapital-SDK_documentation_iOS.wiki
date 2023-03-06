@@ -15,6 +15,8 @@ Freestar provides an effective ad mediation solution. The Freestar mediation met
   <tr>  <td>Nimbus</td> <td>2.1.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>TAM (Amazon Publisher Services)</td> <td>4.4.3</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Prebid</td> <td>2.0.5</td>  <td>Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Fyber</td> <td>8.1.6</td>  <td>Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Unity Ads</td> <td>4.1.0</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
 </table>
 
 <h2>Project Setup</h2>
@@ -28,6 +30,8 @@ Freestar provides an effective ad mediation solution. The Freestar mediation met
 | Prebid  | https://gitlab.com/freestar/spm-freestarads-prebid.git  |
 | TAM  | https://gitlab.com/freestar/spm-freestarads-tam.git  |
 | Nimbus  | https://gitlab.com/freestar/spm-freestarads-nimbus.git  |
+| Fyber  | https://gitlab.com/freestar/spm-freestarads-fyber.git  |
+| Unity  | https://gitlab.com/freestar/spm-freestarads-unity.git  |
 
 ***
 
