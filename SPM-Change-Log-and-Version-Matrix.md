@@ -6,6 +6,9 @@ Generally, SDK and partner adapter updates will arrive via Cocoapods before SPM.
 
 | Date Released | Partner  | SPM version | Cocoapods version| 
 | ------------- | ------------- | ------------- | ------------ |
+| 03.06.2023 | | | |
+|  | Fyber  | 8.1.6  | 8.1.6.1 |
+|  | Unity  | 4.1.0  | 4.1.0.4 |
 | 03.01.2023 | | | |
 |  | Admob  | 10.0.0  | 10.0.0.5 |
 |  | GAM  | 10.0.0  | 10.0.0.5 |
