@@ -7,7 +7,7 @@ Generally, SDK and partner adapter updates will arrive via Cocoapods before SPM.
 | Date Released | Partner  | SPM version | Cocoapods version| 
 | ------------- | ------------- | ------------- | ------------ |
 | 03.09.2023 | | | |
-|  | Fyber  | 6.10.7  | 6.10.6.2 |
+|  | Vungle  | 6.10.7  | 6.10.6.2 |
 | 03.06.2023 | | | |
 |  | Fyber  | 8.1.6  | 8.1.6.1 |
 |  | Unity  | 4.1.0  | 4.1.0.4 |
