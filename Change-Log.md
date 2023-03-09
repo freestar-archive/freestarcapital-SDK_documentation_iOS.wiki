@@ -1,4 +1,8 @@
 ## Changelog
+##### 2023-03-09
+Double tracker fix to Vungle adapter.
+1. `FreestarAds-Vungle` (6.10.6.2)
+
 ##### 2023-02-15
 Update to Core SDK.
 1. `FreestarAds` (5.18.0)
