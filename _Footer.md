@@ -139,7 +139,7 @@ pod "FMDB", :linkage => :dynamic
 ...
 ```
 # [Missing file libarclite_iphoneos.a (Xcode 14.3)](https://stackoverflow.com/questions/75574268/missing-file-libarclite-iphoneos-a-xcode-14-3)
-Apple has made changes in Xcode 14.3 that break current Cocoapods installations.  Until this change is adopted into core Cocoapods, a workaround is required to resolve this build error:
+Apple has made changes in Xcode 14.3 that break current Cocoapods installations.  There are two different solution paths.  First one, is to migrate your Xcode project to use SPM.  But if SPM migration is not an option, a workaround is required to resolve this build error:
 
 Add this to your Podfile:
 ```
