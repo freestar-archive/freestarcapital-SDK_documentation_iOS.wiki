@@ -138,6 +138,20 @@ pod "FreestarAds-TAM"
 pod "FMDB", :linkage => :dynamic
 ...
 ```
+# [Missing file libarclite_iphoneos.a (Xcode 14.3)](https://stackoverflow.com/questions/75574268/missing-file-libarclite-iphoneos-a-xcode-14-3)
+Apple has made changes in Xcode 14.3 that break current Cocoapods installations.  Until this change is adopted into core Cocoapods, a workaround is required to resolve this build error:
 
+Add this to your Podfile:
+```
+post_install do |installer|
+    installer.generated_projects.each do |project|
+          project.targets.each do |target|
+              target.build_configurations.each do |config|
+                  config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '13.0'
+               end
+          end
+   end
+end
+```
 
 
