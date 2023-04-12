@@ -59,7 +59,7 @@ pod "FreestarAds-Google", "~> 3.13.0.1"
 pod "FreestarAds-Pangle", "~> 3.7.0.1"
 
 ```
-NOTE: The FreestarAds Core version is '5.17.0'. 
+NOTE: The FreestarAds Core version is '5.19.0'. 
 Rerun `pod install` in the `ios` directory of the ReactNative project. Then open the generated `.xcworkspace` project with Xcode.
 
 <h3>Info.plist</h3>
