@@ -10,7 +10,7 @@ This document describes how to integrate the Freestar SDK into your Swift iOS ap
   <i>All</i> applicable providers are enabled by default.
 </blockquote>
 
-The current version of the Freestar SDK is 5.19.0.
+The current version of the Freestar SDK is 5.20.0.
 
 <table>
   <tr><td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
@@ -26,7 +26,7 @@ The current version of the Freestar SDK is 5.19.0.
   <tr>  <td>Vungle</td> <td>6.10.6</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Google IMA</td> <td>3.13.0</td>  <td>Preroll</td> </tr>
   <tr>  <td>Nimbus</td> <td>2.1.2.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>TAM (Amazon Publisher Services)</td> <td>4.4.3.3</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>TAM (Amazon Publisher Services)</td> <td>4.6.0.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Pangle</td> <td>3.7.0.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
   <tr>  <td>Hyprmx</td> <td>6.0.3.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Yahoo</td> <td>1.14.2.2</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50, Native</td> </tr>
@@ -47,7 +47,7 @@ platform :ios, '12.0' # minimum ios version
 target 'FreestarSwiftSample' do # app name
   # Uncomment the next line if you're using Swift or would like to use dynamic frameworks
   # use_frameworks!
-  pod 'FreestarAds', '~> 5.19.0' # required
+  pod 'FreestarAds', '~> 5.20.0' # required
 
   # Only specify the partners for which you want to run ads
 
@@ -66,7 +66,7 @@ pod 'FreestarAds-GAM', '~> 10.0.0.5'
 pod 'FreestarAds-GAM/Facebook', '~> 10.0.0.5'
 pod "FreestarAds-Unity", "~> 4.1.0.4"
 pod "FreestarAds-Prebid", "~> 2.0.3.8"
-pod "FreestarAds-TAM", "~> 4.4.3.3"
+pod "FreestarAds-TAM", "~> 4.6.0.4"
 pod "FreestarAds-Fyber2", "~> 8.1.6.1"
 pod "FreestarAds-Nimbus", "~> 2.1.2.2"
 
@@ -297,6 +297,16 @@ smallBanner.loadPlacement(nil) //or pass in specific placement
 ```
 
 This will always show the in `320x50` size, no matter what device your app is running on.
+
+<h3> Dynamic Banner Size </h3>
+Since 5.20 SDK version, dynamic sizes are supported for mrec banner.  This means, the banner ad size returned can be 320x50, 300x250, or 0x0 (native).  Native ad size(s) are fluid, so app layout will need to manage dynamic size.  Subsequently, for added convenience, we have created a banner callback to inform the delegate when ad size(s) have changed:
+
+```
+func didUpdateBanner(_ ad: FreestarBannerAd, with newSize: CGSize, native isNative: Bool) {
+    // TODO: handle size changes, if needed
+}
+```
+
 
 ### Adaptive Banner (320x50 only)
 Adaptive banner is a feature that allows for the option to serve dynamic banner sizes, i.e. a fullscreen width and a variable height.  This presentation can give users an improved UX because of the fact that it is a fullscreen width format.  Normal small banners are fixed at 320px in width, while adaptive banner can often times be 390px or more.
