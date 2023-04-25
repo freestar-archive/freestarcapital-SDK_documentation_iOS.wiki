@@ -284,6 +284,15 @@ smallBanner.fixedSize = YES;
 
 This will always show the in `320x50` size, no matter what device your app is running on.
 
+<h3> Dynamic Banner Size </h3>
+Since 5.20 SDK version, dynamic sizes are supported for mrec banner.  This means, the banner ad size returned can be 320x50, 300x250, or 0x0 (native).  Native ad size(s) are fluid, so app layout will need to manage dynamic size.  Subsequently, for added convenience, we have created a banner callback to inform the delegate when ad size(s) have changed:
+
+```
+- (void)didUpdateBanner:(FreestarBannerAd *)ad withSize:(CGSize)newSize native:(BOOL)isNative {
+    // TODO: handle size changes, if needed
+}
+```
+
 <h2>Rewarded Ad</h2>
 
 <blockquote>
