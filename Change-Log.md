@@ -4,6 +4,7 @@ Core update and TAM adapter.
 1. `FreestarAds` (5.20.0)
    - MREC: native compete
    - MREC: small banner backfill
+   - API: Added size callback for banner
    - Tracker fix related to ad visibility
 2. `FreestarAds-TAM` (4.6.0.4)
    - Video interstitial
