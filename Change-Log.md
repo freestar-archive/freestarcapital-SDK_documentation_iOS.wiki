@@ -1,4 +1,13 @@
 ## Changelog
+##### 2023-04-24
+Core update and TAM adapter.
+1. `FreestarAds` (5.20.0)
+   - MREC: native compete
+   - MREC: small banner backfill
+   - Tracker fix related to ad visibility
+2. `FreestarAds-TAM` (4.6.0.4)
+   - Video interstitial
+
 ##### 2023-03-09
 Core update and double tracker fix to Vungle adapter.
 1. `FreestarAds` (5.19.0)
