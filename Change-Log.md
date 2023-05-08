@@ -1,4 +1,10 @@
 ## Changelog
+
+##### 2023-05-08
+Core update.
+1. `FreestarAds` (5.21.0)
+   - Dependency update for promise library
+
 ##### 2023-04-24
 Core update and TAM adapter.
 1. `FreestarAds` (5.20.0)
