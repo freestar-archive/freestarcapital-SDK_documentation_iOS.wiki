@@ -1,5 +1,10 @@
 ## Changelog
 
+##### 2023-05-11
+Core update.
+1. `FreestarAds` (5.22.0)
+   - Minor fix for banner show (refresh).
+
 ##### 2023-05-08
 Core update.
 1. `FreestarAds` (5.21.0)
