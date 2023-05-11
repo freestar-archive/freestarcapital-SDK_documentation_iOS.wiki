@@ -4,6 +4,8 @@
 Core update.
 1. `FreestarAds` (5.22.0)
    - Minor fix for banner show (refresh).
+2. `FreestarAds-Nimbus` (2.1.2.3)
+   - Memory leak fix
 
 ##### 2023-05-08
 Core update.
