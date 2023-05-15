@@ -1,5 +1,9 @@
 ## Changelog
 
+##### 2023-05-12
+Core update.
+1. `FreestarAds-TAM` (4.6.0.5)
+
 ##### 2023-05-11
 Core update.
 1. `FreestarAds` (5.22.0)
