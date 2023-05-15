@@ -6,6 +6,9 @@ Generally, SDK and partner adapter updates will arrive via Cocoapods before SPM.
 
 | Date Released | Partner  | SPM version | Cocoapods version| 
 | ------------- | ------------- | ------------- | ------------ |
+| 05.12.2023 | | | |
+|  | Core | 5.22.0 | 5.22.0 |
+|  | TAM  | 4.6.0  | 4.6.0.5 |
 | 03.09.2023 | | | |
 |  | Vungle  | 6.10.7  | 6.10.6.2 |
 | 03.06.2023 | | | |
