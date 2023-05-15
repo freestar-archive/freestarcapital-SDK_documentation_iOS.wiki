@@ -26,7 +26,7 @@ The current version of the Freestar SDK is 5.22.0.
   <tr>  <td>Vungle</td> <td>6.10.6</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Google IMA</td> <td>3.13.0</td>  <td>Preroll</td> </tr>
   <tr>  <td>Nimbus</td> <td>2.1.2.3</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>TAM (Amazon Publisher Services)</td> <td>4.6.0.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>TAM (Amazon Publisher Services)</td> <td>4.6.0.5</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Pangle</td> <td>3.7.0.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
   <tr>  <td>Hyprmx</td> <td>6.0.3.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Yahoo</td> <td>1.14.2.2</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50, Native</td> </tr>
@@ -66,7 +66,7 @@ pod 'FreestarAds-GAM', '~> 10.0.0.5'
 pod 'FreestarAds-GAM/Facebook', '~> 10.0.0.5'
 pod "FreestarAds-Unity", "~> 4.1.0.4"
 pod "FreestarAds-Prebid", "~> 2.0.3.8"
-pod "FreestarAds-TAM", "~> 4.6.0.4"
+pod "FreestarAds-TAM", "~> 4.6.0.5"
 pod "FreestarAds-Fyber2", "~> 8.1.6.1"
 pod "FreestarAds-Nimbus", "~> 2.1.2.3"
 
