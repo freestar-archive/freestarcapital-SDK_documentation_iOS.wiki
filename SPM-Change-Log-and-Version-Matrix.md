@@ -9,6 +9,8 @@ Generally, SDK and partner adapter updates will arrive via Cocoapods before SPM.
 | 05.12.2023 | | | |
 |  | Core | 5.22.0 | 5.22.0 |
 |  | TAM  | 4.6.0  | 4.6.0.5 |
+| 05.11.2023 | | | |
+|  | Nimbus | 2.1.3 | 2.1.2.3 |
 | 03.09.2023 | | | |
 |  | Vungle  | 6.10.7  | 6.10.6.2 |
 | 03.06.2023 | | | |
