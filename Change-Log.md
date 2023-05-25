@@ -1,5 +1,15 @@
 ## Changelog
 
+##### 2023-05-24
+Core fixes, TAM and Nimbus update(s).
+1. `FreestarAds` (5.20.0)
+   - small banner iPad fix
+   - SDK init failure unrecognized selector fix
+2. `FreestarAds-TAM` (4.6.0.6)
+   - support for US privacy string
+3. `FreestarAds-Nimbus` (2.1.2.4)
+   - support for US privacy string
+
 ##### 2023-05-12
 Core update.
 1. `FreestarAds-TAM` (4.6.0.5)
