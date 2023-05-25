@@ -10,7 +10,7 @@ This document describes how to integrate the Freestar SDK into your Swift iOS ap
   <i>All</i> applicable providers are enabled by default.
 </blockquote>
 
-The current version of the Freestar SDK is 5.22.0.
+The current version of the Freestar SDK is 5.23.0.
 
 <table>
   <tr><td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
@@ -47,7 +47,7 @@ platform :ios, '12.0' # minimum ios version
 target 'FreestarSwiftSample' do # app name
   # Uncomment the next line if you're using Swift or would like to use dynamic frameworks
   # use_frameworks!
-  pod 'FreestarAds', '~> 5.22.0' # required
+  pod 'FreestarAds', '~> 5.23.0' # required
 
   # Only specify the partners for which you want to run ads
 
@@ -66,9 +66,9 @@ pod 'FreestarAds-GAM', '~> 10.0.0.5'
 pod 'FreestarAds-GAM/Facebook', '~> 10.0.0.5'
 pod "FreestarAds-Unity", "~> 4.1.0.4"
 pod "FreestarAds-Prebid", "~> 2.0.3.8"
-pod "FreestarAds-TAM", "~> 4.6.0.5"
+pod "FreestarAds-TAM", "~> 4.6.0.6"
 pod "FreestarAds-Fyber2", "~> 8.1.6.1"
-pod "FreestarAds-Nimbus", "~> 2.1.2.3"
+pod "FreestarAds-Nimbus", "~> 2.1.2.4"
 
 # Not M1 compatible pods
 pod "FreestarAds-Vungle", "~> 6.10.6.2"
