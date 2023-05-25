@@ -2,7 +2,7 @@
 
 ##### 2023-05-24
 Core fixes, TAM and Nimbus update(s).
-1. `FreestarAds` (5.20.0)
+1. `FreestarAds` (5.23.0)
    - small banner iPad fix
    - SDK init failure unrecognized selector fix
 2. `FreestarAds-TAM` (4.6.0.6)
