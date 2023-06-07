@@ -1,5 +1,10 @@
 ## Changelog
 
+##### 2023-06-07
+Core fix
+1. `FreestarAds` (5.24.0)
+   - clickability fix for mrec
+
 ##### 2023-05-24
 Core fixes, TAM and Nimbus update(s).
 1. `FreestarAds` (5.23.0)
