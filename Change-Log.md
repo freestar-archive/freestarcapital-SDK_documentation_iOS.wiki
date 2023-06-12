@@ -1,6 +1,6 @@
 ## Changelog
 
-##### 2023-06-07
+##### 2023-06-12
 Prebid adapter update.
 1. `FreestarAds-Prebid` (2.1.2.9)
    - Native support
