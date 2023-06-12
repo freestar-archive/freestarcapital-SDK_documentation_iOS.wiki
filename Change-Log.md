@@ -1,6 +1,11 @@
 ## Changelog
 
 ##### 2023-06-07
+Prebid adapter update.
+1. `FreestarAds-Prebid` (2.1.2.9)
+   - Native support
+
+##### 2023-06-07
 Core fix
 1. `FreestarAds` (5.24.0)
    - clickability fix for mrec
