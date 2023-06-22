@@ -1,5 +1,14 @@
 ## Changelog
 
+##### 2023-06-22
+Core, GAM, and Admob adapter update(s).
+1. `FreestarAds` (5.25.0)
+   - Pass thru response info.
+2. `FreestarAds-GAM` (10.0.0.6)
+   - Pass thru response info.
+3. `FreestarAds-Googleadmob ` (10.0.0.6)
+   - Pass thru response info.
+
 ##### 2023-06-12
 Prebid adapter update.
 1. `FreestarAds-Prebid` (2.1.2.9)
