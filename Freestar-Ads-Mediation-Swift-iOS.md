@@ -31,7 +31,7 @@ The current version of the Freestar SDK is 5.25.0.
   <tr>  <td>Hyprmx</td> <td>6.0.3.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Yahoo</td> <td>1.14.2.2</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50, Native</td> </tr>
   <tr>  <td>Ogury</td> <td>2.1.0.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>Prebid</td> <td>2.1.2.9</td>  <td>Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Prebid</td> <td>2.1.2.10</td>  <td>Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Fyber</td> <td>8.1.6.1</td>  <td>Banner 300x250, Banner 320x50</td> </tr>
 </table>
 
@@ -65,7 +65,7 @@ pod 'FreestarAds-Googleadmob/Facebook', '~> 10.0.0.6'
 pod 'FreestarAds-GAM', '~> 10.0.0.6'
 pod 'FreestarAds-GAM/Facebook', '~> 10.0.0.6'
 pod "FreestarAds-Unity", "~> 4.1.0.4"
-pod "FreestarAds-Prebid", "~> 2.1.2.9"
+pod "FreestarAds-Prebid", "~> 2.1.2.10"
 pod "FreestarAds-TAM", "~> 4.6.0.6"
 pod "FreestarAds-Fyber2", "~> 8.1.6.1"
 pod "FreestarAds-Nimbus", "~> 2.1.2.4"
