@@ -1,4 +1,8 @@
 ## Changelog
+##### 2023-06-30
+Prebid adapter update(s).
+1. `FreestarAds-Prebid` (2.1.2.10)
+   - Decouple GAM from banner ads.
 
 ##### 2023-06-22
 Core, GAM, and Admob adapter update(s).
