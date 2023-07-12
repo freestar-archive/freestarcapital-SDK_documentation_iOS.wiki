@@ -14,7 +14,7 @@ This document describes how to integrate the Freestar SDK into your ReactNative 
 
 <h2>Project Setup</h2>
 
-The ReactNative environment generates an Xcode project on creation, including a companion Pods project to install appropriate dependencies via Cocoapods. To integrate the Freestar SDK, install the ReactNative plugin from npm:
+The ReactNative environment generates an Xcode project on creation, including a companion Pods project to install appropriate dependencies via Cocoapods. To integrate the Freestar SDK, install the ReactNative plugin from npm (latest version 1.3.6):
 
 ```
 npm install --save @freestar/freestar-plugin-react-native
