@@ -236,10 +236,9 @@ To do so, first, import the banner ad objects from the plugin:
 ```
 import BannerAd from '@freestar/freestar-plugin-react-native/BannerAd';
 import MrecBannerAd from '@freestar/freestar-plugin-react-native/MrecBannerAd';
-import MrecBannerAd2 from '@freestar/freestar-plugin-react-native/MrecBannerAd2';
 ```
 
-MrecBannerAd comes in separate classes to enable displaying the MREC-size ad in different contexts without them overriding each other -- a reload of an ad in one banner does not affect the others. There are 4 built-in options: `MrecBannerAd`, `MrecBannerAd2`, `MrecBannerAd3` and `MrecBannerAd4`, with identical behavior. The same setup applies to the Small and Medium native ad units (see below): 4 distinct options for each.
+MrecBannerAd comes in separate classes to enable displaying the MREC-size ad. The same setup applies to the Small and Medium native ad units (see below): 4 distinct options for each.
 
 Then setup the ad:
 
@@ -256,7 +255,7 @@ And for MREC:
 
 ```
 <View style={{ flexDirection: 'row', paddingTop: 10}}>
-  <BannerAd
+  < MrecBannerAd
       style={{width: 300, height: 250}}
       requestOptions={
         {
@@ -274,15 +273,6 @@ And for MREC:
       onBannerAdFailedToLoad={bannerFailed}
   />
 </View>
-      
-  <View style={{ flexDirection: 'row', paddingTop: 10}}>
-  <BannerAd2
-    style={{width: 300, height: 250}}
-    requestOptions={{}}
-    onBannerAdLoaded={bannerLoaded}
-    onBannerAdFailedToLoad={bannerFailed}
-  />
-</View>
 ```
 
 The `bannerLoaded` and `bannerFailed` should be functions implemented by you to handle the corresponding events. The ad will load automatically after being inserted into the view hierarchy, and display when it is ready.
@@ -294,7 +284,22 @@ Note: the `requestOptions` parameter is required. If your app has no additional 
 Freestar Ads allows for custom targeting parameters that will be sent on to our Google Ads Manager adapter.
 
 ```
-<BannerAd
+< BannerAd
+         style={{width: 320, height: 50}}
+         requestOptions={
+            {
+               size:'BANNER',
+               targetingParams: {
+                     'someparam1': 'somevalue1',
+                     'someparam2': 'somevalue2',
+                     'someparam3': 'somevalue3'
+               }
+            }
+         }
+         onBannerAdLoaded={bannerLoaded}
+        onBannerAdFailedToLoad={bannerFailed}
+        />
+< MrecBannerAd
          style={{width: 300, height: 250}}
          requestOptions={
             {
