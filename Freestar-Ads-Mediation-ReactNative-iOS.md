@@ -43,15 +43,15 @@ pod "FreestarAds-AppLovinMax", "~> 11.0.0.2"
 pod "FreestarAds-Hyprmx", "~> 6.0.3.4"
 pod "FreestarAds-Yahoo", "~> 1.14.2.2"
 pod "FreestarAds-Ogury", "~> 2.1.0.3"
-pod 'FreestarAds-Googleadmob', '~> 10.0.0.5'
-pod 'FreestarAds-Googleadmob/Facebook', '~> 10.0.0.5'
-pod 'FreestarAds-GAM', '~> 10.0.0.5'
-pod 'FreestarAds-GAM/Facebook', '~> 10.0.0.5'
+pod 'FreestarAds-Googleadmob', '~> 10.0.0.6'
+pod 'FreestarAds-Googleadmob/Facebook', '~> 10.0.0.6'
+pod 'FreestarAds-GAM', '~> 10.0.0.6'
+pod 'FreestarAds-GAM/Facebook', '~> 10.0.0.6'
 pod "FreestarAds-Unity", "~> 4.1.0.4"
-pod "FreestarAds-Prebid", "~> 2.0.3.8"
-pod "FreestarAds-TAM", "~> 4.4.3.3"
+pod "FreestarAds-Prebid", "~> 2.1.2.10"
+pod "FreestarAds-TAM", "~> 4.6.0.6"
 pod "FreestarAds-Fyber2", "~> 8.1.6.1"
-pod "FreestarAds-Nimbus", "~> 2.1.2.2"
+pod "FreestarAds-Nimbus", "~> 2.1.2.4"
 
 # Not M1 compatible pods
 pod "FreestarAds-Vungle", "~> 6.10.6.2"
@@ -59,7 +59,7 @@ pod "FreestarAds-Google", "~> 3.13.0.1"
 pod "FreestarAds-Pangle", "~> 3.7.0.1"
 
 ```
-NOTE: The FreestarAds Core version is '5.19.0'. 
+NOTE: The FreestarAds Core version is '5.25.0'. 
 Rerun `pod install` in the `ios` directory of the ReactNative project. Then open the generated `.xcworkspace` project with Xcode.
 
 <h3>Info.plist</h3>
