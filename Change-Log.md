@@ -1,4 +1,12 @@
 ## Changelog
+##### 2023-07-24
+Smaato and prebid adapter update(s).
+1. `FreestarAds` (5.26.0)
+   - Smaato native support.
+2. `FreestarAds-Prebid` (2.1.3.11)
+   - Add missing bundle ID for PrebidMobile dependency.
+3. `FreestarAds-Smaato` (22.1.3.1)
+
 ##### 2023-06-30
 Prebid adapter update(s).
 1. `FreestarAds-Prebid` (2.1.2.10)
