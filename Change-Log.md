@@ -3,6 +3,8 @@
 Prebid adapter update(s).
 1. `FreestarAds-Prebid` (2.1.4.12)
    - Add missing bundle short version string for PrebidMobile dependency.
+2. `FreestarAds-Fyber2` (8.1.6.2)
+   - Logging level adjustment(s).
 
 ##### 2023-07-24
 Smaato and prebid adapter update(s).
