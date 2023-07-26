@@ -14,7 +14,7 @@ Freestar provides an effective ad mediation solution. The Freestar mediation met
   <tr>  <td>Google Ads Manager</td> <td>10.0.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Nimbus</td> <td>2.1.3</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>TAM (Amazon Publisher Services)</td> <td>4.6.0</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>Prebid</td> <td>2.0.5</td>  <td>Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Prebid</td> <td>2.1.4</td>  <td>Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Fyber</td> <td>8.1.6</td>  <td>Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Unity Ads</td> <td>4.1.0</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
   <tr>  <td>Vungle</td> <td>6.10.6</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
