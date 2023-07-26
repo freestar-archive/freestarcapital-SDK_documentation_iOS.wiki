@@ -32,7 +32,7 @@ The current version of the Freestar SDK is 5.26.0.
   <tr>  <td>Yahoo</td> <td>1.14.2.2</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50, Native</td> </tr>
   <tr>  <td>Ogury</td> <td>2.1.0.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Prebid</td> <td>2.1.4.12</td>  <td>Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>Fyber</td> <td>8.1.6.1</td>  <td>Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Fyber</td> <td>8.1.6.2</td>  <td>Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Smaato</td> <td>22.1.3.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
 </table>
 
@@ -68,7 +68,7 @@ target 'FreestarOBJCSample' do # app name
  pod "FreestarAds-Unity", "~> 4.1.0.4"
  pod "FreestarAds-Prebid", "~> 2.1.4.12"
  pod "FreestarAds-TAM", "~> 4.6.0.6"
- pod "FreestarAds-Fyber2", "~> 8.1.6.1"
+ pod "FreestarAds-Fyber2", "~> 8.1.6.2"
  pod "FreestarAds-Nimbus", "~> 2.1.2.4"
  pod "FreestarAds-Smaato", "~> 22.1.3.1"
 
