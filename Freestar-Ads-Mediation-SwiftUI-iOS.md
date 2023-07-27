@@ -18,6 +18,7 @@ Freestar provides an effective ad mediation solution. The Freestar mediation met
   <tr>  <td>Fyber</td> <td>8.1.6</td>  <td>Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Unity Ads</td> <td>4.1.0</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
   <tr>  <td>Vungle</td> <td>6.10.6</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+<tr>  <td>Smaato</td> <td>22.1.3</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
 </table>
 
 <h2>Project Setup</h2>
@@ -34,6 +35,7 @@ Freestar provides an effective ad mediation solution. The Freestar mediation met
 | Fyber  | https://gitlab.com/freestar/spm-freestarads-fyber.git  |
 | Unity  | https://gitlab.com/freestar/spm-freestarads-unity.git  |
 | Vungle  | https://gitlab.com/freestar/spm-freestarads-vungle.git  |
+| Smaato  | https://gitlab.com/freestar/spm-freestarads-smaato.git  |
 
 ***
 
