@@ -1,4 +1,19 @@
 ## Changelog
+##### 2023-08-22
+AppLovin, AppLovinMax, Fyber, GAM, Admob, Prebid, TAM, Unity and Nimbus adapter update(s).
+1. `FreestarAds-AppLovin` (11.9.0.2)
+2. `FreestarAds-AppLovinMax` (11.9.0.3)
+3. `FreestarAds-Fyber2` (8.2.4.3)
+4. `FreestarAds-GAM` (10.9.0.7)
+     - Request agent passthru.
+5. `FreestarAds-Googleadmob` (10.9.0.7)
+     - Request agent passthru.
+6. `FreestarAds-Prebid` (2.1.5.13)
+     - Native and interstitial fix(es).
+7. `FreestarAds-TAM` (4.7.5.7)
+8. `FreestarAds-Unity` (4.8.0.5)
+9. `FreestarAds-Nimbus` (2.15.0.5)
+
 ##### 2023-07-26
 Prebid adapter update(s).
 1. `FreestarAds-Prebid` (2.1.4.12)
