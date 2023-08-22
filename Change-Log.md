@@ -5,12 +5,13 @@ AppLovin, AppLovinMax, Fyber, GAM, Admob, Prebid, TAM, Unity and Nimbus adapter 
 2. `FreestarAds-AppLovinMax` (11.9.0.3)
 3. `FreestarAds-Fyber2` (8.2.4.3)
 4. `FreestarAds-GAM` (10.9.0.7)
-     - Request agent passthru.
+     - SDK update, and request agent passthru.
 5. `FreestarAds-Googleadmob` (10.9.0.7)
-     - Request agent passthru.
+     - SDK update, and request agent passthru.
 6. `FreestarAds-Prebid` (2.1.5.13)
      - Native and interstitial fix(es).
 7. `FreestarAds-TAM` (4.7.5.7)
+     - SDK update and hardcode interstitial size.
 8. `FreestarAds-Unity` (4.8.0.5)
 9. `FreestarAds-Nimbus` (2.15.0.5)
 
