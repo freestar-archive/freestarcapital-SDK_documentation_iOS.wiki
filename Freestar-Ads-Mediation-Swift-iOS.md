@@ -23,7 +23,7 @@ The current version of the Freestar SDK is 5.26.0.
   <tr>  <td>Google Ads Manager</td> <td>10.9.0.7</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
   <tr>  <td>Tapjoy</td> <td>12.8.0.1</td>  <td>Fullscreen Rewarded</td> </tr>
   <tr>  <td>Unity Ads</td> <td>4.8.0.5</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
-  <tr>  <td>Vungle</td> <td>6.10.6</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Vungle</td> <td>7.0.1.3</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Google IMA</td> <td>3.13.0</td>  <td>Preroll</td> </tr>
   <tr>  <td>Nimbus</td> <td>2.15.0.5</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>TAM (Amazon Publisher Services)</td> <td>4.7.5.7</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
@@ -71,9 +71,10 @@ target 'FreestarSwiftSample' do # app name
    pod "FreestarAds-Yahoo", "~> 1.14.2.2"
    pod "FreestarAds-Nimbus", "~> 2.15.0.5"
    pod "FreestarAds-Smaato", "~> 22.1.3.1"
+   pod "FreestarAds-Vungle", "~> 7.0.1.3"
 
 # Not M1 compatible pods
-pod "FreestarAds-Vungle", "~> 6.10.6.2"
+
 pod "FreestarAds-Google", "~> 3.13.0.1"
 pod "FreestarAds-Pangle", "~> 3.7.0.1"
 end
