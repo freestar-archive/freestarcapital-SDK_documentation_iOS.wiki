@@ -1,4 +1,9 @@
 ## Changelog
+##### 2023-08-28
+Vungle adapter update(s).
+1. `FreestarAds-Vungle` (7.0.1.3)
+   - M1 compatible.
+
 ##### 2023-08-22
 AppLovin, AppLovinMax, Fyber, GAM, Admob, Prebid, TAM, Unity and Nimbus adapter update(s).
 1. `FreestarAds-AppLovin` (11.9.0.2)
