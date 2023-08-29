@@ -6,6 +6,15 @@ Generally, SDK and partner adapter updates will arrive via Cocoapods before SPM.
 
 | Date Released | Partner  | SPM version | Cocoapods version| 
 | ------------- | ------------- | ------------- | ------------ |
+| 08.29.2023 | | | |
+|  | Admob  | 10.9.0  | 10.9.0.7 |
+|  | GAM  | 10.9.0  | 10.9.0.7 |
+|  | Prebid  | 2.1.5  | 2.1.5.13 |
+|  | Nimbus  | 2.15.1  | 2.15.0.5 |
+|  | TAM  | 4.7.5  | 4.7.5.7 |
+|  | Fyber  | 8.2.4  | 8.2.4.3 |
+|  | Vungle  | 7.0.3  | 7.0.1.3 |
+|  | Unity  | 4.8.0  | 4.8.0.5 |
 | 06.27.2023 | | | |
 |  | Smaato | 22.1.3 | 22.1.3.1 |
 | 06.26.2023 | | | |
