@@ -1,4 +1,11 @@
 ## Changelog
+##### 2023-09-05
+Core and Applovin SDK update(s).
+1. `FreestarAds-Core` (5.27.0)
+   - Native ad placement support for MREC.
+2. `FreestarAds-AppLovin ` (11.11.3.3)
+3. `FreestarAds-AppLovinMax ` (11.11.3.4)
+
 ##### 2023-08-28
 Vungle adapter update(s).
 1. `FreestarAds-Vungle` (7.0.1.3)
