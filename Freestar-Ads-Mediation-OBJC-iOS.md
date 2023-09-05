@@ -10,14 +10,14 @@ This document describes how to integrate the Freestar SDK into your native iOS a
   <i>All</i> applicable providers are enabled by default.
 </blockquote>
 
-The current version of the Freestar SDK is 5.26.0.
+The current version of the Freestar SDK is 5.27.0.
 
 <table>
   <tr><td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
 
   <tr>  <td>AdColony</td> <td>4.7.2.1</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
-  <tr>  <td>AppLovin</td> <td>11.9.0.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50</td>  </tr>
-  <tr>  <td>AppLovinMax</td> <td>11.9.0.3</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td>  </tr>
+  <tr>  <td>AppLovin</td> <td>11.11.3.3</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50</td>  </tr>
+  <tr>  <td>AppLovinMax</td> <td>11.11.3.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td>  </tr>
   <tr>  <td>Criteo</td> <td>4.3.1.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Admob</td> <td>10.9.0.7</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
   <tr>  <td>Google Ads Manager</td> <td>10.9.0.7</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
@@ -48,14 +48,14 @@ platform :ios, '12.0' # minimum ios version
 target 'FreestarOBJCSample' do # app name
   # Uncomment the next line if you're using Swift or would like to use dynamic frameworks
   # use_frameworks!
-  pod 'FreestarAds', '~> 5.26.0' # required
+  pod 'FreestarAds', '~> 5.27.0' # required
 
   # Only specify the partners for which you want to run ads
 
 # M1 compatible
    pod "FreestarAds-AdColony", "~> 4.7.2.1"
-   pod "FreestarAds-AppLovin", "~> 11.9.0.2"
-   pod "FreestarAds-AppLovinMax", "~> 11.9.0.3"
+   pod "FreestarAds-AppLovin", "~> 11.11.3.3"
+   pod "FreestarAds-AppLovinMax", "~> 11.11.3.4"
    pod "FreestarAds-Criteo", "~> 4.3.1.1"
    pod "FreestarAds-Fyber2", "~> 8.2.4.3"
    pod 'FreestarAds-GAM', '~> 10.9.0.7'
