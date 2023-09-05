@@ -6,6 +6,8 @@ Generally, SDK and partner adapter updates will arrive via Cocoapods before SPM.
 
 | Date Released | Partner  | SPM version | Cocoapods version| 
 | ------------- | ------------- | ------------- | ------------ |
+| 09.05.2023 | | | |
+|  | Core  | 5.27.0  | 5.27.0 |
 | 08.29.2023 | | | |
 |  | Admob  | 10.9.0  | 10.9.0.7 |
 |  | GAM  | 10.9.0  | 10.9.0.7 |
