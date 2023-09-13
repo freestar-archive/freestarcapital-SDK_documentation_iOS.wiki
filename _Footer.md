@@ -37,7 +37,7 @@ If a CMP is not implemented at all, then Freestar SDK will not show ads to users
 
 After you have chosen a CMP Service provider, during configuration and setup of your CMP, you will need to include a list of supported vendors. We recommend that you select ‘Include All Vendors’ rather than choosing specific vendors, as your list of vendors may change over time. 
  
-If you choose to add vendors to your list manually, you will need to include Publisher First, Inc. (Freestar’s official legal entity) as a vendor as well as Freestar’s list of supported vendors here.
+If you choose to add vendors to your list manually, you will need to include Publisher First, Inc. (Freestar’s official legal entity) as a vendor as well as Freestar’s list of supported vendors [here](https://freestar.atlassian.net/wiki/spaces/FD/pages/1550483477/Freestar+App+-+CMP+Vendor+Inclusion+List).
  
 **Does Great Britain still observe GDPR requirements despite leaving the E.U.?**
  
