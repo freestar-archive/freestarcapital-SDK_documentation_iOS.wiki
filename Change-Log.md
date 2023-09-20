@@ -1,4 +1,14 @@
 ## Changelog
+##### 2023-09-20
+Core fix.
+1. `FreestarAds-Core` (5.29.0)
+   - Banner queue edge case fix.
+
+##### 2023-09-15
+Core fix.
+1. `FreestarAds-Core` (5.28.0)
+   - Load before init fix.
+
 ##### 2023-09-05
 Core and Applovin SDK update(s).
 1. `FreestarAds-Core` (5.27.0)
