@@ -1,3 +1,30 @@
+# Important XCode 15 Changes
+  Due to changes in Xcode 15, publishers using Cocoapods may run into this error:
+
+`DT_TOOLCHAIN_DIR cannot be used to evaluate LIBRARY_SEARCH_PATHS, use TOOLCHAIN_DIR instead (in target 'TARGET' from project 'PROJECT')`
+
+Until a Cocoapods fix is available and working, in the meantime, a workaround is readily available:
+
+`post_install do |installer|
+    installer.generated_projects.each do |project|
+          project.targets.each do |target|
+              target.build_configurations.each do |config|
+                  config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '12.0'
+                  xcconfig_relative_path = "Pods/Target Support Files/#{target.name}/#{target.name}.#{config.name}.xcconfig"
+      file_path = Pathname.new(File.expand_path(xcconfig_relative_path))
+      next unless File.file?(file_path)
+      configuration = Xcodeproj::Config.new(file_path)
+      next if configuration.attributes['LIBRARY_SEARCH_PATHS'].nil?
+
+      configuration.attributes['LIBRARY_SEARCH_PATHS'].sub! 'DT_TOOLCHAIN_DIR', 'TOOLCHAIN_DIR'
+      configuration.save_as(file_path)
+
+               end
+          end
+   end
+end
+`
+
 # Important iOS 14 Changes
   One thing you must do as a publisher is set the Facebook <code>setAdvertiserTrackingEnabled</code> flag appropriately, since Facebook is one of our partners.  <a href="https://developers.facebook.com/docs/audience-network/guides/advertising-tracking-enabled">Here is the official document from Facebook.</a>  Generally speaking, one typical you could approach this is if the user has granted the app permission to track them at the OS level, then you would set this flag to true.  By default, the flag will be false, meaning that Facebook will not serve any ads.  We leave this implementation detail to you in order to give you, the app publisher, more control.
 
