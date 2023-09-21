@@ -1,5 +1,5 @@
 # Important XCode 15 Changes
-  Due to changes in Xcode 15, publishers using Cocoapods may run into this error:
+  Due to changes in Xcode 15, publishers using Cocoapods may encounter this error:
 
 `DT_TOOLCHAIN_DIR cannot be used to evaluate LIBRARY_SEARCH_PATHS, use TOOLCHAIN_DIR instead (in target 'TARGET' from project 'PROJECT')`
 
