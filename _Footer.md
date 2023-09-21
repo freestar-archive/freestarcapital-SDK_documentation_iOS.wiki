@@ -3,7 +3,7 @@
 
 `DT_TOOLCHAIN_DIR cannot be used to evaluate LIBRARY_SEARCH_PATHS, use TOOLCHAIN_DIR instead (in target 'TARGET' from project 'PROJECT')`
 
-Until a Cocoapods fix is available and working, in the meantime, a workaround is readily available here (Podfile):
+Until a Cocoapods fix is available and working, in the meantime, a workaround is readily available.  Please add this to your Podfile:
 
 ```
 post_install do |installer|
