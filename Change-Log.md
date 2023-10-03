@@ -1,4 +1,16 @@
 ## Changelog
+##### 2023-10-03
+LiveRamp identity support and custom native template(s) feature.
+1. `FreestarAds-Core` (5.30.0)
+   - LiveRamp identity solution.
+   - Custom native template(s).
+2. `FreestarAds-Prebid` (2.1.5.14)
+3. `FreestarAds-Nimbus` (2.15.0.6)
+4. `FreestarAds-GAM` (10.9.0.8)
+5. `FreestarAds-Googleadmob` (10.9.0.8)
+6. `FreestarAds-Smaato` (22.1.3.2)
+7. `FreestarAds-Pangle` (3.7.0.2)
+
 ##### 2023-09-20
 Core fix.
 1. `FreestarAds-Core` (5.29.0)
