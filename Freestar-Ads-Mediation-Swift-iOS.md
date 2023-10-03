@@ -604,6 +604,18 @@ extension FullscreenAdViewControllerPush : FreestarRewardedDelegate {
 }     
 </pre>
 
+### User Identity
+
+Beginning with 5.30.0, we are supporting LiveRamp identity solution for our demand partners which support LiveRamp.  To enable our LiveRamp identity solution, make sure to set the user identity before calling SDK initialization. 
+
+```
+Freestar.setUserIdentityUsingEmail("user@domain.com")
+```
+There are 2 other identity methods provided for phone or custom:
+```
++ (void)setUserIdentityUsingPhone:(NSString*)phone;
++ (void)setUserIdentityUsingCustom:(NSString*)custom;
+```
 
 <h2>Sample Project</h2>
 <b>
