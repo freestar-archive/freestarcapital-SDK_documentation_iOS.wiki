@@ -493,6 +493,28 @@ If you wish to modify the templates, <a href="https://github.com/freestarcapital
 Get the `Freestar-Native-Medium-Custom.xib` and `Freestar-Native-Small-Custom.xib` files and add them to your App bundle with Xcode. You may edit them with Interface Builder to better meet your needs. However, when you modify either of the `.xib` files,
 _please do not remove any elements, rename any `IBOutlets`, or change the tag property on any element in the hierarchy._ To drop back to using the default Freestar templates, simply remove the custom files from your app bundle.
 
+### Custom Native Templates
+
+Alternatively, it's possible to further customize native templates from the ad unit level.  Let's say, for example, there are multiple different small or medium sized templates, then in those cases, pass the specific template name as a parameter during initialization of the native ad.
+
+```
+        largeNative = FreestarNativeAd(delegate: self,
+                                       andSize: .medium,
+                                       nibName: "Publisher-Native-Medium")
+```
+
+or, if the native template resides in a different bundle:
+
+```
+        smallNative = FreestarNativeAd(delegate: self,
+                                       andSize: .small,
+                                       nibName: "Publisher-Native-Small",
+                                       bundle: Bundle.main)
+```
+
+All custom templates must be strictly compliant and adhere to the examples provided in the swift sample app.  Since this is an advanced integration, the publisher is responsible for compliancy and layout of the custom template(s).  See here for <a href="https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/FreestarSwiftSample/FreestarSwiftSample/Publisher-Native-Medium.xib">medium</a> and <a href="https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/FreestarSwiftSample/FreestarSwiftSample/Publisher-Native-Small.xib">small</a> examples.
+
+
 ## App Open Ad
 
 To enable App Open Ad(s), please add this code after SDK initialization and UI window setup.
