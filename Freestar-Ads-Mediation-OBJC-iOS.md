@@ -10,30 +10,30 @@ This document describes how to integrate the Freestar SDK into your native iOS a
   <i>All</i> applicable providers are enabled by default.
 </blockquote>
 
-The current version of the Freestar SDK is 5.29.0.
+The current version of the Freestar SDK is 5.30.0.
 
 <table>
   <tr><td>Ad Provider</td><td>SDK Version</td><td>Ad Unit Types</td></tr>
 
-  <tr>  <td>AdColony</td> <td>4.7.2.1</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
-  <tr>  <td>AppLovin</td> <td>11.11.3.3</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50</td>  </tr>
-  <tr>  <td>AppLovinMax</td> <td>11.11.3.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td>  </tr>
-  <tr>  <td>Criteo</td> <td>4.3.1.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>Admob</td> <td>10.9.0.7</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
-  <tr>  <td>Google Ads Manager</td> <td>10.9.0.7</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
-  <tr>  <td>Tapjoy</td> <td>12.8.0.1</td>  <td>Fullscreen Rewarded</td> </tr>
-  <tr>  <td>Unity Ads</td> <td>4.8.0.5</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
-  <tr>  <td>Vungle</td> <td>7.0.1.3</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>AdColony</td> <td>4.7.2</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
+  <tr>  <td>AppLovin</td> <td>11.11.3</td>  <td>Fullscreen Interstitial & Rewarded, Banner 320x50</td>  </tr>
+  <tr>  <td>AppLovinMax</td> <td>11.11.3</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td>  </tr>
+  <tr>  <td>Criteo</td> <td>4.3.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Admob</td> <td>10.9.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
+  <tr>  <td>Google Ads Manager</td> <td>10.9.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
+  <tr>  <td>Tapjoy</td> <td>12.8.0</td>  <td>Fullscreen Rewarded</td> </tr>
+  <tr>  <td>Unity Ads</td> <td>4.8.0</td>  <td>Fullscreen Interstitial & Rewarded</td> </tr>
+  <tr>  <td>Vungle</td> <td>7.0.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
   <tr>  <td>Google IMA</td> <td>3.13.0</td>  <td>Preroll</td> </tr>
-  <tr>  <td>Nimbus</td> <td>2.15.0.5</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>TAM (Amazon Publisher Services)</td> <td>4.7.5.7</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>Pangle</td> <td>3.7.0.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
-  <tr>  <td>Hyprmx</td> <td>6.0.3.4</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>Yahoo</td> <td>1.14.2.2</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50, Native</td> </tr>
-  <tr>  <td>Ogury</td> <td>2.1.0.2</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>Prebid</td> <td>2.1.5.13</td>  <td>Banner 300x250, Banner 320x50</td> </tr>
-  <tr>  <td>Fyber</td> <td>8.2.4.3</td>  <td>Banner 300x250, Banner 320x50</td> </tr>
- <tr>  <td>Smaato</td> <td>22.1.3.1</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Nimbus</td> <td>2.15.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>TAM (Amazon Publisher Services)</td> <td>4.7.5</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Pangle</td> <td>3.7.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50, Native</td> </tr>
+  <tr>  <td>Hyprmx</td> <td>6.0.3</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Yahoo</td> <td>1.14.2</td>  <td>Fullscreen Interstitial, Banner 300x250, Banner 320x50, Native</td> </tr>
+  <tr>  <td>Ogury</td> <td>2.1.0</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Prebid</td> <td>2.1.5</td>  <td>Banner 300x250, Banner 320x50</td> </tr>
+  <tr>  <td>Fyber</td> <td>8.2.4</td>  <td>Banner 300x250, Banner 320x50</td> </tr>
+ <tr>  <td>Smaato</td> <td>22.1.3</td>  <td>Fullscreen Interstitial & Rewarded, Banner 300x250, Banner 320x50</td> </tr>
 </table>
 
 <h2>Project Setup</h2>
@@ -48,34 +48,34 @@ platform :ios, '12.0' # minimum ios version
 target 'FreestarOBJCSample' do # app name
   # Uncomment the next line if you're using Swift or would like to use dynamic frameworks
   # use_frameworks!
-  pod 'FreestarAds', '~> 5.29.0' # required
+  pod 'FreestarAds', '~> 5.30.0' # required
 
   # Only specify the partners for which you want to run ads
 
-# M1 compatible
    pod "FreestarAds-AdColony", "~> 4.7.2.1"
    pod "FreestarAds-AppLovin", "~> 11.11.3.3"
    pod "FreestarAds-AppLovinMax", "~> 11.11.3.4"
    pod "FreestarAds-Criteo", "~> 4.3.1.1"
    pod "FreestarAds-Fyber2", "~> 8.2.4.3"
-   pod 'FreestarAds-GAM', '~> 10.9.0.7'
-   pod 'FreestarAds-GAM/Facebook', '~> 10.9.0.7'
-   pod 'FreestarAds-Googleadmob', '~> 10.9.0.7'
-   pod 'FreestarAds-Googleadmob/Facebook', '~> 10.9.0.7'
+   pod 'FreestarAds-GAM', '~> 10.9.0.8'
+   pod 'FreestarAds-GAM/Facebook', '~> 10.9.0.8'
+   pod 'FreestarAds-Googleadmob', '~> 10.9.0.8'
+   pod 'FreestarAds-Googleadmob/Facebook', '~> 10.9.0.8'
    pod "FreestarAds-Hyprmx", "~> 6.0.3.4"
    pod "FreestarAds-Ogury", "~> 2.1.0.3"
-   pod "FreestarAds-Prebid", "~> 2.1.5.13"
+   pod "FreestarAds-Prebid", "~> 2.1.5.14"
    pod "FreestarAds-TAM", "~> 4.7.5.7"
    pod "FreestarAds-Tapjoy", "~> 12.8.0.1"
    pod "FreestarAds-Unity", "~> 4.8.0.5"
    pod "FreestarAds-Yahoo", "~> 1.14.2.2"
-   pod "FreestarAds-Nimbus", "~> 2.15.0.5"
-   pod "FreestarAds-Smaato", "~> 22.1.3.1"
+   pod "FreestarAds-Nimbus", "~> 2.15.0.6"
+   pod "FreestarAds-Smaato", "~> 22.1.3.2"
    pod "FreestarAds-Vungle", "~> 7.0.1.3"
 
 # Not M1 compatible pods
- pod "FreestarAds-Google", "~> 3.13.0.1"
- pod "FreestarAds-Pangle", "~> 3.7.0.1"
+
+pod "FreestarAds-Google", "~> 3.13.0.1"
+pod "FreestarAds-Pangle", "~> 3.7.0.2"
 end
 ```
 
