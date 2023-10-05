@@ -473,3 +473,17 @@ To enable App Open Ad(s), please add this code after SDK initialization and UI w
 <b>
 All of this and more, such as <i>Preroll Ads</i> can be seen in the sample <a href="https://github.com/freestarcapital/SDK_documentation_iOS/blob/master/FreestarSwiftUISample/FreestarSwiftUISample">FreestarSwiftUISample</a>:
 </b>
+
+
+### User Identity
+
+Beginning with 5.30.0, we are supporting LiveRamp identity solution for our demand partners which support LiveRamp.  To enable our LiveRamp identity solution, make sure to set the user identity before calling SDK initialization. 
+
+```
+Freestar.setUserIdentityUsingEmail("user@domain.com")
+```
+There are 2 other identity methods provided for phone or custom:
+```
++ (void)setUserIdentityUsingPhone:(NSString*)phone;
++ (void)setUserIdentityUsingCustom:(NSString*)custom;
+```
