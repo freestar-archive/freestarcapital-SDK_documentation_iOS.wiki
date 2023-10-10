@@ -1,4 +1,11 @@
 ## Changelog
+##### 2023-10-10
+LiveRamp identity support and custom native template(s) feature.
+1. `FreestarAds-Core` (5.31.0)
+   - Collapsible banner.
+4. `FreestarAds-GAM` (10.9.0.9)
+5. `FreestarAds-Googleadmob` (10.9.0.9)
+
 ##### 2023-10-03
 LiveRamp identity support and custom native template(s) feature.
 1. `FreestarAds-Core` (5.30.0)
