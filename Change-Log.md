@@ -1,4 +1,8 @@
 ## Changelog
+##### 2023-10-27
+Disable MRAID volume listener (Prebid).
+1. `FreestarAds-Prebid` (2.1.5.15)
+
 ##### 2023-10-10
 Collapsible banner feature.
 1. `FreestarAds-Core` (5.31.0)
